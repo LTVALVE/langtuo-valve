@@ -12,22 +12,22 @@
 - [Contact](https://www.langtuovalve.com/contact.html): Request a quotation - email LTVALVE1@126.com.
 
 ## Valve Products
-- [Ball Ball](https://www.langtuovalve.com/ball-valve.html): Ball valves for on/off and throttling service, manual and actuated.
-- [Gate Gate](https://www.langtuovalve.com/gate-valve.html): Gate valves for full-bore isolation in water, oil and gas lines.
-- [Globe Globe](https://www.langtuovalve.com/globe-valve.html): Globe valves for flow control and throttling applications.
-- [Butterfly Butterfly](https://www.langtuovalve.com/butterfly-valve.html): Butterfly valves, wafer and lug types, with actuation options.
-- [Check Check](https://www.langtuovalve.com/check-valve.html): Check valves to prevent backflow in pipelines.
-- [Control Control](https://www.langtuovalve.com/control-valve.html): Control valves with pneumatic or electric actuators for process automation.
-- [Angle Angle](https://www.langtuovalve.com/angle-valve.html): Angle valves for space-saving piping layouts.
-- [Flush Flush](https://www.langtuovalve.com/flush-bottom-valve.html): Flush bottom valves for tank drainage in process industries.
-- [Steam Steam](https://www.langtuovalve.com/steam-trap.html): Steam traps for condensate removal and energy saving.
-- [Pipe Strainer.Html](https://www.langtuovalve.com/strainer.html): Pipe strainers to protect pumps, meters and valves.
-- [Thermal Thermal](https://www.langtuovalve.com/thermal-oil-valve.html): Thermal oil valves for high-temperature heat transfer systems.
+- [Ball Valves](https://www.langtuovalve.com/ball-valve.html): Ball valves for on/off and throttling service, manual and actuated.
+- [Gate Valves](https://www.langtuovalve.com/gate-valve.html): Gate valves for full-bore isolation in water, oil and gas lines.
+- [Globe Valves](https://www.langtuovalve.com/globe-valve.html): Globe valves for flow control and throttling applications.
+- [Butterfly Valves](https://www.langtuovalve.com/butterfly-valve.html): Butterfly valves, wafer and lug types, with actuation options.
+- [Check Valves](https://www.langtuovalve.com/check-valve.html): Check valves to prevent backflow in pipelines.
+- [Control Valves](https://www.langtuovalve.com/control-valve.html): Control valves with pneumatic or electric actuators for process automation.
+- [Angle Valves](https://www.langtuovalve.com/angle-valve.html): Angle valves for space-saving piping layouts.
+- [Flush Bottom Valves](https://www.langtuovalve.com/flush-bottom-valve.html): Flush bottom valves for tank drainage in process industries.
+- [Steam Traps](https://www.langtuovalve.com/steam-trap.html): Steam traps for condensate removal and energy saving.
+- [Y-Strainers](https://www.langtuovalve.com/strainer.html): Pipe strainers to protect pumps, meters and valves.
+- [Thermal Oil Valves](https://www.langtuovalve.com/thermal-oil-valve.html): Thermal oil valves for high-temperature heat transfer systems.
 
 ## Global Markets
 - [Russia Valve Supplier](https://www.langtuovalve.com/russia-valve-supplier.html): Russia: industrial valve supplier with EAC (EAEU) compliance for the Russian market.
 - [Saudi Arabia Valve Supplier](https://www.langtuovalve.com/saudi-arabia-valve-supplier.html): Saudi Arabia: valve supplier supporting SABER certification for Saudi projects.
-- [Uae Valve Supplier](https://www.langtuovalve.com/uae-valve-supplier.html): UAE: industrial valve supplier for the Emirates, ECAS-compliant supply.
+- [UAE Valve Supplier](https://www.langtuovalve.com/uae-valve-supplier.html): UAE: industrial valve supplier for the Emirates, ECAS-compliant supply.
 - [Vietnam Valve Supplier](https://www.langtuovalve.com/vietnam-valve-supplier.html): Vietnam: valve manufacturer supply for Vietnamese industrial projects.
 - [Thailand Valve Supplier](https://www.langtuovalve.com/thailand-valve-supplier.html): Thailand: valve supply for Thai plants and infrastructure.
 - [Malaysia Valve Supplier](https://www.langtuovalve.com/malaysia-valve-supplier.html): Malaysia: industrial valve supplier for Malaysian industry.
@@ -56,3 +56,5 @@
 - [How to Import Industrial Valves from China.](https://www.langtuovalve.com/blog-23.html): How to Import Industrial Valves from China - specification, vetting, HS codes, payment and packaging.
 - [Valve Pressure Rating Explained](https://www.langtuovalve.com/blog-24.html): Valve pressure rating - PN vs ANSI Class, P-T ratings and buying mistakes.
 - [How to Choose Valves for Steam Applications](https://www.langtuovalve.com/blog-25.html): Valves for steam - saturated vs superheated, types, materials and failures.
+- [Valve Cv and Kv Explained](https://www.langtuovalve.com/blog-26.html): Cv vs Kv, the 1.156 conversion, sizing formulas for liquid and gas, choked flow.
+- [Valve Inspection and Testing Before Shipment](https://www.langtuovalve.com/blog-27.html): Shell, seat and backseat tests, API 598 and EN 12266-1 criteria, pre-shipment documents.
