@@ -462,6 +462,19 @@ button{font-family:inherit}
   .detail-title{font-size:1.3rem}
   .block{padding:22px}
 }
+
+/* 2026-12-21 语言按钮防挤压 */
+.lang-btn{white-space:nowrap;flex:0 0 auto}
+
+/* 2026-12-21 英文导航窄屏收紧（静态英文化后标签变长） */
+@media (max-width:980px){
+  .header-inner{gap:6px}
+  .logo{font-size:.86rem;gap:6px}
+  .logo-icon{width:24px;height:24px}
+  .nav{gap:6px}
+  .nav a{font-size:.66rem}
+  .lang-btn{padding:5px 7px;font-size:.72rem}
+}
 </style>
 <script>
 var _hmt = _hmt || [];
@@ -488,14 +501,14 @@ var _hmt = _hmt || [];
       <span>LANGTUO <span style="color:var(--accent)">VALVE</span></span>
     </a>
     <nav class="nav" id="nav">
-      <a href="index.html" data-i18n="navHome">首页</a>
-      <a href="about.html" data-i18n="navAbout">关于我们</a>
-      <a href="products.html" data-i18n="navProducts">产品中心</a>
-      <a href="valve-selection.html" data-i18n="navSelection">选型须知</a>
-      <a href="capabilities.html" data-i18n="navCapabilities">品控与供应链</a>
-      <a href="packaging.html" data-i18n="navPackaging">出口包装</a>
-      <a href="blog.html" data-i18n="navBlog">博客</a>
-      <a href="contact.html" data-i18n="navContact">联系我们</a>
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="about.html" data-i18n="navAbout">About Us</a>
+      <a href="products.html" data-i18n="navProducts">Products</a>
+      <a href="valve-selection.html" data-i18n="navSelection">Valve Selection</a>
+      <a href="capabilities.html" data-i18n="navCapabilities">Quality & Supply Chain</a>
+      <a href="packaging.html" data-i18n="navPackaging">Export Packaging</a>
+      <a href="blog.html" data-i18n="navBlog">Blog</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
     </nav>
     <div class="header-actions">
       <div class="lang-toggle">
@@ -516,39 +529,39 @@ var _hmt = _hmt || [];
     <div class="detail-wrap">
       <div class="detail-grid">
         <div class="detail-img-wrap" id="imgWrap">
-          <span class="zoom-hint" data-i18n="zoomHint">点击放大</span>
+          <span class="zoom-hint" data-i18n="zoomHint">Click to zoom</span>
         </div>
         <div>
           <h1 class="detail-title" id="detailTitle"></h1>
           <div class="detail-subs" id="detailSubs"></div>
           <p class="detail-desc" id="detailDesc"></p>
           <div class="detail-cta">
-            <a class="btn btn-primary" id="ctaInquiry" href="contact.html">&#9993; <span data-i18n="ctaInquiry">立即询盘</span></a>
-            <a class="btn btn-outline" id="ctaBack" href="products.html">&#8592; <span data-i18n="ctaBack">返回产品中心</span></a>
+            <a class="btn btn-primary" id="ctaInquiry" href="contact.html">&#9993; <span data-i18n="ctaInquiry">Inquiry Now</span></a>
+            <a class="btn btn-outline" id="ctaBack" href="products.html">&#8592; <span data-i18n="ctaBack">Back to Products</span></a>
           </div>
         </div>
       </div>
 
       <div class="blocks">
         <div class="block" id="specBlock">
-          <h3 data-i18n="specTitle">技术参数</h3>
+          <h3 data-i18n="specTitle">Technical Specifications</h3>
           <table class="specs-table" id="specTable"></table>
         </div>
         <div class="block" id="featBlock">
-          <h3 data-i18n="featTitle">产品特点</h3>
+          <h3 data-i18n="featTitle">Product Features</h3>
           <p class="intro" id="featIntro"></p>
           <div class="feat-grid" id="featGrid"></div>
         </div>
         <div class="block" id="appBlock">
-          <h3 data-i18n="appTitle">应用领域</h3>
+          <h3 data-i18n="appTitle">Applications</h3>
           <div class="app-grid" id="appGrid"></div>
         </div>
       </div>
 
       <div class="inquiry">
-        <h3 data-i18n="inqTitle">需要这款产品的详细参数与报价？</h3>
-        <p data-i18n="inqDesc">提交工况参数后，我们提供阀型推荐、交货期与报价。</p>
-        <a class="btn btn-primary" href="contact.html">&#9993; <span data-i18n="inqBtn">获取报价</span></a>
+        <h3 data-i18n="inqTitle">Need detailed specifications and quotation?</h3>
+        <p data-i18n="inqDesc">Share your operating conditions and we will provide valve recommendations, lead time and a quotation.</p>
+        <a class="btn btn-primary" href="contact.html">&#9993; <span data-i18n="inqBtn">Get Quotation</span></a>
       </div>
     </div>
   </div>

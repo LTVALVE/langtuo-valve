@@ -1856,3 +1856,7 @@ body.lang-en .lbl-en{display:inline}
 @media(max-width:640px){
   .footer-grid{grid-template-columns:1fr;gap:24px}
 }
+
+/* 2026-12-21 语言按钮防挤压：英文导航变长后“中文”会被拆成两行 */
+.lang-btn{white-space:nowrap;flex:0 0 auto}
+.nav .lang-btn{padding:6px 10px}

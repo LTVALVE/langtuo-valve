@@ -273,14 +273,14 @@ body.lang-en .lbl-en{display:inline}
       <span>LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
     </a>
     <nav class="nav" id="nav">
-      <a href="index.html"><span data-i18n="nav.home"><span data-i18n="breadcrumb.home">首页</span></span></a>
-      <a href="about.html"><span data-i18n="nav.about">关于我们</span></a>
-      <a href="products.html"><span data-i18n="nav.products">产品中心</span></a>
-      <a href="valve-selection.html"><span data-i18n="nav.selection">选型须知</span></a>
-      <a href="capabilities.html"><span data-i18n="nav.capabilities">品控与供应链</span></a>
-      <a href="packaging.html"><span data-i18n="nav.packaging">出口包装</span></a>
-      <a href="blog.html" class="active" data-i18n="nav.blog">博客</a>
-      <a href="contact.html"><span data-i18n="nav.contact">联系我们</span></a>
+      <a href="index.html"><span data-i18n="nav.home"><span data-i18n="breadcrumb.home">Home</span></span></a>
+      <a href="about.html"><span data-i18n="nav.about">About</span></a>
+      <a href="products.html"><span data-i18n="nav.products">Products</span></a>
+      <a href="valve-selection.html"><span data-i18n="nav.selection">Selection Guide</span></a>
+      <a href="capabilities.html"><span data-i18n="nav.capabilities">Quality & Supply</span></a>
+      <a href="packaging.html"><span data-i18n="nav.packaging">Export Packaging</span></a>
+      <a href="blog.html" class="active" data-i18n="nav.blog">Blog</a>
+      <a href="contact.html"><span data-i18n="nav.contact">Contact</span></a>
     </nav>
       <div class="lang-toggle">
         <button class="lang-btn active" id="btn-zh" onclick="switchLang('zh')">中文</button>
@@ -299,7 +299,7 @@ body.lang-en .lbl-en{display:inline}
 <main>
   <section class="breadcrumb">
     <div class="container">
-      <a href="index.html">首页</a><span>&#8250;</span><a href="blog.html"><span data-i18n="breadcrumb.blog">技术博客</span></a><span>&#8250;</span><span><span data-i18n="breadcrumb.current">本篇</span></span>
+      <a href="index.html">首页</a><span>&#8250;</span><a href="blog.html"><span data-i18n="breadcrumb.blog">Blog</span></a><span>&#8250;</span><span><span data-i18n="breadcrumb.current">Current</span></span>
     </div>
   </section>
 
@@ -320,8 +320,8 @@ body.lang-en .lbl-en{display:inline}
       <div class="post-en"><p>Two valves of the same nominal size can have very different flow capacity. Size by pipe diameter alone, and the valve either strangles the line or forces the pump to work harder than it should. The number that actually describes flow capacity is <strong>Cv</strong>, and reading it correctly is the difference between a valve that fits the process and one that has to be replaced after commissioning.</p><h2>What Cv and Kv Actually Mean</h2><p>Cv is the flow coefficient in US customary units: the number of US gallons per minute of water at 60°F that will flow through the valve at a pressure drop of 1 psi. Kv is the metric equivalent: cubic metres per hour of water at 15°C at a pressure drop of 1 bar. Both describe the same physical property — how much flow the valve passes for a given pressure drop — in different units.</p><p>Cv describes the valve's geometry at a given opening. It is not a pressure rating. A valve can be perfectly safe at PN25 and still be the wrong valve for your flow rate.</p><h2>Cv vs Kv: The Conversion</h2><table><thead><tr><th>Conversion</th><th>Formula</th></tr></thead><tbody><tr><td>Kv from Cv</td><td>Kv = Cv × 0.865</td></tr><tr><td>Cv from Kv</td><td>Cv = Kv × 1.156</td></tr></tbody></table><p>A valve quoted at Kv 20 is roughly Cv 23. European and Chinese catalogues usually publish Kv; North American and API-style catalogues usually publish Cv. Convert both quotations to the same unit before comparing anything, because the 15% gap is enough to make the weaker valve look better than it is.</p><h2>Sizing a Valve for Liquid Service</h2><p>For a liquid without flashing or cavitation, the required Cv follows from the flow rate and the allowable pressure drop:</p><p><strong>Cv = Q × √(SG / ΔP)</strong></p><ul><li><strong>Q</strong> — flow rate in US gallons per minute</li><li><strong>SG</strong> — specific gravity of the liquid relative to water (water = 1.0)</li><li><strong>ΔP</strong> — allowable pressure drop across the valve in psi</li></ul><p>Rearranged, the flow a valve will pass is Q = Cv × √(ΔP / SG). The pressure drop in the formula is your <em>design allowance</em>, not the pump's total head. In a control application the valve normally takes 20-50% of the total dynamic pressure drop; in isolation duty the valve sits near full open with minimal drop.</p><p>Then add a margin. For throttling and control duty, select a valve whose Cv is about 1.2 to 1.5 times the calculated requirement so it operates in the 60-80% open band where control is stable. Oversizing fails as well: a valve two sizes too large runs nearly closed, wears the seat in one spot and controls badly.</p><h2>Sizing a Valve for Gas and Steam Service</h2><p>Gas and steam sizing cannot use the liquid formula unmodified, because the fluid expands as it passes the valve. The standard method (IEC 60534 / ISA-75.01) adds an expansion factor Y and the pressure drop ratio x = ΔP / P1, and the result depends on molecular weight, inlet temperature and the ratio of specific heats.</p><p>Two practical points are worth knowing even if you never run the calculation yourself:</p><ul><li><strong>Rule of thumb</strong> — when the pressure drop is below roughly 10% of the inlet absolute pressure, the gas is compressible enough that the liquid formula still gives a usable answer with gas density substituted for specific gravity.</li><li><strong>For anything larger</strong>, give the supplier the complete data set and let standard sizing software handle it. Estimating at high ratios produces a valve that is either starved or oversized, and both are expensive to correct after installation.</li></ul><h2>Choked Flow: Where the Formula Stops Working</h2><p>Every valve reaches a point where lowering the downstream pressure further produces no additional flow. Past that point the flow is <em>choked</em>, and extra pressure drop buys no extra capacity.</p><ul><li><strong>Liquids</strong> choke when the drop is large enough to push the local pressure below vapour pressure — the fluid cavitates or flashes. The threshold depends on the valve's recovery factor FL and the vapour pressure, and is reached around ΔP ≈ FL² × (P1 − vapour pressure).</li><li><strong>Gases and steam</strong> choke when the pressure drop ratio x exceeds roughly 0.5 for most valve types; the exact figure is the valve's xT factor.</li></ul><p>This is why a valve chosen on the assumption that more pressure drop means more flow can fall far short in a high-ratio application. If you are near the choked condition the answer is a larger valve with higher Cv, not more pump pressure.</p><h2>Common Sizing Mistakes</h2><ul><li><b>Using line size as valve size.</b> A DN50 line does not need a DN50 valve. It needs a valve whose Cv matches the flow at your allowable drop.</li><li><b>Mixing Cv and Kv in comparisons.</b> The 15% difference is enough to make one quotation look better than it is.</li><li><b>Ignoring reduced Cv at partial opening.</b> Published Cv is full open. A ball valve at 45° may pass a small fraction of its full-open capacity.</li><li><b>Ignoring viscosity.</b> Standard formulas assume low-viscosity Newtonian liquids. Heavy oils and slurries need a viscosity correction and often a different valve type.</li><li><b>Sizing on pump shut-off head.</b> Use the actual operating differential, not the maximum the pump can produce.</li></ul><h2>Relative Capacity by Valve Type</h2><p>At the same nominal size and full open, valve types differ substantially in capacity. This table is a qualitative shortlisting guide, not a substitute for the catalogue value:</p><table><thead><tr><th>Valve type</th><th>Relative flow capacity</th><th>Typical duty</th></tr></thead><tbody><tr><td>Full-bore ball valve</td><td>Very high</td><td>Isolation, piggable lines</td></tr><tr><td>Gate valve</td><td>High</td><td>On/off isolation</td></tr><tr><td>Wafer butterfly valve</td><td>Medium to high</td><td>Large-line isolation, light throttling</td></tr><tr><td>Globe valve</td><td>Low</td><td>Throttling and frequent regulation</td></tr><tr><td>Needle / metering valve</td><td>Very low</td><td>Fine flow adjustment</td></tr></tbody></table><p>Exact Cv values must come from the manufacturer's catalogue for the specific model, size and seat configuration, because bore, port shape and seat design all change the number.</p><h2>What to Send a Supplier for Correct Sizing</h2><ol><li>Media and state — water, oil, gas, saturated steam, superheated steam</li><li>Required flow rate in your units, with minimum, normal and maximum values</li><li>Inlet pressure and outlet pressure, or the allowable pressure drop</li><li>Operating temperature</li><li>For gas and steam: molecular weight or gas composition, plus specific heat ratio if known</li><li>Line size and connection standard — flanged to ANSI, DIN or JIS, threaded, or welded</li><li>Body, trim and seat material, or the corrosive condition that decides it</li><li>Actuation — manual, pneumatic or electric, and the required fail position</li></ol><p>With these eight items a manufacturer can return a Cv-matched recommendation in one iteration. Without them any quotation is a guess dressed as a price.</p><h2>Frequently Asked Questions</h2><h3>What is the Cv of a valve?</h3><p>Cv (flow coefficient) measures the valve's capacity: it is the number of US gallons per minute of 60°F water that flows through the valve at a 1 psi pressure drop. Cv describes the valve geometry at a given opening; it is not a pressure rating.</p><h3>How do I convert Cv to Kv?</h3><p>Kv = Cv × 0.865, and Cv = Kv × 1.156. A valve quoted at Kv 20 is therefore roughly Cv 23. Convert both quotations to the same unit before comparing capacity.</p><h3>Should I size a valve by pipe diameter?</h3><p>No. Select the valve by the Cv calculated from flow rate, specific gravity and allowable pressure drop. Sizing from line size alone usually leaves the valve oversized or starved.</p><h3>What data do I need to size a valve correctly?</h3><p>Media and state, flow rate at minimum / normal / maximum, inlet and outlet pressures (or allowable ΔP), operating temperature; for gas and steam, molecular weight or composition; line size and connection standard; body, trim and seat materials; and actuation with the required fail position.</p><p>Related guides: <a href="blog-24.html">Valve Pressure Rating Explained: PN vs Class</a> · <a href="blog-25.html">Valves for Steam Applications</a>.</p><p>Quick-reference version: <a href="technical-reference.html">Valve Technical Reference — Cv/Kv, PN vs Class, API 598, steam seats</a>.</p><h2>Ask a Manufacturer</h2><p>Langtuo Valve is a Shenzhen-based industrial valve manufacturer founded in 2009, supplying ball, gate, globe, butterfly, check and control valves in GB, API, ANSI and DIN standards to customers in more than 30 export markets. Our technical team calculates the required Cv for your duty and proposes the valve size and trim that hits it, with the test report and material certificate to match. Send your process data — media, flow, pressures, temperature and line size — to LTVALVE1@126.com or through the contact page, and we will reply with a sized recommendation.</p></div>
 
       <nav class="post-nav">
-        <a href="blog.html" class="next" data-i18n="post.prev">&larr; 返回博客列表</a>
-        <a href="blog-27.html" class="next" data-i18n="post.next">下一篇：阀门出厂检验与试验 &#8594;</a>
+        <a href="blog.html" class="next" data-i18n="post.prev">← Back to Blog</a>
+        <a href="blog-27.html" class="next" data-i18n="post.next">Next: Valve Inspection and Testing Before Shipment →</a>
       </nav>
     </div>
   </section>
@@ -342,25 +342,25 @@ body.lang-en .lbl-en{display:inline}
         <p><span class="lbl-zh">深圳市朗拓阀门有限公司 — 面向全球工业客户的工业阀门供应链服务商。</span><span class="lbl-en">Shenzhen Langtuo Valve Co., Ltd. — an industrial valve supply partner for refining, chemical and utility buyers in more than 30 countries.</span></p>
       </div>
       <div class="footer-col">
-        <h5 data-i18n="footer.products">产品</h5>
-        <a href="control-valve.html" data-i18n="footer.p1">调节阀</a>
-        <a href="gate-valve.html" data-i18n="footer.p2">闸阀</a>
-        <a href="ball-valve.html" data-i18n="footer.p3">球阀</a>
-        <a href="butterfly-valve.html" data-i18n="footer.p4">蝶阀</a>
+        <h5 data-i18n="footer.products">Products</h5>
+        <a href="control-valve.html" data-i18n="footer.p1">Control Valves</a>
+        <a href="gate-valve.html" data-i18n="footer.p2">Gate Valves</a>
+        <a href="ball-valve.html" data-i18n="footer.p3">Ball Valves</a>
+        <a href="butterfly-valve.html" data-i18n="footer.p4">Butterfly Valves</a>
         <a href="steam-trap.html"><span class="lbl-zh">疏水阀</span><span class="lbl-en">Steam traps</span></a>
         <a href="strainer.html"><span class="lbl-zh">过滤器</span><span class="lbl-en">Strainers</span></a>
       </div>
       <div class="footer-col">
-        <h5 data-i18n="footer.company">公司</h5>
-        <a href="about.html" data-i18n="footer.c1">关于我们</a>
-        <a href="capabilities.html" data-i18n="footer.c2">品控与供应链</a>
-        <a href="packaging.html" data-i18n="footer.c5">出口包装</a>
-        <a href="valve-selection.html" data-i18n="footer.c3">选型须知</a>
-        <a href="contact.html" data-i18n="footer.c4">联系我们</a>
+        <h5 data-i18n="footer.company">Company</h5>
+        <a href="about.html" data-i18n="footer.c1">About Us</a>
+        <a href="capabilities.html" data-i18n="footer.c2">Quality & Supply</a>
+        <a href="packaging.html" data-i18n="footer.c5">Export Packaging</a>
+        <a href="valve-selection.html" data-i18n="footer.c3">Selection Guide</a>
+        <a href="contact.html" data-i18n="footer.c4">Contact Us</a>
       </div>
       <div class="footer-col">
         <h5><span class="lbl-zh">资源</span><span class="lbl-en">Resources</span></h5>
-        <a href="blog.html" data-i18n="footer.blog">技术博客</a>
+        <a href="blog.html" data-i18n="footer.blog">Blog</a>
         <a href="technical-reference.html"><span class="lbl-zh">技术速查</span><span class="lbl-en">Technical reference</span></a>
         <a href="cv-calculator.html"><span class="lbl-zh">Cv 计算器</span><span class="lbl-en">Cv calculator</span></a>
         <a href="contact.html"><span class="lbl-zh">获取报价</span><span class="lbl-en">Get a quote</span></a>
@@ -466,6 +466,19 @@ function switchLang(lang) {
 .ltvq-sub{display:none;background:#fff;color:#1f2a3d;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.12);border:1px solid #e3e8f0;}
 .ltvq-wrap:hover .ltvq-sub{display:inline-flex;}
 @media (max-width:640px){.ltvq-btn{font-size:14px;padding:11px 15px;}.ltvq-wrap{right:12px;bottom:12px;}}
+
+/* 2026-12-21 语言按钮防挤压 */
+.lang-btn{white-space:nowrap;flex:0 0 auto}
+
+/* 2026-12-21 英文导航窄屏收紧（静态英文化后标签变长） */
+@media (max-width:980px){
+  .header-inner{gap:6px}
+  .logo{font-size:.86rem;gap:6px}
+  .logo-icon{width:24px;height:24px}
+  .nav{gap:6px}
+  .nav a{font-size:.66rem}
+  .lang-btn{padding:5px 7px;font-size:.72rem}
+}
 </style>
 <script>
 (function(){
