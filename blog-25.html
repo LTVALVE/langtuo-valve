@@ -234,6 +234,10 @@ body.lang-en .post-en{display:block}
       <a href="blog.html" class="active">博客</a>
       <a href="contact.html"><span data-i18n="nav.contact">联系我们</span></a>
     </nav>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
     <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
@@ -369,6 +373,7 @@ var i18n = {
 function switchLang(lang) {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.body.classList.toggle('lang-en', lang === 'en');
+  try{localStorage.setItem('ltv_lang', lang);}catch(e){}
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
@@ -383,6 +388,14 @@ function switchLang(lang) {
   }
 }
 
+
+(function(){
+  var m = location.search.match(/[?&]lang=(zh|en)/);
+  var s = null;
+  try{ s = localStorage.getItem('ltv_lang'); }catch(e){}
+  var lang = m ? m[1] : (s === 'zh' || s === 'en' ? s : ((navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'));
+  switchLang(lang);
+})();
 </script>
 <!-- ===== CRO: floating quote CTA (injected) ===== -->
 <div id="ltvqWrap" class="ltvq-wrap" aria-label="Quote">
