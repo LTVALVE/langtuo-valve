@@ -564,17 +564,22 @@ function switchLang(lang) {
 
 <!--email_on-->
 <script>
-/* body-lang-init: 与语言切换保持一致，保证双语标签显隐正确 */
+/* body-lang-init: 统一语言解析并立即应用，保证正文与双语标签状态一致 */
 (function(){
+  var l = 'en';
   try {
     var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
-    var l = m ? m[1] : (localStorage.getItem('ltv_lang') || '');
-    if (!l || (l !== 'zh' && l !== 'en' && l !== 'th')) {
+    var s = '';
+    try { s = localStorage.getItem('ltv_lang') || ''; } catch (e) {}
+    if (m && m[1]) { l = m[1]; }
+    else if (s === 'zh' || s === 'en' || s === 'th') { l = s; }
+    else {
       var n = (navigator.language || 'en').toLowerCase();
       l = n.indexOf('zh') === 0 ? 'zh' : (n.indexOf('th') === 0 ? 'th' : 'en');
     }
-    document.body.classList.toggle('lang-en', l !== 'zh');
+    if (typeof switchLang === 'function') { switchLang(l); }
   } catch (e) {}
+  try { document.body.classList.toggle('lang-en', l !== 'zh'); } catch (e) {}
 })();
 </script>
 </body>
