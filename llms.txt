@@ -59,3 +59,5 @@
 - [How to Choose Valves for Steam Applications](https://www.langtuovalve.com/blog-25.html): Valves for steam - saturated vs superheated, types, materials and failures.
 - [Valve Cv and Kv Explained](https://www.langtuovalve.com/blog-26.html): Cv vs Kv, the 1.156 conversion, sizing formulas for liquid and gas, choked flow.
 - [Valve Inspection and Testing Before Shipment](https://www.langtuovalve.com/blog-27.html): Shell, seat and backseat tests, API 598 and EN 12266-1 criteria, pre-shipment documents.
+
+- [Valve Cv and Kv Calculator](https://www.langtuovalve.com/cv-calculator.html): required Cv and Kv from flow, specific gravity and pressure drop, with Cv to Kv conversion.

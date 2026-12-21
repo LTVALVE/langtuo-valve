@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valve Cv Calculator: Size a Valve from Flow and Pressure Drop | Langtuo Valve</title>
+<meta name="description" content="Free valve Cv and Kv calculator for liquid service. Convert Cv to Kv, work out the Cv a duty needs from flow rate, specific gravity and allowable pressure drop, then pick the valve size that keeps the plug at 60 to 80 percent travel.">
+<meta name="keywords" content="valve Cv calculator, valve Kv calculator, Cv to Kv converter, valve sizing calculator, flow coefficient calculator, Cv formula, Kv formula, valve sizing for liquid">
+<meta name="author" content="Shenzhen Langtuo Valve Co., Ltd">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.langtuovalve.com/cv-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/cv-calculator.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/cv-calculator.html" />
+<meta property="og:title" content="Valve Cv Calculator: Size a Valve from Flow and Pressure Drop | Langtuo Valve">
+<meta property="og:description" content="Free valve Cv and Kv calculator for liquid service. Convert Cv to Kv, work out the Cv a duty needs from flow rate, specific gravity and allowable pressure drop, then pick the valve size that keeps the plug at 60 to 80 percent travel.">
+<meta property="og:url" content="https://www.langtuovalve.com/cv-calculator.html">
+<meta property="og:image" content="https://www.langtuovalve.com/images/pneumatic-control-valve.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shenzhen Langtuo Valve Co., Ltd">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Segoe UI','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;line-height:1.6;color:#33415c;background:#ffffff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+:root{
+  --bg-primary:#ffffff;--bg-secondary:#f4f7fb;--bg-card:#ffffff;--bg-card-hover:#eef3f9;
+  --border:#dbe4f0;--text-primary:#1f2a3d;--text-secondary:#5b6b82;--text-muted:#8494ab;
+  --accent:#1e6fd9;--accent-glow:rgba(30,111,217,.12);--accent-2:#0d4f96;
+  --radius:8px;--radius-lg:16px;--shadow:0 4px 16px rgba(22,38,63,.08);
+  --shadow-lg:0 10px 32px rgba(22,38,63,.12);--transition:all .3s ease;
+  --max-width:1200px;
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 24px}
+
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:var(--transition)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:var(--max-width);margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:700;color:var(--text-primary);white-space:nowrap}
+.logo-icon{width:36px;height:36px;flex-shrink:0}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{font-size:.9rem;color:var(--text-secondary);transition:var(--transition);font-weight:500}
+.nav a:hover{color:var(--accent)}
+.nav a.active{color:var(--accent)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--text-primary);border-radius:2px;transition:var(--transition)}
+
+.breadcrumb{background:var(--bg-secondary);padding:16px 0;border-bottom:1px solid var(--border)}
+.breadcrumb .container{display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.85rem}
+.breadcrumb a{color:var(--accent);font-weight:500}
+
+.post-hero{padding:64px 0 40px;background:linear-gradient(135deg,#ffffff 0%,#eef3f9 60%,#f6f9fc 100%);border-bottom:1px solid var(--border)}
+.post-hero h1{font-size:2.1rem;font-weight:800;color:var(--text-primary);max-width:860px;line-height:1.35;margin-bottom:16px}
+.post-meta{display:flex;flex-wrap:wrap;gap:20px;color:var(--text-muted);font-size:.85rem}
+
+.post-body{padding:48px 0 80px}
+.post-content{max-width:820px;margin:0 auto}
+.post-content h2{font-size:1.45rem;font-weight:700;color:var(--text-primary);margin:44px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:10px}
+.post-content h2 .en{font-size:.9rem;color:var(--text-muted);font-weight:400}
+.post-content h3{font-size:1.15rem;font-weight:600;color:var(--text-secondary);margin:28px 0 12px}
+.post-content p{margin-bottom:16px;color:var(--text-secondary);line-height:1.85}
+.post-content strong{color:var(--text-primary);font-weight:600}
+.post-content ul,.post-content ol{margin:16px 0;padding-left:24px}
+.post-content li{margin-bottom:10px;color:var(--text-secondary);line-height:1.75}
+.post-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.9rem}
+.post-content th,.post-content td{padding:12px 16px;border:1px solid var(--border);text-align:left}
+.post-content th{background:var(--bg-secondary);font-weight:600;color:var(--text-primary)}
+.post-content td{color:var(--text-secondary)}
+.post-content tr:nth-child(even){background:var(--bg-secondary)}
+.post-content blockquote{border-left:4px solid var(--accent);background:var(--bg-secondary);padding:16px 20px;margin:24px 0;border-radius:0 var(--radius) var(--radius) 0;color:var(--text-secondary)}
+.post-content blockquote p{margin:0}
+
+.en-summary{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 32px;margin:48px 0 0}
+.en-summary h3{color:var(--text-primary);font-size:1.1rem;margin-bottom:12px}
+.en-summary p{font-size:.92rem;color:var(--text-secondary);line-height:1.8;margin-bottom:12px}
+
+.post-cta{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#fff;padding:40px 32px;border-radius:var(--radius-lg);margin:48px 0 0;text-align:center}
+.post-cta h3{color:#fff;font-size:1.3rem;margin-bottom:12px}
+.post-cta p{color:rgba(255,255,255,.9);margin-bottom:20px}
+.post-cta .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;background:#fff;color:var(--accent);font-weight:600;border-radius:var(--radius);transition:var(--transition)}
+.post-cta .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+
+.post-nav{max-width:820px;margin:32px auto 0;display:flex;justify-content:space-between;gap:16px}
+.post-nav a{flex:1;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;transition:var(--transition);font-size:.9rem;color:var(--text-secondary)}
+.post-nav a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+
+.footer{background:var(--text-primary);color:#fff;padding:60px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.footer-brand p{color:rgba(255,255,255,.7);font-size:.9rem;margin-top:12px;max-width:280px;line-height:1.7}
+.footer-col h5{font-size:.9rem;font-weight:600;margin-bottom:16px;color:#fff}
+.footer-col a{display:block;color:rgba(255,255,255,.7);font-size:.85rem;margin-bottom:10px;transition:var(--transition)}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,.5);font-size:.8rem}
+
+@media (max-width:768px){
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--border);box-shadow:var(--shadow-lg)}
+  .nav.open{display:flex}
+  .menu-toggle{display:flex}
+  .post-hero h1{font-size:1.55rem}
+  .post-content{padding:0 8px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .post-nav{flex-direction:column}
+}
+.lang-btn{background:none;border:none;cursor:pointer;padding:6px 14px;white-space:nowrap;font-size:.82rem;font-weight:600;color:var(--text-secondary);border-radius:16px;transition:var(--transition)}
+.lang-btn.active{background:var(--accent);color:#fff}
+.lang-toggle{display:flex;align-items:center;gap:4px;margin-right:12px;flex-shrink:0}
+.post-en{display:none}
+body.lang-en .post-zh{display:none}
+body.lang-en .post-en{display:block}
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
+
+/* Cv 计算器 */
+.cvcalc{max-width:840px;margin:8px 0 36px;background:#f7fafd;border:1px solid #dbe6f5;border-radius:12px;padding:22px 24px 18px}
+.cvcalc-head strong{display:block;font-size:1.02rem;color:#1f2a3d;margin-bottom:4px}
+.cvcalc-sub{display:block;font-size:.84rem;color:#6b7c93;line-height:1.6;margin-bottom:16px}
+.cvcalc-row{margin-bottom:12px}
+.cvcalc-row select{font:inherit;font-size:.9rem;padding:8px 10px;border:1px solid #cddcef;border-radius:8px;background:#fff;color:#1f2a3d}
+.cvcalc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 16px;margin-bottom:16px}
+.cvcalc-grid label{display:block;font-size:.82rem;color:#55657c}
+.cvcalc-grid label span{display:block;margin-bottom:5px}
+.cvcalc-grid label span.lbl-en{display:none}
+body.lang-en .cvcalc-grid label span.lbl-zh{display:none}
+body.lang-en .cvcalc-grid label span.lbl-en{display:block}
+.cvcalc-grid input{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;padding:9px 10px;border:1px solid #cddcef;border-radius:8px;background:#fff;color:#1f2a3d}
+.cvcalc-grid em{display:inline-block;margin-top:5px;font-style:normal;font-size:.76rem;color:#8595a8}
+.cvcalc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;background:#fff;border:1px solid #dbe6f5;border-radius:10px;padding:14px 16px}
+.cvcalc-out div{font-size:.8rem;color:#6b7c93}
+.cvcalc-out b{display:block;margin-top:6px;font-size:1.3rem;color:#1e6fd9;font-variant-numeric:tabular-nums}
+.cvcalc-note{font-size:.78rem;color:#8595a8;line-height:1.7;margin:14px 0 0}
+.cvcalc-msg{min-height:18px;margin:8px 0 0;font-size:.8rem;color:#c2410c}
+.lbl-en{display:none}
+body.lang-en .lbl-zh{display:none}
+body.lang-en .lbl-en{display:inline}
+
+/* nav-fit-2026-12-21: keep logo and nav from colliding between 968px and 1280px */
+.header-inner{gap:12px}
+.logo{flex-shrink:0}
+@media (max-width:1280px){
+  .logo{font-size:1rem}
+  .logo-icon{width:30px;height:30px}
+  .nav{gap:16px}
+  .nav a{font-size:.84rem}
+}
+@media (max-width:1100px){
+  .logo{font-size:.92rem;gap:8px}
+  .logo-icon{width:26px;height:26px}
+  .nav{gap:8px}
+  .nav a{font-size:.72rem}
+}
+
+/* footer-i18n-2026-12-21: 双语标签显隐 + 页脚四列 */
+.lbl-en{display:none}
+body.lang-en .lbl-zh{display:none}
+body.lang-en .lbl-en{display:inline}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-col a{display:block;margin-bottom:10px}
+@media(max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:640px){
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0SVSG88TCB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0SVSG88TCB');
+</script>
+
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Shenzhen Langtuo Valve Co., Ltd",
+  "url": "https://www.langtuovalve.com",
+  "description": "Chinese industrial valve manufacturer and exporter since 2009. Ball, gate, globe, butterfly, check, control and thermal-oil valves with pneumatic and electric actuation. 50+ product models, GB/API/ANSI/DIN standards, OEM/ODM supply to 30+ export countries including Vietnam, Thailand, Malaysia, Indonesia, Philippines, Russia, Saudi Arabia and UAE.",
+  "foundingDate": "2009",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "LTVALVE1@126.com",
+    "availableLanguage": [
+      "English",
+      "Chinese"
+    ]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Shenzhen",
+    "addressRegion": "Guangdong",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Valve Cv and Kv Calculator",
+  "url": "https://www.langtuovalve.com/cv-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Calculates the Cv and Kv a liquid duty requires from flow rate, specific gravity and allowable pressure drop, and converts between Cv and Kv.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Shenzhen Langtuo Valve Co., Ltd",
+    "url": "https://www.langtuovalve.com"
+  },
+  "inLanguage": [
+    "en",
+    "zh-CN"
+  ],
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.langtuovalve.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.langtuovalve.com/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cv calculator",
+      "item": "https://www.langtuovalve.com/cv-calculator.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between Cv and Kv?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two unit systems for one flow capacity. Cv is US gallons per minute of 60 degrees F water at a 1 psi drop; Kv is cubic metres per hour of 15 degrees C water at a 1 bar drop. Convert with Kv = Cv x 0.865."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which formula does this calculator use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard liquid equation Cv = Q x square root of SG divided by dP. Keep Q and dP in one unit system: metric gives Kv directly, multiply by 1.156 for Cv; US units give Cv directly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I turn the Cv into a valve size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the required Cv by 0.7 to get the rated Cv to look for, then pick the size whose catalogue Cv is just above it, so the plug sits near 70 percent travel at maximum flow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this calculator for gas or steam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Gas and steam depend on whether flow is choked and need a different equation and correction factors; the liquid formula undersizes the valve. The final figure should come from the manufacturer using actual fluid data."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="lang-en">
+<!--email_off-->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"/>
+        <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"/>
+      </svg>
+      <span>LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html"><span data-i18n="nav.home"><span data-i18n="breadcrumb.home">首页</span></span></a>
+      <a href="about.html"><span data-i18n="nav.about">关于我们</span></a>
+      <a href="products.html"><span data-i18n="nav.products">产品中心</span></a>
+      <a href="valve-selection.html"><span data-i18n="nav.selection">选型须知</span></a>
+      <a href="capabilities.html"><span data-i18n="nav.capabilities">品控与供应链</span></a>
+      <a href="packaging.html"><span data-i18n="nav.packaging">出口包装</span></a>
+      <a href="blog.html" class="active" data-i18n="nav.blog">博客</a>
+      <a href="contact.html"><span data-i18n="nav.contact">联系我们</span></a>
+    </nav>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<div style="background:#1e6fd9;color:#fff;text-align:center;padding:12px 20px;font-size:.92rem;line-height:1.7;">
+  เรารองรับการสอบถามเป็นภาษาไทย — ส่งสเปก (ขนาด/วัสดุ/แรงดัน/จำนวน) มาได้เลย ใบเสนอราคาภายใน 24 ชั่วโมง &nbsp;·&nbsp; <a href="thailand-valve-supplier.html" style="color:#fff;text-decoration:underline;font-weight:600;">หน้ารวมสำหรับลูกค้าไทย</a> &nbsp;·&nbsp; อีเมล: LTVALVE1@126.com
+</div>
+<main>
+  <section class="breadcrumb">
+    <div class="container">
+      <a href="index.html"><span class="lbl-zh">首页</span><span class="lbl-en">Home</span></a><span>&#8250;</span><a href="blog.html"><span class="lbl-zh">技术博客</span><span class="lbl-en">Blog</span></a><span>&#8250;</span><span><span class="lbl-zh">Cv 计算器</span><span class="lbl-en">Cv calculator</span></span>
+    </div>
+  </section>
+
+  <section class="post-hero">
+    <div class="container">
+      <h1><span class="lbl-en">Valve Cv Calculator: Required Cv, Kv and Valve Size</span><span class="lbl-zh">阀门 Cv 在线计算器：算出所需 Cv、Kv 与选阀口径</span></h1>
+      <div class="post-meta"><span>📅 2026-12-21</span><span>👥 <span class="lbl-zh">朗拓阀门技术团队</span><span class="lbl-en">Langtuo Engineering Team</span></span><span>🧮 <span class="lbl-zh">在线工具</span><span class="lbl-en">Online tool</span></span></div>
+    </div>
+  </section>
+
+  <section class="post-body">
+    <div class="post-content">
+      <div class="post-zh">
+<div class="cvcalc">
+  <div class="cvcalc-head">
+    <strong><span class="lbl-zh">Cv 与 Kv 在线计算器（液体工况）</span><span class="lbl-en">Cv / Kv calculator for liquid service</span></strong>
+    <span class="cvcalc-sub"><span class="lbl-zh">输入流量、相对密度与允许压降，反算出这一工况需要的 Cv 与 Kv，并给出按 70% 开度选阀时的额定 Cv 参考值。</span><span class="lbl-en">Enter flow, specific gravity and allowable pressure drop to get the Cv and Kv the duty needs, plus the rated Cv to look for when you want the plug at about 70 percent travel.</span></span>
+  </div>
+  <div class="cvcalc-row">
+    <label><span class="lbl-zh">单位制</span><span class="lbl-en">Units</span>
+      <select class="cv-unit">
+        <option value="metric">Metric — m³/h, bar</option>
+        <option value="us">US — gpm, psi</option>
+      </select>
+    </label>
+  </div>
+  <div class="cvcalc-grid">
+    <label><span class="lbl-zh">流量 Q</span><span class="lbl-en">Flow rate Q</span>
+      <input class="cv-q" type="number" min="0" step="any" value="20"><em class="cv-uq">m³/h</em></label>
+    <label><span class="lbl-zh">相对密度 SG</span><span class="lbl-en">Specific gravity SG</span>
+      <input class="cv-sg" type="number" min="0" step="any" value="1"><em>1.0 = water</em></label>
+    <label><span class="lbl-zh">允许压降 ΔP</span><span class="lbl-en">Allowable drop ΔP</span>
+      <input class="cv-dp" type="number" min="0" step="any" value="0.5"><em class="cv-udp">bar</em></label>
+  </div>
+  <div class="cvcalc-out">
+    <div><span class="lbl-zh">所需 Kv</span><span class="lbl-en">Required Kv</span><b class="cv-okv">28.3</b></div>
+    <div><span class="lbl-zh">所需 Cv</span><span class="lbl-en">Required Cv</span><b class="cv-ocv">32.7</b></div>
+    <div><span class="lbl-zh">建议额定 Cv（70% 开度）</span><span class="lbl-en">Suggested rated Cv at 70% travel</span><b class="cv-orated">46.7</b></div>
+  </div>
+  <p class="cvcalc-note"><span class="lbl-zh">换算关系：Kv = Cv × 0.865，Cv = Kv × 1.156。压降占进口压力比例过大时要另行核对闪蒸与气蚀。</span><span class="lbl-en">Conversion: Kv = Cv × 0.865 and Cv = Kv × 1.156. When the drop is a large share of inlet pressure, check flashing and cavitation separately.</span></p>
+  <p class="cvcalc-msg" role="status"><span class="lbl-zh"></span><span class="lbl-en"></span></p>
+</div>
+
+<h2>公式与口径</h2>
+<table>
+<thead><tr><th>体系</th><th>公式</th><th>参数口径</th></tr></thead>
+<tbody>
+<tr><td>Cv（美制）</td><td>Cv = Q × √(SG / ΔP)</td><td>Q 为美制加仑/分钟，ΔP 为 psi</td></tr>
+<tr><td>Kv（公制）</td><td>Kv = Q × √(SG / ΔP)</td><td>Q 为立方米/小时，ΔP 为 bar</td></tr>
+<tr><td>互换</td><td>Kv = Cv × 0.865；Cv = Kv × 1.156</td><td>60°F 水与 15°C 水的基准差异</td></tr>
+</tbody>
+</table>
+<p>Cv 的定义是：60°F 的水在 1 psi 压差下每分钟通过的美制加仑数。Kv 用公制复述同一件事：15°C 的水在 1 bar 压差下每小时通过的立方米数。两个数字描述的是同一个流通能力，只是单位体系不同，所以可以按固定系数互换。</p>
+<h2>两个算例</h2>
+<table>
+<thead><tr><th>算例</th><th>输入</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>公制，冷却水支管</td><td>20 m³/h，SG 1.0，允许压降 0.5 bar</td><td>Kv 28.3，Cv 32.7，按 70% 开度可选额定 Cv 约 47</td></tr>
+<tr><td>美制，泵出口旁路</td><td>200 gpm，SG 1.0，允许压降 5 psi</td><td>Cv 89.4，Kv 77.4，按 70% 开度可选额定 Cv 约 128</td></tr>
+</tbody>
+</table>
+<h2>压降怎么取</h2>
+<p>ΔP 是你允许阀门吃掉的压降，不是泵的总扬程。调节工况一般取系统总动压降的 20%–50%；隔离工况阀门接近全开，取值可以很小。压降取得越保守（数值越小），算出的 Cv 越大，阀门口径和成本随之上升；取得过大则阀门长期在小开度工作，冲蚀和噪音都会加重。</p>
+<h2>常见错误</h2>
+<ul>
+<li>把泵扬程当压降代入，算出的 Cv 偏小，实际无法通过设计流量。</li>
+<li>忽略相对密度。介质换成盐水、导热油或糖浆后，SG 可能到 1.2 甚至 1.4，Cv 要相应放大。</li>
+<li>把厂家样本上的额定 Cv 直接当作工作 Cv。工作点应落在额定的 60%–80%，留出调节余量。</li>
+<li>压降接近进口压力的工况没有单独核对闪蒸与气蚀，阀门几个月就穿孔。</li>
+</ul>
+<h2>算完还要核对什么</h2>
+<p>计算器只解决流通能力这一项。选型还要看介质与温度决定的阀体与密封面材质、连接标准与法兰等级、以及气动或电动执行机构的失效位置。相关口径可对照<a href="technical-reference.html">技术速查页</a>、<a href="blog-26.html">Cv 与 Kv 详解</a>与<a href="blog-27.html">出货前检验与试验</a>。</p>
+<h2>常见问题</h2>
+<p>需要按实际工况核对时，把介质、最小/正常/最大流量、进出口压力或许用压降、温度与管径发到 LTVALVE1@126.com，我们回一份带 Cv 匹配与试压报告的选型建议。</p>
+<h3>Cv 和 Kv 有什么区别？</h3>
+<p>同一个流通能力的两种单位表述。Cv 用美制单位：60°F 的水在 1 psi 压降下每分钟通过多少美制加仑；Kv 用公制：15°C 的水在 1 bar 压降下每小时通过多少立方米。互换系数为 Kv = Cv × 0.865。</p>
+<h3>这个计算器用的是哪个公式？</h3>
+<p>液体工况的经典公式 Cv = Q × √(SG / ΔP)。Q 与 ΔP 必须与所选单位制一致：公制下 Q 用 m³/h、ΔP 用 bar，得到的是 Kv，再乘 1.156 换算成 Cv；美制下 Q 用 gpm、ΔP 用 psi，直接得到 Cv。</p>
+<h3>算出 Cv 以后怎么定阀门口径？</h3>
+<p>先按算出的 Cv 除以 0.7 得到建议的额定 Cv，再在样本里找额定 Cv 略大于该值的阀门口径。这样在最大流量时阀门大约开到 70%，往下还有调节余量，不会一开就饱和。</p>
+<h3>气体和蒸汽能用这个计算器吗？</h3>
+<p>不能。气体与蒸汽要按临界压比判断是否达到阻塞流，公式和修正系数都不同，用液体公式算会明显偏小。蒸汽工况的选型逻辑另见蒸汽系统阀门选型一文，具体口径建议由厂家按介质参数核算。</p>
+</div>
+      <div class="post-en">
+<p>Working out the Cv a duty needs is arithmetic, not judgement: flow rate, specific gravity and the pressure drop you are willing to spend across the valve. The calculator below does that arithmetic and also gives you the rated Cv to look for, so you can go straight to a catalogue and pick a size.</p>
+
+<div class="cvcalc">
+  <div class="cvcalc-head">
+    <strong><span class="lbl-zh">Cv 与 Kv 在线计算器（液体工况）</span><span class="lbl-en">Cv / Kv calculator for liquid service</span></strong>
+    <span class="cvcalc-sub"><span class="lbl-zh">输入流量、相对密度与允许压降，反算出这一工况需要的 Cv 与 Kv，并给出按 70% 开度选阀时的额定 Cv 参考值。</span><span class="lbl-en">Enter flow, specific gravity and allowable pressure drop to get the Cv and Kv the duty needs, plus the rated Cv to look for when you want the plug at about 70 percent travel.</span></span>
+  </div>
+  <div class="cvcalc-row">
+    <label><span class="lbl-zh">单位制</span><span class="lbl-en">Units</span>
+      <select class="cv-unit">
+        <option value="metric">Metric — m³/h, bar</option>
+        <option value="us">US — gpm, psi</option>
+      </select>
+    </label>
+  </div>
+  <div class="cvcalc-grid">
+    <label><span class="lbl-zh">流量 Q</span><span class="lbl-en">Flow rate Q</span>
+      <input class="cv-q" type="number" min="0" step="any" value="20"><em class="cv-uq">m³/h</em></label>
+    <label><span class="lbl-zh">相对密度 SG</span><span class="lbl-en">Specific gravity SG</span>
+      <input class="cv-sg" type="number" min="0" step="any" value="1"><em>1.0 = water</em></label>
+    <label><span class="lbl-zh">允许压降 ΔP</span><span class="lbl-en">Allowable drop ΔP</span>
+      <input class="cv-dp" type="number" min="0" step="any" value="0.5"><em class="cv-udp">bar</em></label>
+  </div>
+  <div class="cvcalc-out">
+    <div><span class="lbl-zh">所需 Kv</span><span class="lbl-en">Required Kv</span><b class="cv-okv">28.3</b></div>
+    <div><span class="lbl-zh">所需 Cv</span><span class="lbl-en">Required Cv</span><b class="cv-ocv">32.7</b></div>
+    <div><span class="lbl-zh">建议额定 Cv（70% 开度）</span><span class="lbl-en">Suggested rated Cv at 70% travel</span><b class="cv-orated">46.7</b></div>
+  </div>
+  <p class="cvcalc-note"><span class="lbl-zh">换算关系：Kv = Cv × 0.865，Cv = Kv × 1.156。压降占进口压力比例过大时要另行核对闪蒸与气蚀。</span><span class="lbl-en">Conversion: Kv = Cv × 0.865 and Cv = Kv × 1.156. When the drop is a large share of inlet pressure, check flashing and cavitation separately.</span></p>
+  <p class="cvcalc-msg" role="status"><span class="lbl-zh"></span><span class="lbl-en"></span></p>
+</div>
+
+<h2>Formulas and units</h2>
+<table>
+<thead><tr><th>System</th><th>Formula</th><th>Units</th></tr></thead>
+<tbody>
+<tr><td>Cv (US)</td><td>Cv = Q × √(SG / ΔP)</td><td>Q in US gallons per minute, ΔP in psi</td></tr>
+<tr><td>Kv (metric)</td><td>Kv = Q × √(SG / ΔP)</td><td>Q in cubic metres per hour, ΔP in bar</td></tr>
+<tr><td>Conversion</td><td>Kv = Cv × 0.865; Cv = Kv × 1.156</td><td>Difference between the 60°F and 15°C water basis</td></tr>
+</tbody>
+</table>
+<p>Cv is defined as the number of US gallons per minute of 60°F water that pass with a 1 psi drop. Kv says the same thing in metric: cubic metres per hour of 15°C water at a 1 bar drop. Both numbers describe one flow capacity, which is why a fixed factor converts between them.</p>
+<h2>Two worked examples</h2>
+<table>
+<thead><tr><th>Case</th><th>Input</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>Metric, cooling water branch</td><td>20 m³/h, SG 1.0, allowable drop 0.5 bar</td><td>Kv 28.3, Cv 32.7, choose a rated Cv around 47 for 70 percent travel</td></tr>
+<tr><td>US, pump discharge bypass</td><td>200 gpm, SG 1.0, allowable drop 5 psi</td><td>Cv 89.4, Kv 77.4, choose a rated Cv around 128</td></tr>
+</tbody>
+</table>
+<h2>Which pressure drop to use</h2>
+<p>ΔP is the drop you allow the valve to take, not the pump head. For a control duty, take 20 to 50 percent of the system's total dynamic drop. For isolation duty the valve runs almost fully open and the drop can be small. A smaller assumed drop produces a larger Cv, a bigger valve and a higher price; assuming too much drop leaves the valve throttling near closed, where erosion and noise get worse.</p>
+<h2>Mistakes that show up in real enquiries</h2>
+<ul>
+<li>Substituting pump head for pressure drop. The Cv comes out too small and the design flow never passes.</li>
+<li>Ignoring specific gravity. Brine, thermal oil or syrup can reach 1.2 to 1.4, and the Cv has to grow with it.</li>
+<li>Treating the catalogue rated Cv as the working Cv. The duty point should sit at 60 to 80 percent of rated.</li>
+<li>Not checking flashing and cavitation when the drop is close to the inlet pressure. The trim can perforate within months.</li>
+</ul>
+<h2>What the number does not cover</h2>
+<p>The calculator settles flow capacity only. Selection still depends on body and seat materials set by the fluid and temperature, the connection standard and flange rating, and the fail position of the actuator. For those, see the <a href="technical-reference.html">technical reference page</a>, the <a href="blog-26.html">Cv and Kv guide</a> and the note on <a href="blog-27.html">inspection and testing before shipment</a>.</p>
+<h2>Questions we get with the calculation</h2>
+<p>If you would rather have the duty checked, send fluid, minimum, normal and maximum flow, inlet and outlet pressure or allowable drop, temperature and line size to LTVALVE1@126.com. We reply with a Cv-matched recommendation and the test report that goes with it.</p>
+<h3>What is the difference between Cv and Kv?</h3>
+<p>Two unit systems for one flow capacity. Cv is US gallons per minute of 60°F water at a 1 psi drop; Kv is cubic metres per hour of 15°C water at a 1 bar drop. Convert with Kv = Cv × 0.865.</p>
+<h3>Which formula does this calculator use?</h3>
+<p>The standard liquid equation Cv = Q × √(SG / ΔP). Keep Q and ΔP in one unit system: metric gives Kv directly, multiply by 1.156 for Cv; US units give Cv directly.</p>
+<h3>How do I turn the Cv into a valve size?</h3>
+<p>Divide the required Cv by 0.7 to get the rated Cv to look for, then pick the size whose catalogue Cv is just above it. At maximum flow the plug then sits near 70 percent travel, with room to open further.</p>
+<h3>Can I use this for gas or steam?</h3>
+<p>No. Gas and steam depend on whether the flow is choked, which needs a different equation and correction factors; the liquid formula will undersize the valve. Steam selection is covered separately, and the final figure should come from the manufacturer using the actual fluid data.</p>
+</div>
+
+      <nav class="post-nav">
+        <a href="blog.html" class="next" data-i18n="post.prev">&larr; 返回博客列表</a>
+        <a href="contact.html" class="next"><span class="lbl-zh">获取选型与报价</span><span class="lbl-en">Send the duty, get a size and a price</span> &#8594;</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px">
+            <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"></rect>
+            <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"></circle>
+          </svg>
+          <span style="color:#fff;font-weight:700">LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+        </a>
+        <p><span class="lbl-zh">深圳市朗拓阀门有限公司 — 面向全球工业客户的工业阀门供应链服务商。</span><span class="lbl-en">Shenzhen Langtuo Valve Co., Ltd. — an industrial valve supply partner for refining, chemical and utility buyers in more than 30 countries.</span></p>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.products">产品</h5>
+        <a href="control-valve.html" data-i18n="footer.p1">调节阀</a>
+        <a href="gate-valve.html" data-i18n="footer.p2">闸阀</a>
+        <a href="ball-valve.html" data-i18n="footer.p3">球阀</a>
+        <a href="butterfly-valve.html" data-i18n="footer.p4">蝶阀</a>
+        <a href="steam-trap.html"><span class="lbl-zh">疏水阀</span><span class="lbl-en">Steam traps</span></a>
+        <a href="strainer.html"><span class="lbl-zh">过滤器</span><span class="lbl-en">Strainers</span></a>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.company">公司</h5>
+        <a href="about.html" data-i18n="footer.c1">关于我们</a>
+        <a href="capabilities.html" data-i18n="footer.c2">品控与供应链</a>
+        <a href="packaging.html" data-i18n="footer.c5">出口包装</a>
+        <a href="valve-selection.html" data-i18n="footer.c3">选型须知</a>
+        <a href="contact.html" data-i18n="footer.c4">联系我们</a>
+      </div>
+      <div class="footer-col">
+        <h5><span class="lbl-zh">资源</span><span class="lbl-en">Resources</span></h5>
+        <a href="blog.html" data-i18n="footer.blog">技术博客</a>
+        <a href="technical-reference.html"><span class="lbl-zh">技术速查</span><span class="lbl-en">Technical reference</span></a>
+        <a href="cv-calculator.html"><span class="lbl-zh">Cv 计算器</span><span class="lbl-en">Cv calculator</span></a>
+        <a href="contact.html"><span class="lbl-zh">获取报价</span><span class="lbl-en">Get a quote</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Shenzhen Langtuo Valve Co., Ltd. <span data-i18n="footer.rights">All Rights Reserved.</span></p>
+      <p data-i18n="footer.addr">深圳市龙岗区坂田街道坂田社区黄君山远雄大厦2栋3A11 · 深圳 · 中国</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll', function(){
+  var header = document.getElementById('header');
+  if (window.scrollY > 60) { header.style.height = '56px'; }
+  else { header.style.height = '64px'; }
+});
+var navLinks = document.querySelectorAll('.nav a');
+for (var i = 0; i < navLinks.length; i++){
+  navLinks[i].addEventListener('click', function(){
+    document.getElementById('nav').classList.remove('open');
+  });
+}
+</script>
+<script>
+var i18n = {
+  zh: {
+    'nav.home':'首页','nav.about':'关于我们','nav.products':'产品中心','nav.selection':'选型须知',
+    'nav.capabilities':'品控与供应链','nav.packaging':'出口包装','nav.blog':'博客','nav.contact':'联系我们',
+    'footer.products':'产品','footer.p1':'调节阀','footer.p2':'闸阀','footer.p3':'球阀','footer.p4':'蝶阀',
+    'footer.company':'公司','footer.c1':'关于我们','footer.c2':'品控与供应链','footer.c5':'出口包装',
+    'footer.c3':'选型须知','footer.c4':'联系我们','footer.resources':'资源','footer.blog':'技术博客',
+    'footer.guide':'选型指南','footer.quote':'获取报价',
+    'breadcrumb.home':'首页','breadcrumb.blog':'技术博客','breadcrumb.current':'本篇',
+    'blog.title':'技术博客','blog.subtitle':'面向东南亚市场的工业阀门采购指南、选型对比与应用案例',
+    'post.title':'Valve Cv and Kv Explained: Flow Coefficient and Valve Sizing Basics',
+    'post.cat':'🛠 Valve Selection · Technical Guide',
+    'post.ctaTitle':'需要针对具体项目选型？',
+    'post.ctaText':'我们的技术团队可免费提供阀型推荐与报价清单。',
+    'post.ctaBtn':'联系我们 →',
+    'post.prev':'← 返回博客列表',
+    'post.next':'下一篇：阀门出厂检验与试验 →',
+  },
+  en: {
+    'nav.home':'Home','nav.about':'About','nav.products':'Products','nav.selection':'Selection Guide',
+    'nav.capabilities':'Quality & Supply','nav.packaging':'Export Packaging','nav.blog':'Blog','nav.contact':'Contact',
+    'footer.products':'Products','footer.p1':'Control Valves','footer.p2':'Gate Valves','footer.p3':'Ball Valves','footer.p4':'Butterfly Valves',
+    'footer.company':'Company','footer.c1':'About Us','footer.c2':'Quality & Supply','footer.c5':'Export Packaging',
+    'footer.c3':'Selection Guide','footer.c4':'Contact Us','footer.resources':'Resources','footer.blog':'Blog',
+    'footer.guide':'Selection Guide','footer.quote':'Get Quote',
+    'breadcrumb.home':'Home','breadcrumb.blog':'Blog','breadcrumb.current':'Current',
+    'blog.title':'Blog','blog.subtitle':'Industrial Valve Procurement Guides for Southeast Asia',
+    'post.title':'Valve Cv and Kv Explained: Flow Coefficient and Valve Sizing Basics',
+    'post.cat':'🛠 Valve Selection · Technical Guide',
+    'post.ctaTitle':'Need project-specific valve selection?',
+    'post.ctaText':'Our technical team offers free valve recommendations and quotation lists.',
+    'post.ctaBtn':'Contact Us →',
+    'post.prev':'← Back to Blog',
+    'post.next':'Next: Valve Inspection and Testing Before Shipment →',
+  }
+};
+function switchLang(lang) {
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.body.classList.toggle('lang-en', lang === 'en');
+  document.body.classList.toggle('lang-en', lang === 'en');
+  try{localStorage.setItem('ltv_lang', lang);}catch(e){}
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var elements = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < elements.length; i++) {
+    var el = elements[i];
+    var key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) {
+      el.textContent = i18n[lang][key];
+    }
+  }
+}
+
+
+(function(){
+  var m = location.search.match(/[?&]lang=(zh|en)/);
+  var s = null;
+  try{ s = localStorage.getItem('ltv_lang'); }catch(e){}
+  var lang = m ? m[1] : (s === 'zh' || s === 'en' ? s : 'en');
+  switchLang(lang);
+})();
+</script>
+<!-- ===== CRO: floating quote CTA (injected) ===== -->
+<div id="ltvqWrap" class="ltvq-wrap" aria-label="Quote">
+  <a class="ltvq-btn" id="ltvqBtn" href="contact.html">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+    <span class="ltvq-txt" id="ltvqTxt">Request a Quote</span>
+  </a>
+  <a class="ltvq-sub" href="contact.html" id="ltvqSub">Contact Page</a>
+</div>
+<style>
+.ltvq-wrap{position:fixed;right:16px;bottom:16px;z-index:9990;display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;}
+.ltvq-btn{display:inline-flex;align-items:center;gap:8px;background:#1e6fd9;color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(30,111,217,.35);transition:transform .15s ease,box-shadow .15s ease;border:1px solid rgba(255,255,255,.2);}
+.ltvq-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,111,217,.45);background:#185fc0;color:#fff;}
+.ltvq-sub{display:none;background:#fff;color:#1f2a3d;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.12);border:1px solid #e3e8f0;}
+.ltvq-wrap:hover .ltvq-sub{display:inline-flex;}
+@media (max-width:640px){.ltvq-btn{font-size:14px;padding:11px 15px;}.ltvq-wrap{right:12px;bottom:12px;}}
+</style>
+<script>
+(function(){
+  try{
+    var wrap=document.getElementById('ltvqWrap');
+    if(wrap && document.getElementById('contactForm')){wrap.style.display='none';} // 联系页已有表单，隐藏浮窗
+    var txt=document.getElementById('ltvqTxt');
+    if(txt && typeof currentLang!=='undefined' && currentLang==='zh'){txt.textContent='获取报价';}
+    var sub=document.getElementById('ltvqSub');
+    if(sub && typeof currentLang!=='undefined' && currentLang==='zh'){sub.textContent='联系我们';}
+    function ev(label,val){
+      try{if(typeof gtag==='function'){gtag('event','generate_lead',{event_category:'lead',event_label:label,value:val||1});}}catch(e){}
+    }
+    document.addEventListener('click',function(e){
+      var a=e.target&&e.target.closest?e.target.closest('a'):null;
+      if(!a)return;
+      var h=a.getAttribute('href')||'';
+      if(h.indexOf('mailto:')===0){ev('mailto_click',1);}
+      if(a.id==='ltvqBtn'){ev('quote_float_click',1);}
+    });
+    var f=document.getElementById('contactForm');
+    if(f&&f.addEventListener){f.addEventListener('submit',function(){ev('form_submit',1);});}
+  }catch(err){}
+})();
+</script>
+
+<!--email_on-->
+
+<script>
+(function(){
+  var widgets = document.querySelectorAll('.cvcalc');
+  if(!widgets.length){ return; }
+
+  function num(el){ var v = parseFloat(el.value); return isFinite(v) ? v : NaN; }
+
+  Array.prototype.forEach.call(widgets, function(w){
+    var unit = w.querySelector('.cv-unit'), q = w.querySelector('.cv-q'),
+        sg = w.querySelector('.cv-sg'), dp = w.querySelector('.cv-dp');
+    if(!unit || !q || !sg || !dp){ return; }
+    var uQ = w.querySelector('.cv-uq'), uDp = w.querySelector('.cv-udp');
+    var oKv = w.querySelector('.cv-okv'), oCv = w.querySelector('.cv-ocv'), oRated = w.querySelector('.cv-orated');
+    var box = w.querySelector('.cvcalc-msg');
+    var zhMsg = box ? box.querySelector('.lbl-zh') : null;
+    var enMsg = box ? box.querySelector('.lbl-en') : null;
+
+    function say(zh, en){
+      if(zhMsg){ zhMsg.textContent = zh; }
+      if(enMsg){ enMsg.textContent = en; }
+    }
+
+    function calc(){
+      var metric = unit.value === 'metric';
+      if(uQ){ uQ.textContent = metric ? 'm\u00b3/h' : 'gpm'; }
+      if(uDp){ uDp.textContent = metric ? 'bar' : 'psi'; }
+      var Q = num(q), G = num(sg), D = num(dp);
+      if(!(Q > 0) || !(G > 0) || !(D > 0)){
+        if(oKv){ oKv.textContent = '\u2014'; }
+        if(oCv){ oCv.textContent = '\u2014'; }
+        if(oRated){ oRated.textContent = '\u2014'; }
+        say('流量、相对密度与压降都要大于 0。', 'Flow, specific gravity and pressure drop must all be greater than zero.');
+        return;
+      }
+      say('', '');
+      var coeff = Q * Math.sqrt(G / D);
+      var kv = metric ? coeff : coeff * 0.865;
+      var cv = metric ? coeff * 1.156 : coeff;
+      if(oKv){ oKv.textContent = kv.toFixed(1); }
+      if(oCv){ oCv.textContent = cv.toFixed(1); }
+      if(oRated){ oRated.textContent = (cv / 0.7).toFixed(1); }
+    }
+
+    unit.addEventListener('change', calc);
+    [q, sg, dp].forEach(function(el){ el.addEventListener('input', calc); });
+    calc();
+  });
+})();
+</script>
+<script>
+/* body-lang-init: 与语言切换保持一致，保证双语标签显隐正确 */
+(function(){
+  try {
+    var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
+    var l = m ? m[1] : (localStorage.getItem('ltv_lang') || '');
+    if (!l || (l !== 'zh' && l !== 'en' && l !== 'th')) {
+      var n = (navigator.language || 'en').toLowerCase();
+      l = n.indexOf('zh') === 0 ? 'zh' : (n.indexOf('th') === 0 ? 'th' : 'en');
+    }
+    document.body.classList.toggle('lang-en', l !== 'zh');
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

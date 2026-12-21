@@ -188,30 +188,38 @@ var _hmt = _hmt || [];
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo">
-          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"/>
-            <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"/>
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px">
+            <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"></rect>
+            <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"></circle>
           </svg>
-          <span>LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+          <span style="color:#fff;font-weight:700">LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
         </a>
-        <p data-i18n="footer.desc">深圳市朗拓阀门有限公司 — 面向海外工业客户供应工业阀门。</p>
+        <p><span class="lbl-zh">深圳市朗拓阀门有限公司 — 面向全球工业客户的工业阀门供应链服务商。</span><span class="lbl-en">Shenzhen Langtuo Valve Co., Ltd. — an industrial valve supply partner for refining, chemical and utility buyers in more than 30 countries.</span></p>
       </div>
       <div class="footer-col">
         <h5 data-i18n="footer.products">产品</h5>
-        <a href="#products" data-i18n="footer.p1">调节阀</a>
-        <a href="#products" data-i18n="footer.p2">闸阀</a>
-        <a href="#products" data-i18n="footer.p3">球阀</a>
-        <a href="#products" data-i18n="footer.p4">蝶阀</a>
+        <a href="control-valve.html" data-i18n="footer.p1">调节阀</a>
+        <a href="gate-valve.html" data-i18n="footer.p2">闸阀</a>
+        <a href="ball-valve.html" data-i18n="footer.p3">球阀</a>
+        <a href="butterfly-valve.html" data-i18n="footer.p4">蝶阀</a>
+        <a href="steam-trap.html"><span class="lbl-zh">疏水阀</span><span class="lbl-en">Steam traps</span></a>
+        <a href="strainer.html"><span class="lbl-zh">过滤器</span><span class="lbl-en">Strainers</span></a>
       </div>
       <div class="footer-col">
         <h5 data-i18n="footer.company">公司</h5>
         <a href="about.html" data-i18n="footer.c1">关于我们</a>
         <a href="capabilities.html" data-i18n="footer.c2">品控与供应链</a>
-          <a href="packaging.html" data-i18n="footer.c5">出口包装</a>
+        <a href="packaging.html" data-i18n="footer.c5">出口包装</a>
         <a href="valve-selection.html" data-i18n="footer.c3">选型须知</a>
-              <a href="blog.html" data-i18n="footer.blog">技术博客</a>
-              <a href="contact.html" data-i18n="footer.c4">联系我们</a>
+        <a href="contact.html" data-i18n="footer.c4">联系我们</a>
+      </div>
+      <div class="footer-col">
+        <h5><span class="lbl-zh">资源</span><span class="lbl-en">Resources</span></h5>
+        <a href="blog.html" data-i18n="footer.blog">技术博客</a>
+        <a href="technical-reference.html"><span class="lbl-zh">技术速查</span><span class="lbl-en">Technical reference</span></a>
+        <a href="cv-calculator.html"><span class="lbl-zh">Cv 计算器</span><span class="lbl-en">Cv calculator</span></a>
+        <a href="contact.html"><span class="lbl-zh">获取报价</span><span class="lbl-en">Get a quote</span></a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -507,6 +515,7 @@ function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'th' ? 'th' : 'en');
+  document.body.classList.toggle('lang-en', lang === 'en');
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
@@ -915,6 +924,35 @@ document.addEventListener('keydown', function(e) {
 .ltvq-sub{display:none;background:#fff;color:#1f2a3d;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.12);border:1px solid #e3e8f0;}
 .ltvq-wrap:hover .ltvq-sub{display:inline-flex;}
 @media (max-width:640px){.ltvq-btn{font-size:14px;padding:11px 15px;}.ltvq-wrap{right:12px;bottom:12px;}}
+
+/* nav-fit-2026-12-21: keep logo and nav from colliding between 968px and 1280px */
+.header-inner{gap:12px}
+.logo{flex-shrink:0}
+@media (max-width:1280px){
+  .logo{font-size:1rem}
+  .logo-icon{width:30px;height:30px}
+  .nav{gap:16px}
+  .nav a{font-size:.84rem}
+}
+@media (max-width:1100px){
+  .logo{font-size:.92rem;gap:8px}
+  .logo-icon{width:26px;height:26px}
+  .nav{gap:8px}
+  .nav a{font-size:.72rem}
+}
+
+/* footer-i18n-2026-12-21: 双语标签显隐 + 页脚四列 */
+.lbl-en{display:none}
+body.lang-en .lbl-zh{display:none}
+body.lang-en .lbl-en{display:inline}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-col a{display:block;margin-bottom:10px}
+@media(max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:640px){
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+}
 </style>
 <script>
 (function(){
@@ -942,5 +980,19 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <!--email_on-->
+<script>
+/* body-lang-init: 与语言切换保持一致，保证双语标签显隐正确 */
+(function(){
+  try {
+    var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
+    var l = m ? m[1] : (localStorage.getItem('ltv_lang') || '');
+    if (!l || (l !== 'zh' && l !== 'en' && l !== 'th')) {
+      var n = (navigator.language || 'en').toLowerCase();
+      l = n.indexOf('zh') === 0 ? 'zh' : (n.indexOf('th') === 0 ? 'th' : 'en');
+    }
+    document.body.classList.toggle('lang-en', l !== 'zh');
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

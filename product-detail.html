@@ -209,6 +209,35 @@ button{font-family:inherit}
   .nav a{font-size:.78rem}
   .header-actions{gap:8px}
 }
+
+/* nav-fit-2026-12-21: keep logo and nav from colliding between 968px and 1280px */
+.header-inner{gap:12px}
+.logo{flex-shrink:0}
+@media (max-width:1280px){
+  .logo{font-size:1rem}
+  .logo-icon{width:30px;height:30px}
+  .nav{gap:16px}
+  .nav a{font-size:.84rem}
+}
+@media (max-width:1100px){
+  .logo{font-size:.92rem;gap:8px}
+  .logo-icon{width:26px;height:26px}
+  .nav{gap:8px}
+  .nav a{font-size:.72rem}
+}
+
+/* footer-i18n-2026-12-21: 双语标签显隐 + 页脚四列 */
+.lbl-en{display:none}
+body.lang-en .lbl-zh{display:none}
+body.lang-en .lbl-en{display:inline}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-col a{display:block;margin-bottom:10px}
+@media(max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:640px){
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+}
 </style><style>
 /* ===== Base ===== */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -528,44 +557,46 @@ var _hmt = _hmt || [];
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
-      <div>
-        <div class="footer-logo">
-          <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
-            <rect x="4" y="12" width="8" height="12" rx="2" fill="#1e6fd9" opacity=".3"/>
-            <rect x="14" y="8" width="8" height="20" rx="2" fill="#1e6fd9" opacity=".5"/>
-            <rect x="24" y="12" width="8" height="12" rx="2" fill="#1e6fd9" opacity=".3"/>
-            <circle cx="18" cy="18" r="4" fill="#1e6fd9"/>
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px">
+            <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"></rect>
+            <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"></circle>
           </svg>
-          <span>LANGTUO VALVE</span>
-        </div>
-        <p class="footer-desc" data-i18n="footerDesc">深圳市朗拓阀门有限公司 — 面向海外工业客户供应工业阀门。</p>
+          <span style="color:#fff;font-weight:700">LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+        </a>
+        <p><span class="lbl-zh">深圳市朗拓阀门有限公司 — 面向全球工业客户的工业阀门供应链服务商。</span><span class="lbl-en">Shenzhen Langtuo Valve Co., Ltd. — an industrial valve supply partner for refining, chemical and utility buyers in more than 30 countries.</span></p>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="fNav1">快速导航</h4>
-        <a href="index.html" data-i18n="navHome">首页</a>
-        <a href="about.html" data-i18n="navAbout">关于我们</a>
-        <a href="products.html" data-i18n="navProducts">产品中心</a>
-      <a href="valve-selection.html" data-i18n="navSelection">选型须知</a>
-        <a href="capabilities.html" data-i18n="navCapabilities">品控与供应链</a>
-        <a href="packaging.html" data-i18n="navPackaging">出口包装</a>
-      <a href="blog.html" data-i18n="navBlog">博客</a>
-      <a href="contact.html" data-i18n="navContact">联系我们</a>
+        <h5 data-i18n="footer.products">产品</h5>
+        <a href="control-valve.html" data-i18n="footer.p1">调节阀</a>
+        <a href="gate-valve.html" data-i18n="footer.p2">闸阀</a>
+        <a href="ball-valve.html" data-i18n="footer.p3">球阀</a>
+        <a href="butterfly-valve.html" data-i18n="footer.p4">蝶阀</a>
+        <a href="steam-trap.html"><span class="lbl-zh">疏水阀</span><span class="lbl-en">Steam traps</span></a>
+        <a href="strainer.html"><span class="lbl-zh">过滤器</span><span class="lbl-en">Strainers</span></a>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="fNav2">产品中心</h4>
-        <a href="products.html#series/0" id="fLink1"></a>
-        <a href="products.html#series/1" id="fLink2"></a>
-        <a href="products.html#series/2" id="fLink3"></a>
-        <a href="products.html#series/4" id="fLink4"></a>
+        <h5 data-i18n="footer.company">公司</h5>
+        <a href="about.html" data-i18n="footer.c1">关于我们</a>
+        <a href="capabilities.html" data-i18n="footer.c2">品控与供应链</a>
+        <a href="packaging.html" data-i18n="footer.c5">出口包装</a>
+        <a href="valve-selection.html" data-i18n="footer.c3">选型须知</a>
+        <a href="contact.html" data-i18n="footer.c4">联系我们</a>
       </div>
       <div class="footer-col">
-        <h4 data-i18n="fNav3">联系方式</h4>
-        <a href="tel:+8675588888888" id="fPhone">+86 755-8888-8888</a>
-        <a href="mailto:sales@langtuovalve.com" id="fEmail">sales@langtuovalve.com</a>
-        <span style="color:var(--text3);font-size:.85rem;padding:5px 0;display:block" id="fAddr">深圳市宝安区</span>
+        <h5><span class="lbl-zh">资源</span><span class="lbl-en">Resources</span></h5>
+        <a href="blog.html" data-i18n="footer.blog">技术博客</a>
+        <a href="technical-reference.html"><span class="lbl-zh">技术速查</span><span class="lbl-en">Technical reference</span></a>
+        <a href="cv-calculator.html"><span class="lbl-zh">Cv 计算器</span><span class="lbl-en">Cv calculator</span></a>
+        <a href="contact.html"><span class="lbl-zh">获取报价</span><span class="lbl-en">Get a quote</span></a>
       </div>
     </div>
-    <div class="footer-bottom"><span id="copyright"></span></div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Shenzhen Langtuo Valve Co., Ltd. <span data-i18n="footer.rights">All Rights Reserved.</span></p>
+      <p data-i18n="footer.addr">深圳市龙岗区坂田街道坂田社区黄君山远雄大厦2栋3A11 · 深圳 · 中国</p>
+    </div>
   </div>
 </footer>
 

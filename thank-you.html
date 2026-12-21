@@ -59,6 +59,35 @@
     h1{font-size:23px}
     main{padding:32px 0 44px}
   }
+
+/* nav-fit-2026-12-21: keep logo and nav from colliding between 968px and 1280px */
+.header-inner{gap:12px}
+.logo{flex-shrink:0}
+@media (max-width:1280px){
+  .logo{font-size:1rem}
+  .logo-icon{width:30px;height:30px}
+  .nav{gap:16px}
+  .nav a{font-size:.84rem}
+}
+@media (max-width:1100px){
+  .logo{font-size:.92rem;gap:8px}
+  .logo-icon{width:26px;height:26px}
+  .nav{gap:8px}
+  .nav a{font-size:.72rem}
+}
+
+/* footer-i18n-2026-12-21: 双语标签显隐 + 页脚四列 */
+.lbl-en{display:none}
+body.lang-en .lbl-zh{display:none}
+body.lang-en .lbl-en{display:inline}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-col a{display:block;margin-bottom:10px}
+@media(max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:640px){
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+}
 </style>
 </head>
 <body>
