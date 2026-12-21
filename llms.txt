@@ -55,6 +55,7 @@
 - [Ball Valve vs Butterfly Valve.](https://www.langtuovalve.com/blog-22.html): Ball Valve vs Butterfly Valve - isolation vs flow control, size range, torque and cost.
 - [How to Import Industrial Valves from China.](https://www.langtuovalve.com/blog-23.html): How to Import Industrial Valves from China - specification, vetting, HS codes, payment and packaging.
 - [Valve Pressure Rating Explained](https://www.langtuovalve.com/blog-24.html): Valve pressure rating - PN vs ANSI Class, P-T ratings and buying mistakes.
+- [Valve Technical Reference](https://www.langtuovalve.com/technical-reference.html): Cv/Kv conversion, Cv sizing formula, PN vs ANSI Class, API 598 test pressures and acceptance, seat materials for steam.
 - [How to Choose Valves for Steam Applications](https://www.langtuovalve.com/blog-25.html): Valves for steam - saturated vs superheated, types, materials and failures.
 - [Valve Cv and Kv Explained](https://www.langtuovalve.com/blog-26.html): Cv vs Kv, the 1.156 conversion, sizing formulas for liquid and gas, choked flow.
 - [Valve Inspection and Testing Before Shipment](https://www.langtuovalve.com/blog-27.html): Shell, seat and backseat tests, API 598 and EN 12266-1 criteria, pre-shipment documents.

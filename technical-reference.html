@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valve Technical Reference: Cv/Kv, PN vs Class and API 598 Test Answers | Langtuo Valve</title>
+<meta name="description" content="Valve technical reference: Cv and Kv conversion, Cv sizing formula, PN versus ANSI Class, API 598 test pressures and acceptance, and seat materials for steam.">
+<meta name="keywords" content="valve Cv, valve Kv, Cv vs Kv, flow coefficient, valve sizing formula, choked flow, valve sizing">
+<meta name="author" content="Shenzhen Langtuo Valve Co., Ltd">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.langtuovalve.com/technical-reference.html">
+<link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/technical-reference.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/technical-reference.html" />
+<meta property="og:title" content="Valve Cv and Kv Explained: Flow Coefficient and Valve Sizing Basics | Langtuo Valve">
+<meta property="og:description" content="Valve technical reference: Cv and Kv conversion, Cv sizing formula, PN versus ANSI Class, API 598 test pressures and acceptance, and seat materials for steam.">
+<meta property="og:url" content="https://www.langtuovalve.com/technical-reference.html">
+<meta property="og:image" content="https://www.langtuovalve.com/images/factory_01.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shenzhen Langtuo Valve Co., Ltd">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Shenzhen Langtuo Valve Co., Ltd.",
+  "alternateName": "Langtuo Valve",
+  "url": "https://www.langtuovalve.com/",
+  "logo": "https://www.langtuovalve.com/images/logo.png",
+  "foundingDate": "2009",
+  "email": "LTVALVE1@126.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Shenzhen",
+    "addressRegion": "Guangdong",
+    "addressCountry": "CN"
+  },
+  "description": "Chinese industrial valve manufacturer since 2009: ball, gate, globe, butterfly, check and control valves in GB, API, ANSI and DIN standards, exporting to more than 30 countries."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "WebPage",
+    "TechArticle"
+  ],
+  "headline": "Valve Technical Reference: Quick Answers for Buyers",
+  "url": "https://www.langtuovalve.com/technical-reference.html",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "inLanguage": [
+    "en",
+    "zh-CN"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Langtuo Valve Engineering Team",
+    "url": "https://www.langtuovalve.com/about.html"
+  },
+  "publisher": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Shenzhen Langtuo Valve Co., Ltd.",
+    "alternateName": "Langtuo Valve",
+    "url": "https://www.langtuovalve.com/",
+    "logo": "https://www.langtuovalve.com/images/logo.png",
+    "foundingDate": "2009",
+    "email": "LTVALVE1@126.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong",
+      "addressCountry": "CN"
+    },
+    "description": "Chinese industrial valve manufacturer since 2009: ball, gate, globe, butterfly, check and control valves in GB, API, ANSI and DIN standards, exporting to more than 30 countries."
+  },
+  "about": [
+    "Valve flow coefficient",
+    "Valve pressure rating",
+    "API 598",
+    "Steam valve selection"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.langtuovalve.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Technical Reference",
+      "item": "https://www.langtuovalve.com/technical-reference.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you convert Cv to Kv?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kv = Cv × 0.865, and Cv = Kv × 1.156. Cv is the US gpm of 60°F water at a 1 psi drop; Kv is cubic metres per hour of 15°C water at a 1 bar drop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Cv does a given flow rate require?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cv = Q × √(SG / ΔP), with Q in US gpm and ΔP in psi (Kv uses m³/h and bar). Use the pressure drop you allow across the valve, not the pump's total head, and add a 1.2–1.5 margin for control duty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PN16 the same as Class 150?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Close but not interchangeable. PN16 is a nominal 16 bar DIN/EN rating, Class 150 is an ASME B16.34 rating around 16–20 bar at room temperature; EN 1092-1 and ASME B16.5 flanges have different bolt circles and cannot be bolted together without adapters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pressure is an API 598 shell test and seat test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The shell test is 1.5 times the 38°C rating, the seat test 1.1 times the 38°C rating; a backseat test applies to valves with a backseat feature. Soft seats normally require zero visible leakage, metal seats allow a size-dependent bubble or millilitre rate under API 598 or EN 12266-1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which seat material can handle saturated steam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PTFE seats are limited to about 200°C and RPTFE to about 250°C, which covers most saturated steam; above that metal-to-metal or hardfaced seats are required, with alloy bodies (WC6 / WC9 / F11) for superheated steam above about 425°C."
+      }
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Segoe UI','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;line-height:1.6;color:#33415c;background:#ffffff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+:root{
+  --bg-primary:#ffffff;--bg-secondary:#f4f7fb;--bg-card:#ffffff;--bg-card-hover:#eef3f9;
+  --border:#dbe4f0;--text-primary:#1f2a3d;--text-secondary:#5b6b82;--text-muted:#8494ab;
+  --accent:#1e6fd9;--accent-glow:rgba(30,111,217,.12);--accent-2:#0d4f96;
+  --radius:8px;--radius-lg:16px;--shadow:0 4px 16px rgba(22,38,63,.08);
+  --shadow-lg:0 10px 32px rgba(22,38,63,.12);--transition:all .3s ease;
+  --max-width:1200px;
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 24px}
+
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:var(--transition)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:var(--max-width);margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:700;color:var(--text-primary);white-space:nowrap}
+.logo-icon{width:36px;height:36px;flex-shrink:0}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{font-size:.9rem;color:var(--text-secondary);transition:var(--transition);font-weight:500}
+.nav a:hover{color:var(--accent)}
+.nav a.active{color:var(--accent)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--text-primary);border-radius:2px;transition:var(--transition)}
+
+.breadcrumb{background:var(--bg-secondary);padding:16px 0;border-bottom:1px solid var(--border)}
+.breadcrumb .container{display:flex;align-items:center;gap:8px;color:var(--text-muted);font-size:.85rem}
+.breadcrumb a{color:var(--accent);font-weight:500}
+
+.post-hero{padding:64px 0 40px;background:linear-gradient(135deg,#ffffff 0%,#eef3f9 60%,#f6f9fc 100%);border-bottom:1px solid var(--border)}
+.post-hero h1{font-size:2.1rem;font-weight:800;color:var(--text-primary);max-width:860px;line-height:1.35;margin-bottom:16px}
+.post-meta{display:flex;flex-wrap:wrap;gap:20px;color:var(--text-muted);font-size:.85rem}
+
+.post-body{padding:48px 0 80px}
+.post-content{max-width:820px;margin:0 auto}
+.post-content h2{font-size:1.45rem;font-weight:700;color:var(--text-primary);margin:44px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:10px}
+.post-content h2 .en{font-size:.9rem;color:var(--text-muted);font-weight:400}
+.post-content h3{font-size:1.15rem;font-weight:600;color:var(--text-secondary);margin:28px 0 12px}
+.post-content p{margin-bottom:16px;color:var(--text-secondary);line-height:1.85}
+.post-content strong{color:var(--text-primary);font-weight:600}
+.post-content ul,.post-content ol{margin:16px 0;padding-left:24px}
+.post-content li{margin-bottom:10px;color:var(--text-secondary);line-height:1.75}
+.post-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.9rem}
+.post-content th,.post-content td{padding:12px 16px;border:1px solid var(--border);text-align:left}
+.post-content th{background:var(--bg-secondary);font-weight:600;color:var(--text-primary)}
+.post-content td{color:var(--text-secondary)}
+.post-content tr:nth-child(even){background:var(--bg-secondary)}
+.post-content blockquote{border-left:4px solid var(--accent);background:var(--bg-secondary);padding:16px 20px;margin:24px 0;border-radius:0 var(--radius) var(--radius) 0;color:var(--text-secondary)}
+.post-content blockquote p{margin:0}
+
+.en-summary{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 32px;margin:48px 0 0}
+.en-summary h3{color:var(--text-primary);font-size:1.1rem;margin-bottom:12px}
+.en-summary p{font-size:.92rem;color:var(--text-secondary);line-height:1.8;margin-bottom:12px}
+
+.post-cta{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#fff;padding:40px 32px;border-radius:var(--radius-lg);margin:48px 0 0;text-align:center}
+.post-cta h3{color:#fff;font-size:1.3rem;margin-bottom:12px}
+.post-cta p{color:rgba(255,255,255,.9);margin-bottom:20px}
+.post-cta .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;background:#fff;color:var(--accent);font-weight:600;border-radius:var(--radius);transition:var(--transition)}
+.post-cta .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+
+.post-nav{max-width:820px;margin:32px auto 0;display:flex;justify-content:space-between;gap:16px}
+.post-nav a{flex:1;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;transition:var(--transition);font-size:.9rem;color:var(--text-secondary)}
+.post-nav a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+
+.footer{background:var(--text-primary);color:#fff;padding:60px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.footer-brand p{color:rgba(255,255,255,.7);font-size:.9rem;margin-top:12px;max-width:280px;line-height:1.7}
+.footer-col h5{font-size:.9rem;font-weight:600;margin-bottom:16px;color:#fff}
+.footer-col a{display:block;color:rgba(255,255,255,.7);font-size:.85rem;margin-bottom:10px;transition:var(--transition)}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,.5);font-size:.8rem}
+
+@media (max-width:768px){
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--border);box-shadow:var(--shadow-lg)}
+  .nav.open{display:flex}
+  .menu-toggle{display:flex}
+  .post-hero h1{font-size:1.55rem}
+  .post-content{padding:0 8px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .post-nav{flex-direction:column}
+}
+.lang-btn{background:none;border:none;cursor:pointer;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--text-secondary);border-radius:16px;transition:var(--transition)}
+.lang-btn.active{background:var(--accent);color:#fff}
+.lang-toggle{display:flex;align-items:center;gap:4px;margin-right:12px}
+.post-en{display:none}
+body.lang-en .post-zh{display:none}
+body.lang-en .post-en{display:block}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0SVSG88TCB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0SVSG88TCB');
+</script>
+
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+</head>
+<body>
+<!--email_off-->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"/>
+        <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"/>
+      </svg>
+      <span>LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html"><span data-i18n="nav.home"><span data-i18n="breadcrumb.home">首页</span></span></a>
+      <a href="about.html"><span data-i18n="nav.about">关于我们</span></a>
+      <a href="products.html"><span data-i18n="nav.products">产品中心</span></a>
+      <a href="valve-selection.html"><span data-i18n="nav.selection">选型须知</span></a>
+      <a href="capabilities.html"><span data-i18n="nav.capabilities">品控与供应链</span></a>
+      <a href="packaging.html"><span data-i18n="nav.packaging">出口包装</span></a>
+      <a href="blog.html" class="active">博客</a>
+      <a href="contact.html"><span data-i18n="nav.contact">联系我们</span></a>
+    </nav>
+    <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<div style="background:#1e6fd9;color:#fff;text-align:center;padding:12px 20px;font-size:.92rem;line-height:1.7;">
+  เรารองรับการสอบถามเป็นภาษาไทย — ส่งสเปก (ขนาด/วัสดุ/แรงดัน/จำนวน) มาได้เลย ใบเสนอราคาภายใน 24 ชั่วโมง &nbsp;·&nbsp; <a href="thailand-valve-supplier.html" style="color:#fff;text-decoration:underline;font-weight:600;">หน้ารวมสำหรับลูกค้าไทย</a> &nbsp;·&nbsp; อีเมล: LTVALVE1@126.com
+</div>
+<main>
+  <section class="breadcrumb">
+    <div class="container">
+      <a href="index.html">首页</a><span>&#8250;</span><a href="blog.html"><span data-i18n="breadcrumb.blog">技术博客</span></a><span>&#8250;</span><span><span data-i18n="breadcrumb.current">本篇</span></span>
+    </div>
+  </section>
+
+  <section class="post-hero">
+    <div class="container">
+      <h1>Valve Technical Reference: Quick Answers for Buyers</h1>
+      <div class="post-meta">
+        <span>&#128197; 2026-12-21</span>
+        <span>&#128101; 朗拓阀门技术团队 / Langtuo Engineering Team</span>
+        <span>&#128218; Technical Reference · 技术速查</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="post-body">
+    <div class="post-content">
+      <div class="post-zh"><p>这一页把询价里最常被问到的四件事压缩成可直接抄进规格书的答案：Cv 与 Kv 的换算、按流量反算 Cv、PN 与 Class 的对应关系、以及出货前 API 598 试验到底要求什么。每个问题先给结论，再给依据。需要展开的细节，按每节末尾的链接进入对应技术文章。</p>
+<h2>Cv 与 Kv 怎么换算？</h2>
+<table><thead><tr><th>换算方向</th><th>公式</th></tr></thead><tbody><tr><td>由 Cv 求 Kv</td><td>Kv = Cv × 0.865</td></tr><tr><td>由 Kv 求 Cv</td><td>Cv = Kv × 1.156</td></tr></tbody></table>
+<p>两者是同一个物理量的两套单位：Cv 用美制单位，表示 60°F 的水在 1 psi 压差下每分钟通过的美制加仑数；Kv 用公制，表示 15°C 的水在 1 bar 压差下每小时通过的立方米数。中国和欧洲样本通常标 Kv，北美和 API 体系样本通常标 Cv，比价前必须先统一单位——1.156 倍的差距足以让偏小的那只阀门看起来更好。</p>
+<h2>按流量怎么反算所需 Cv？</h2>
+<table><thead><tr><th>单位制</th><th>公式</th><th>参数口径</th></tr></thead><tbody><tr><td>Cv（美制）</td><td>Cv = Q × √(SG / ΔP)</td><td>Q 为美制加仑/分钟，ΔP 为 psi</td></tr><tr><td>Kv（公制）</td><td>Kv = Q × √(SG / ΔP)</td><td>Q 为立方米/小时，ΔP 为 bar</td></tr></tbody></table>
+<p>公式里的 ΔP 是你允许阀门吃掉的压降，不是泵的总扬程。调节工况按系统总动压降的 20%–50% 取值，并在算出的 Cv 上留 1.2–1.5 倍余量，让阀门工作在 60%–80% 开度；隔离工况阀门接近全开，压降取值可以很小。放太大同样出问题：大出两档的阀门长期在近关闭位置运行，密封面单点磨损、调节品质也差。</p>
+<h2>PN16 与 Class 150 是一回事吗？</h2>
+<table><thead><tr><th>DIN/EN PN</th><th>近似 ANSI Class</th><th>常温近似 bar</th></tr></thead><tbody><tr><td>PN10</td><td>Class 125 / 150</td><td>约 10 bar</td></tr><tr><td>PN16</td><td>Class 150</td><td>约 16–20 bar</td></tr><tr><td>PN25 / PN40</td><td>Class 300</td><td>约 25–40 bar</td></tr><tr><td>PN63 / PN100</td><td>Class 600</td><td>约 63–100 bar</td></tr></tbody></table>
+<p>数字接近，但不能互换：两套体系的法兰钻孔和厚度不同，EN 1092-1 的 PN16 法兰与 ASME B16.5 的 Class 150 法兰无法直接对接，中间必须加过渡件。更关键的是温度折减曲线不同——PN16 的铸铁阀在 200°C 时允许压力可能只剩约 10 bar。报价阶段只要写清「按哪套标准的哪一级」，就能消掉大部分争议。</p>
+<h2>出货前的 API 598 试验要求什么？</h2>
+<table><thead><tr><th>试验</th><th>试验压力</th><th>验证什么</th></tr></thead><tbody><tr><td>壳体试验 Shell</td><td>38°C 额定压力的 1.5 倍</td><td>阀体与阀体—阀盖连接处不渗漏、不破裂</td></tr><tr><td>密封试验 Seat</td><td>38°C 额定压力的 1.1 倍</td><td>关闭件与密封面的密封能力</td></tr><tr><td>上密封试验 Backseat</td><td>按标准规定</td><td>全开状态下可带压更换填料（闸阀、截止阀类）</td></tr></tbody></table>
+<p>验收口径按密封面类型分：软密封（PTFE、RPTFE、橡胶、PEEK）通常要求保压期间<b>零可见渗漏</b>；金属密封允许与口径相关的小泄漏率，按 API 598 或 EN 12266-1 的等级判定，单位是气泡/分钟或毫升/分钟。随机文件至少要有 EN 10204 3.1 材质证书、按编号记录的试压报告、外观与尺寸检验记录；合金牌号敏感或有酸性介质要求时，再加 PMI 与 NACE MR0175 / ISO 15156 符合性。</p>
+<h2>蒸汽工况选什么阀、用什么密封面？</h2>
+<table><thead><tr><th>工况</th><th>常见配置</th><th>温度边界</th></tr></thead><tbody><tr><td>饱和蒸汽，常温段</td><td>软密封球阀或蝶阀</td><td>PTFE 座约 200°C，RPTFE 座约 250°C</td></tr><tr><td>饱和蒸汽，高温段</td><td>金属密封球阀、闸阀、截止阀</td><td>超过 250°C 必须金属密封</td></tr><tr><td>过热蒸汽、锅炉配套</td><td>合金钢阀体，加长阀盖</td><td>WCB 约至 425°C，更高用 WC6 / WC9 / F11</td></tr></tbody></table>
+<p>铸铁阀不建议用于 200°C 以上的蒸汽。蒸汽系统早期失效多半不是阀本身的问题，而是水锤、冷凝水冲击和反复热循环：疏水与管线排凝做到位、升温放慢，比换更贵的阀门有效。</p>
+<p>延伸阅读：<a href="blog-26.html">Cv 与 Kv 流量系数详解</a> · <a href="blog-24.html">阀门压力等级 PN 与 Class</a> · <a href="blog-27.html">出货前阀门检验与试验</a> · <a href="blog-25.html">蒸汽系统阀门选型</a>。</p>
+<h2>需要按你的工况核对？</h2>
+<p>把介质与状态、最小/正常/最大流量、进出口压力或许用压降、工作温度、管径与连接标准、阀体与密封面材质、驱动方式与失效位置发到 LTVALVE1@126.com，我们按 Cv 匹配给出选型建议，并附对应的试压报告与材质证书。</p></div>
+      <div class="post-en"><p>This page condenses the four questions that come up in almost every valve enquiry into answers you can paste straight into a specification: converting Cv to Kv, back-calculating the Cv a duty needs, how PN maps onto ANSI Class, and what an API 598 test actually requires before shipment. Each section gives the conclusion first, then the basis for it.</p>
+<h2>How do you convert Cv to Kv?</h2>
+<table><thead><tr><th>Conversion</th><th>Formula</th></tr></thead><tbody><tr><td>Kv from Cv</td><td>Kv = Cv × 0.865</td></tr><tr><td>Cv from Kv</td><td>Cv = Kv × 1.156</td></tr></tbody></table>
+<p>Both describe the same physical property in different units: Cv is the US gallons per minute of 60°F water passing at a 1 psi drop, Kv is cubic metres per hour of 15°C water at a 1 bar drop. Chinese and European catalogues usually publish Kv, North American and API-style catalogues publish Cv. Convert both quotations to one unit before comparing — a 1.156 factor is enough to make the smaller valve look better than it is.</p>
+<h2>What Cv does a flow rate require?</h2>
+<table><thead><tr><th>Unit system</th><th>Formula</th><th>Input units</th></tr></thead><tbody><tr><td>Cv (US)</td><td>Cv = Q × √(SG / ΔP)</td><td>Q in US gpm, ΔP in psi</td></tr><tr><td>Kv (metric)</td><td>Kv = Q × √(SG / ΔP)</td><td>Q in m³/h, ΔP in bar</td></tr></tbody></table>
+<p>The ΔP in the formula is the pressure drop you allow across the valve, not the pump's total head. For control duty take 20–50% of the circuit's total dynamic drop and add a 1.2–1.5 margin so the valve runs in the 60–80% open band; for isolation duty the valve sits near full open and the allowance can be small. Oversizing fails too: two sizes too large keeps the valve nearly closed, wears one spot on the seat and controls badly.</p>
+<h2>Is PN16 the same as Class 150?</h2>
+<table><thead><tr><th>DIN/EN PN</th><th>Approx. ANSI Class</th><th>Approx. bar at room temperature</th></tr></thead><tbody><tr><td>PN10</td><td>Class 125 / 150</td><td>~10 bar</td></tr><tr><td>PN16</td><td>Class 150</td><td>~16–20 bar</td></tr><tr><td>PN25 / PN40</td><td>Class 300</td><td>~25–40 bar</td></tr><tr><td>PN63 / PN100</td><td>Class 600</td><td>~63–100 bar</td></tr></tbody></table>
+<p>The numbers are close, but the systems are not interchangeable: EN 1092-1 PN16 and ASME B16.5 Class 150 flanges differ in bolt circle and thickness and cannot be bolted together without adapters. The derating curves differ as well — a PN16 cast-iron valve may be limited to about 10 bar at 200°C. Stating which standard and which class a quotation follows removes most of that argument at the quoting stage.</p>
+<h2>What does an API 598 test require before shipment?</h2>
+<table><thead><tr><th>Test</th><th>Test pressure</th><th>What it proves</th></tr></thead><tbody><tr><td>Shell test</td><td>1.5 × the 38°C rating</td><td>Body and body-bonnet joint hold pressure without leakage or rupture</td></tr><tr><td>Seat test</td><td>1.1 × the 38°C rating</td><td>The closure member seals against the seat</td></tr><tr><td>Backseat test</td><td>As specified by the standard</td><td>Packing can be replaced under pressure, valve fully open (gate and globe valves)</td></tr></tbody></table>
+<p>Acceptance depends on seat type: resilient seats (PTFE, RPTFE, rubber, PEEK) normally require zero visible leakage for the full test duration; metal seats allow a small, size-dependent leakage rate judged by the API 598 or EN 12266-1 rate classes, expressed in bubbles or millilitres per minute. Documents should include an EN 10204 3.1 material certificate, a pressure test report recorded per serial number, and a dimensional and visual inspection record; add PMI and NACE MR0175 / ISO 15156 compliance where alloy grade or sour service matters.</p>
+<h2>Which valve and seat for steam service?</h2>
+<table><thead><tr><th>Duty</th><th>Usual configuration</th><th>Temperature limit</th></tr></thead><tbody><tr><td>Saturated steam, lower range</td><td>Soft-seated ball or butterfly valve</td><td>PTFE seats to about 200°C, RPTFE to about 250°C</td></tr><tr><td>Saturated steam, higher range</td><td>Metal-seated ball, gate or globe valve</td><td>Above 250°C metal seats are required</td></tr><tr><td>Superheated steam, boiler duty</td><td>Alloy steel body, extended bonnet</td><td>WCB to about 425°C, above that WC6 / WC9 / F11</td></tr></tbody></table>
+<p>Cast iron is not recommended for steam above about 200°C. Most early steam valve failures are not the valve's fault but water hammer, condensate slugs and thermal cycling — correct trapping, line drainage and a slow warm-up do more than paying for a more expensive valve.</p>
+<p>Read next: <a href="blog-26.html">Cv and Kv explained</a> · <a href="blog-24.html">Valve pressure rating: PN vs Class</a> · <a href="blog-27.html">Valve inspection and testing before shipment</a> · <a href="blog-25.html">Valves for steam applications</a>.</p>
+<h2>Need it checked against your duty?</h2>
+<p>Send media and state, minimum / normal / maximum flow, inlet and outlet pressure or allowable drop, operating temperature, line size and connection standard, body and seat materials, and actuation with the fail position to LTVALVE1@126.com. We reply with a Cv-matched recommendation and the test report and material certificate that go with it.</p></div>
+
+      <nav class="post-nav">
+        <a href="blog.html" class="next" data-i18n="post.prev">&larr; 返回博客列表</a>
+        <a href="contact.html" class="next">获取选型与报价 &#8594;</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px">
+            <rect x="6" y="6" width="24" height="24" rx="6" fill="#1e6fd9"/>
+            <path d="M12 14h12M12 18h12M12 22h12" stroke="#1f2a3d" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="2.5" fill="#1f2a3d"/>
+          </svg>
+          <span style="color:#fff;font-weight:700">LANGTUO<span style="color:var(--accent)"> VALVE</span></span>
+        </a>
+        <p>深圳市朗拓阀门有限公司 — 面向全球工业客户的工业阀门供应链服务商。</p>
+      </div>
+      <div class="footer-col">
+        <span data-i18n="footer.products">产品</span>
+        <span data-i18n="footer.p1">调节阀</span>
+        <span data-i18n="footer.p2">闸阀</span>
+        <span data-i18n="footer.p3">球阀</span>
+        <span data-i18n="footer.p4">蝶阀</span>
+      </div>
+      <div class="footer-col">
+        <span data-i18n="footer.company">公司</span>
+        <span data-i18n="footer.c1">关于我们</span>
+        <span data-i18n="footer.c2">品控与供应链</span>
+        <span data-i18n="footer.c5">出口包装</span>
+        <span data-i18n="footer.c3">选型须知</span>
+        <span data-i18n="footer.c4">联系我们</span>
+      </div>
+      <div class="footer-col">
+        <span data-i18n="footer.resources">资源</span>
+        <span data-i18n="footer.blog">技术博客</span>
+        <span data-i18n="footer.guide">选型指南</span>
+        <span data-i18n="footer.quote">获取报价</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Shenzhen Langtuo Valve Co., Ltd. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll', function(){
+  var header = document.getElementById('header');
+  if (window.scrollY > 60) { header.style.height = '56px'; }
+  else { header.style.height = '64px'; }
+});
+var navLinks = document.querySelectorAll('.nav a');
+for (var i = 0; i < navLinks.length; i++){
+  navLinks[i].addEventListener('click', function(){
+    document.getElementById('nav').classList.remove('open');
+  });
+}
+</script>
+<script>
+var i18n = {
+  zh: {
+    'nav.home':'首页','nav.about':'关于我们','nav.products':'产品中心','nav.selection':'选型须知',
+    'nav.capabilities':'品控与供应链','nav.packaging':'出口包装','nav.blog':'博客','nav.contact':'联系我们',
+    'footer.products':'产品','footer.p1':'调节阀','footer.p2':'闸阀','footer.p3':'球阀','footer.p4':'蝶阀',
+    'footer.company':'公司','footer.c1':'关于我们','footer.c2':'品控与供应链','footer.c5':'出口包装',
+    'footer.c3':'选型须知','footer.c4':'联系我们','footer.resources':'资源','footer.blog':'技术博客',
+    'footer.guide':'选型指南','footer.quote':'获取报价',
+    'breadcrumb.home':'首页','breadcrumb.blog':'技术博客','breadcrumb.current':'本篇',
+    'blog.title':'技术博客','blog.subtitle':'面向东南亚市场的工业阀门采购指南、选型对比与应用案例',
+    'post.title':'Valve Cv and Kv Explained: Flow Coefficient and Valve Sizing Basics',
+    'post.cat':'🛠 Valve Selection · Technical Guide',
+    'post.ctaTitle':'需要针对具体项目选型？',
+    'post.ctaText':'我们的技术团队可免费提供阀型推荐与报价清单。',
+    'post.ctaBtn':'联系我们 →',
+    'post.prev':'← 返回博客列表',
+    'post.next':'下一篇：阀门出厂检验与试验 →',
+  },
+  en: {
+    'nav.home':'Home','nav.about':'About','nav.products':'Products','nav.selection':'Selection Guide',
+    'nav.capabilities':'Quality & Supply','nav.packaging':'Export Packaging','nav.blog':'Blog','nav.contact':'Contact',
+    'footer.products':'Products','footer.p1':'Control Valves','footer.p2':'Gate Valves','footer.p3':'Ball Valves','footer.p4':'Butterfly Valves',
+    'footer.company':'Company','footer.c1':'About Us','footer.c2':'Quality & Supply','footer.c5':'Export Packaging',
+    'footer.c3':'Selection Guide','footer.c4':'Contact Us','footer.resources':'Resources','footer.blog':'Blog',
+    'footer.guide':'Selection Guide','footer.quote':'Get Quote',
+    'breadcrumb.home':'Home','breadcrumb.blog':'Blog','breadcrumb.current':'Current',
+    'blog.title':'Blog','blog.subtitle':'Industrial Valve Procurement Guides for Southeast Asia',
+    'post.title':'Valve Cv and Kv Explained: Flow Coefficient and Valve Sizing Basics',
+    'post.cat':'🛠 Valve Selection · Technical Guide',
+    'post.ctaTitle':'Need project-specific valve selection?',
+    'post.ctaText':'Our technical team offers free valve recommendations and quotation lists.',
+    'post.ctaBtn':'Contact Us →',
+    'post.prev':'← Back to Blog',
+    'post.next':'Next: Valve Inspection and Testing Before Shipment →',
+  }
+};
+function switchLang(lang) {
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.body.classList.toggle('lang-en', lang === 'en');
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var elements = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < elements.length; i++) {
+    var el = elements[i];
+    var key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) {
+      el.textContent = i18n[lang][key];
+    }
+  }
+}
+
+</script>
+<!-- ===== CRO: floating quote CTA (injected) ===== -->
+<div id="ltvqWrap" class="ltvq-wrap" aria-label="Quote">
+  <a class="ltvq-btn" id="ltvqBtn" href="contact.html">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+    <span class="ltvq-txt" id="ltvqTxt">Request a Quote</span>
+  </a>
+  <a class="ltvq-sub" href="contact.html" id="ltvqSub">Contact Page</a>
+</div>
+<style>
+.ltvq-wrap{position:fixed;right:16px;bottom:16px;z-index:9990;display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;}
+.ltvq-btn{display:inline-flex;align-items:center;gap:8px;background:#1e6fd9;color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(30,111,217,.35);transition:transform .15s ease,box-shadow .15s ease;border:1px solid rgba(255,255,255,.2);}
+.ltvq-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,111,217,.45);background:#185fc0;color:#fff;}
+.ltvq-sub{display:none;background:#fff;color:#1f2a3d;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.12);border:1px solid #e3e8f0;}
+.ltvq-wrap:hover .ltvq-sub{display:inline-flex;}
+@media (max-width:640px){.ltvq-btn{font-size:14px;padding:11px 15px;}.ltvq-wrap{right:12px;bottom:12px;}}
+</style>
+<script>
+(function(){
+  try{
+    var wrap=document.getElementById('ltvqWrap');
+    if(wrap && document.getElementById('contactForm')){wrap.style.display='none';} // 联系页已有表单，隐藏浮窗
+    var txt=document.getElementById('ltvqTxt');
+    if(txt && typeof currentLang!=='undefined' && currentLang==='zh'){txt.textContent='获取报价';}
+    var sub=document.getElementById('ltvqSub');
+    if(sub && typeof currentLang!=='undefined' && currentLang==='zh'){sub.textContent='联系我们';}
+    function ev(label,val){
+      try{if(typeof gtag==='function'){gtag('event','generate_lead',{event_category:'lead',event_label:label,value:val||1});}}catch(e){}
+    }
+    document.addEventListener('click',function(e){
+      var a=e.target&&e.target.closest?e.target.closest('a'):null;
+      if(!a)return;
+      var h=a.getAttribute('href')||'';
+      if(h.indexOf('mailto:')===0){ev('mailto_click',1);}
+      if(a.id==='ltvqBtn'){ev('quote_float_click',1);}
+    });
+    var f=document.getElementById('contactForm');
+    if(f&&f.addEventListener){f.addEventListener('submit',function(){ev('form_submit',1);});}
+  }catch(err){}
+})();
+</script>
+
+<!--email_on-->
+</body>
+</html>
