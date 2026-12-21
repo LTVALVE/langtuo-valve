@@ -48,6 +48,14 @@ p{color:#5b6b82;margin-bottom:28px;font-size:.95rem}
   .card{padding:40px 24px}
   .code{font-size:3.2rem}
 }
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
 </style>
 </head>
 <body>

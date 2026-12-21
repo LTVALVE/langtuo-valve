@@ -152,6 +152,14 @@ a{color:inherit;text-decoration:none}
 .post-en{display:none}
 body.lang-en .post-zh{display:none}
 body.lang-en .post-en{display:block}
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SVSG88TCB"></script>

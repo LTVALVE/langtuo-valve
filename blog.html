@@ -106,6 +106,14 @@ a{color:inherit;text-decoration:none}
 .lang-btn{background:none;border:none;cursor:pointer;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--text-secondary);border-radius:16px;transition:var(--transition)}
 .lang-btn.active{background:var(--accent);color:#fff}
 .lang-toggle{display:flex;align-items:center;gap:4px;margin-right:12px}
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SVSG88TCB"></script>
@@ -644,6 +652,7 @@ var i18n = {
   },
 };
 function switchLang(lang) {
+  try{localStorage.setItem('ltv_lang', lang);}catch(e){}
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'th' ? 'th' : 'en');
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
@@ -659,6 +668,14 @@ function switchLang(lang) {
   }
 }
 
+
+(function(){
+  var m = location.search.match(/[?&]lang=(zh|en|th)/);
+  var s = null;
+  try{ s = localStorage.getItem('ltv_lang'); }catch(e){}
+  var lang = m ? m[1] : (s === 'zh' || s === 'en' || s === 'th' ? s : ((navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'));
+  switchLang(lang);
+})();
 </script>
 <!-- ===== CRO: floating quote CTA (injected) ===== -->
 <div id="ltvqWrap" class="ltvq-wrap" aria-label="Quote">

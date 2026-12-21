@@ -1819,3 +1819,11 @@ textarea.form-input{resize:vertical;min-height:120px}
   .about-prod figcaption{padding:5px 6px 8px}
   .about-prod figcaption span{font-size:.72rem}
 }
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}

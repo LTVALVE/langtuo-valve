@@ -1826,6 +1826,14 @@ textarea.form-input{resize:vertical;min-height:120px}
 .page-hero p{color:var(--text-secondary);font-size:1rem;max-width:680px;line-height:1.7}
 @media(max-width:768px){.page-hero{padding:110px 0 40px}.page-hero h1{font-size:1.6rem}}
 
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SVSG88TCB"></script>

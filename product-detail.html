@@ -201,6 +201,14 @@ button{font-family:inherit}
   .detail-title{font-size:1.3rem}
   .block{padding:22px}
 }
+
+/* 中宽屏导航收敛，避免 1000-1180px 下链接折行 */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){
+  .nav{gap:10px}
+  .nav a{font-size:.78rem}
+  .header-actions{gap:8px}
+}
 </style><style>
 /* ===== Base ===== */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
