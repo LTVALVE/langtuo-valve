@@ -12,17 +12,18 @@
 - [Contact](https://www.langtuovalve.com/contact.html): Request a quotation - email LTVALVE1@126.com.
 
 ## Valve Products
-- [Ball Valves](https://www.langtuovalve.com/ball-valve.html): Ball valves for on/off and throttling service, manual and actuated.
-- [Gate Valves](https://www.langtuovalve.com/gate-valve.html): Gate valves for full-bore isolation in water, oil and gas lines.
-- [Globe Valves](https://www.langtuovalve.com/globe-valve.html): Globe valves for flow control and throttling applications.
-- [Butterfly Valves](https://www.langtuovalve.com/butterfly-valve.html): Butterfly valves, wafer and lug types, with actuation options.
-- [Check Valves](https://www.langtuovalve.com/check-valve.html): Check valves to prevent backflow in pipelines.
-- [Control Valves](https://www.langtuovalve.com/control-valve.html): Control valves with pneumatic or electric actuators for process automation.
-- [Angle Valves](https://www.langtuovalve.com/angle-valve.html): Angle valves for space-saving piping layouts.
-- [Flush Bottom Valves](https://www.langtuovalve.com/flush-bottom-valve.html): Flush bottom valves for tank drainage in process industries.
-- [Steam Traps](https://www.langtuovalve.com/steam-trap.html): Steam traps for condensate removal and energy saving.
-- [Y-Strainers](https://www.langtuovalve.com/strainer.html): Pipe strainers to protect pumps, meters and valves.
-- [Thermal Oil Valves](https://www.langtuovalve.com/thermal-oil-valve.html): Thermal oil valves for high-temperature heat transfer systems.
+- [Gate Valves](https://www.langtuovalve.com/gate-valve.html): WCB and CF8/CF8M flanged gate valves, DN50-DN1200, PN1.0-25.0MPa, wedge disc, rising or non-rising stem, API 600, ANSI B16.34, GB/T 12234.
+- [Ball Valves](https://www.langtuovalve.com/ball-valve.html): WCB and CF8/CF8M ball valves, DN15-DN300, PN1.6-16.0MPa, floating and trunnion, threaded, flanged or weld ends, API 608, API 6D, ASME B16.34.
+- [Control Valves](https://www.langtuovalve.com/control-valve.html): Pneumatic sanitary control valves, DN15-DN100, PN1.0-1.6MPa, CF8M/316L body Ra<=0.8um, FDA seals, tri-clamp/weld/thread ends, IEC 60534, ANSI/ISA 75.
+- [Butterfly Valves](https://www.langtuovalve.com/butterfly-valve.html): Wafer and lug butterfly valves, DN40-DN2000, PN1.0-1.6MPa, UPVC/CPVC/PP/PVDF bodies, PTFE/RPTFE seats, API 609, EN 593, manual to electric actuation.
+- [Globe Valves](https://www.langtuovalve.com/globe-valve.html): WCB and CF8/CF8M globe valves, DN15-DN300, PN1.6-16.0MPa, welded bellows stem seal option, flanged, threaded or butt-weld ends, API 623, GB/T 12235.
+- [Check Valves](https://www.langtuovalve.com/check-valve.html): WCB and CF8/CF8M swing and lift check valves, DN15-DN600, PN1.6-16.0MPa, flanged, threaded or weld ends, prevent backflow and protect pumps.
+- [Y-Strainers](https://www.langtuovalve.com/strainer.html): WCB and CF8/CF8M Y-type strainers and check valves, DN15-DN600, PN1.0-4.0MPa, 304/316 mesh, flanged, threaded or weld ends, protect pumps and meters.
+- [Steam Traps](https://www.langtuovalve.com/steam-trap.html): Inverted bucket, float, bimetallic and thermodynamic disc steam traps, DN15-DN100, PN1.6-4.0MPa, up to 450°C, GB/T 12251, EN 26948.
+- [Thermal Oil Valves](https://www.langtuovalve.com/thermal-oil-valve.html): Bellows seal globe valves for heat transfer oil systems, DN15-DN350, PN16-PN40, up to 350°C, WCB/CF8/CF8M, zero-leakage double seal.
+- [Angle Valves](https://www.langtuovalve.com/angle-valve.html): WCB and CF8/CF8M pneumatic angle seat valves, DN15-DN100, PN1.6-16.0MPa, threaded, spring return or double-acting, for steam and water. Request a quote.
+- [Flush Bottom Valves](https://www.langtuovalve.com/flush-bottom-valve.html): Pneumatic reactor flush bottom valves, DN15-DN300, PN1.6-16.0MPa, WCB/CF8/CF8M, flanged, threaded or weld ends, zero dead angle for reactors and tanks.
+- [Valve Accessories](https://www.langtuovalve.com/accessories.html): Solenoid valves, limit switches, pneumatic and smart positioners, IP65-IP67, HART/FF/PROFIBUS PA, Ex d/Ex ia. Complete automation packages. Request a quote.
 
 ## Global Markets
 - [Russia Valve Supplier](https://www.langtuovalve.com/russia-valve-supplier.html): Russia: industrial valve supplier with EAC (EAEU) compliance for the Russian market.
