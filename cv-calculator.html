@@ -352,77 +352,7 @@ body.lang-en .lbl-en{display:inline}
 
   <section class="post-body">
     <div class="post-content">
-      <div class="post-zh">
-<div class="cvcalc">
-  <div class="cvcalc-head">
-    <strong><span class="lbl-zh">Cv 与 Kv 在线计算器（液体工况）</span><span class="lbl-en">Cv / Kv calculator for liquid service</span></strong>
-    <span class="cvcalc-sub"><span class="lbl-zh">输入流量、相对密度与允许压降，反算出这一工况需要的 Cv 与 Kv，并给出按 70% 开度选阀时的额定 Cv 参考值。</span><span class="lbl-en">Enter flow, specific gravity and allowable pressure drop to get the Cv and Kv the duty needs, plus the rated Cv to look for when you want the plug at about 70 percent travel.</span></span>
-  </div>
-  <div class="cvcalc-row">
-    <label><span class="lbl-zh">单位制</span><span class="lbl-en">Units</span>
-      <select class="cv-unit">
-        <option value="metric">Metric — m³/h, bar</option>
-        <option value="us">US — gpm, psi</option>
-      </select>
-    </label>
-  </div>
-  <div class="cvcalc-grid">
-    <label><span class="lbl-zh">流量 Q</span><span class="lbl-en">Flow rate Q</span>
-      <input class="cv-q" type="number" min="0" step="any" value="20"><em class="cv-uq">m³/h</em></label>
-    <label><span class="lbl-zh">相对密度 SG</span><span class="lbl-en">Specific gravity SG</span>
-      <input class="cv-sg" type="number" min="0" step="any" value="1"><em>1.0 = water</em></label>
-    <label><span class="lbl-zh">允许压降 ΔP</span><span class="lbl-en">Allowable drop ΔP</span>
-      <input class="cv-dp" type="number" min="0" step="any" value="0.5"><em class="cv-udp">bar</em></label>
-  </div>
-  <div class="cvcalc-out">
-    <div><span class="lbl-zh">所需 Kv</span><span class="lbl-en">Required Kv</span><b class="cv-okv">28.3</b></div>
-    <div><span class="lbl-zh">所需 Cv</span><span class="lbl-en">Required Cv</span><b class="cv-ocv">32.7</b></div>
-    <div><span class="lbl-zh">建议额定 Cv（70% 开度）</span><span class="lbl-en">Suggested rated Cv at 70% travel</span><b class="cv-orated">46.7</b></div>
-  </div>
-  <p class="cvcalc-note"><span class="lbl-zh">换算关系：Kv = Cv × 0.865，Cv = Kv × 1.156。压降占进口压力比例过大时要另行核对闪蒸与气蚀。</span><span class="lbl-en">Conversion: Kv = Cv × 0.865 and Cv = Kv × 1.156. When the drop is a large share of inlet pressure, check flashing and cavitation separately.</span></p>
-  <p class="cvcalc-msg" role="status"><span class="lbl-zh"></span><span class="lbl-en"></span></p>
-</div>
-
-<h2>公式与口径</h2>
-<table>
-<thead><tr><th>体系</th><th>公式</th><th>参数口径</th></tr></thead>
-<tbody>
-<tr><td>Cv（美制）</td><td>Cv = Q × √(SG / ΔP)</td><td>Q 为美制加仑/分钟，ΔP 为 psi</td></tr>
-<tr><td>Kv（公制）</td><td>Kv = Q × √(SG / ΔP)</td><td>Q 为立方米/小时，ΔP 为 bar</td></tr>
-<tr><td>互换</td><td>Kv = Cv × 0.865；Cv = Kv × 1.156</td><td>60°F 水与 15°C 水的基准差异</td></tr>
-</tbody>
-</table>
-<p>Cv 的定义是：60°F 的水在 1 psi 压差下每分钟通过的美制加仑数。Kv 用公制复述同一件事：15°C 的水在 1 bar 压差下每小时通过的立方米数。两个数字描述的是同一个流通能力，只是单位体系不同，所以可以按固定系数互换。</p>
-<h2>两个算例</h2>
-<table>
-<thead><tr><th>算例</th><th>输入</th><th>结果</th></tr></thead>
-<tbody>
-<tr><td>公制，冷却水支管</td><td>20 m³/h，SG 1.0，允许压降 0.5 bar</td><td>Kv 28.3，Cv 32.7，按 70% 开度可选额定 Cv 约 47</td></tr>
-<tr><td>美制，泵出口旁路</td><td>200 gpm，SG 1.0，允许压降 5 psi</td><td>Cv 89.4，Kv 77.4，按 70% 开度可选额定 Cv 约 128</td></tr>
-</tbody>
-</table>
-<h2>压降怎么取</h2>
-<p>ΔP 是你允许阀门吃掉的压降，不是泵的总扬程。调节工况一般取系统总动压降的 20%–50%；隔离工况阀门接近全开，取值可以很小。压降取得越保守（数值越小），算出的 Cv 越大，阀门口径和成本随之上升；取得过大则阀门长期在小开度工作，冲蚀和噪音都会加重。</p>
-<h2>常见错误</h2>
-<ul>
-<li>把泵扬程当压降代入，算出的 Cv 偏小，实际无法通过设计流量。</li>
-<li>忽略相对密度。介质换成盐水、导热油或糖浆后，SG 可能到 1.2 甚至 1.4，Cv 要相应放大。</li>
-<li>把厂家样本上的额定 Cv 直接当作工作 Cv。工作点应落在额定的 60%–80%，留出调节余量。</li>
-<li>压降接近进口压力的工况没有单独核对闪蒸与气蚀，阀门几个月就穿孔。</li>
-</ul>
-<h2>算完还要核对什么</h2>
-<p>计算器只解决流通能力这一项。选型还要看介质与温度决定的阀体与密封面材质、连接标准与法兰等级、以及气动或电动执行机构的失效位置。相关口径可对照<a href="technical-reference.html">技术速查页</a>、<a href="blog-26.html">Cv 与 Kv 详解</a>与<a href="blog-27.html">出货前检验与试验</a>。</p>
-<h2>常见问题</h2>
-<p>需要按实际工况核对时，把介质、最小/正常/最大流量、进出口压力或许用压降、温度与管径发到 LTVALVE1@126.com，我们回一份带 Cv 匹配与试压报告的选型建议。</p>
-<h3>Cv 和 Kv 有什么区别？</h3>
-<p>同一个流通能力的两种单位表述。Cv 用美制单位：60°F 的水在 1 psi 压降下每分钟通过多少美制加仑；Kv 用公制：15°C 的水在 1 bar 压降下每小时通过多少立方米。互换系数为 Kv = Cv × 0.865。</p>
-<h3>这个计算器用的是哪个公式？</h3>
-<p>液体工况的经典公式 Cv = Q × √(SG / ΔP)。Q 与 ΔP 必须与所选单位制一致：公制下 Q 用 m³/h、ΔP 用 bar，得到的是 Kv，再乘 1.156 换算成 Cv；美制下 Q 用 gpm、ΔP 用 psi，直接得到 Cv。</p>
-<h3>算出 Cv 以后怎么定阀门口径？</h3>
-<p>先按算出的 Cv 除以 0.7 得到建议的额定 Cv，再在样本里找额定 Cv 略大于该值的阀门口径。这样在最大流量时阀门大约开到 70%，往下还有调节余量，不会一开就饱和。</p>
-<h3>气体和蒸汽能用这个计算器吗？</h3>
-<p>不能。气体与蒸汽要按临界压比判断是否达到阻塞流，公式和修正系数都不同，用液体公式算会明显偏小。蒸汽工况的选型逻辑另见蒸汽系统阀门选型一文，具体口径建议由厂家按介质参数核算。</p>
-</div>
+      <div class="post-zh" data-zh-src="zh/cv-calculator.html"></div>
       <div class="post-en">
 <p>Working out the Cv a duty needs is arithmetic, not judgement: flow rate, specific gravity and the pressure drop you are willing to spend across the valve. The calculator below does that arithmetic and also gives you the rated Cv to look for, so you can go straight to a catalogue and pick a size.</p>
 
@@ -757,6 +687,26 @@ function switchLang(lang) {
     if (typeof switchLang === 'function') { switchLang(l); }
   } catch (e) {}
   try { document.body.classList.toggle('lang-en', l !== 'zh'); } catch (e) {}
+})();
+</script>
+
+<script>
+/* zh-frag-load: 中文正文外置，HTML 源码里不再保留中文 */
+(function(){
+  function load(){
+    var box = document.querySelector('.post-zh[data-zh-src]');
+    if (!box || box.getAttribute('data-loaded')) return;
+    box.setAttribute('data-loaded', '1');
+    fetch(box.getAttribute('data-zh-src')).then(function(r){ return r.text(); }).then(function(t){
+      box.innerHTML = t;
+    }).catch(function(){});
+  }
+  load();
+  try {
+    new MutationObserver(function(){
+      if (!document.body.classList.contains('lang-en')) load();
+    }).observe(document.body, {attributes: true, attributeFilter: ['class']});
+  } catch (e) {}
 })();
 </script>
 </body>

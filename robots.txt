@@ -1,32 +1,42 @@
 User-agent: *
 Allow: /
+Disallow: /zh/
 
 # AI / generative search crawlers: allow for better visibility in AI answers
 User-agent: GPTBot
 Allow: /
+Disallow: /zh/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /zh/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /zh/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /zh/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /zh/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /zh/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /zh/
 
 User-agent: CCBot
 Allow: /
+Disallow: /zh/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /zh/
 
 Sitemap: https://www.langtuovalve.com/sitemap.xml
