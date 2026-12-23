@@ -980,12 +980,13 @@ function showProducts(seriesIndex, subIndex) {
   html += '<h3 class="section-title">' + thName(sub.name) + ' (' + sub.products.length + ' ' + (currentLang === 'zh' ? '款产品' : (currentLang === 'th' ? 'รายการ' : 'Products')) + ')</h3>';
 
   html += '<div class="product-detail-grid">';
-  var _seriesPageMap = ['globe-valve.html','gate-valve.html','ball-valve.html','butterfly-valve.html','control-valve.html','angle-valve.html'];
+  var _seriesPageMap = ['globe-valve.html','gate-valve.html','ball-valve.html','butterfly-valve.html','control-valve.html',
+    'angle-valve.html','flush-bottom-valve.html','strainer.html','check-valve.html','steam-trap.html','accessories.html'];
   for (var i = 0; i < sub.products.length; i++) {
 var p = sub.products[i];
     var model = (p.model || '').trim() || (p.specs || '').split(/\s+/)[0] || (currentLang === 'zh' ? '查看规格' : (currentLang === 'th' ? 'ดูสเปก' : 'View Specs'));
     var brief = p.desc ? (p.desc.length > 52 ? p.desc.slice(0, 52) + '\u2026' : p.desc) : (currentLang === 'zh' ? '点击查看产品详情' : (currentLang === 'th' ? 'ดูรายละเอียดสินค้า' : 'Click to view product details'));
-    var _seriesHref = _seriesPageMap[seriesIndex] || ('product-detail.html?product=' + encodeURIComponent(p.name) + '&lang=' + currentLang);
+    var _seriesHref = _seriesPageMap[seriesIndex] || ('contact.html?product=' + encodeURIComponent(p.name));
     html += '<a class="product-detail-card" href="' + _seriesHref + '">' +
       '<div class="product-detail-img">' +
         (p.img ? '<img loading="lazy" src="' + p.img + '" alt="' + p.name + '" onerror="handleImgError(this)">' : '<svg class="placeholder-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="80" width="120" height="50" rx="4" fill="rgba(30,111,217,.06)" stroke="#1e6fd9" stroke-width="1.5" stroke-opacity=".3"/><path d="M60 80 L60 60 L140 60 L140 80" stroke="#1e6fd9" stroke-width="2" stroke-opacity=".4" fill="none"/><circle cx="100" cy="50" r="12" stroke="#1e6fd9" stroke-width="1.5" stroke-opacity=".4" fill="none"/><text x="100" y="155" text-anchor="middle" fill="#5b6b82" font-size="9" font-family="monospace">' + series.svgId + '</text></svg>') +
