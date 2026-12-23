@@ -892,6 +892,9 @@ function handleImgError(el) {
 </script>
 <script src="products-data.js"></script>
 <script>
+var SERIES_PAGES = ['globe-valve.html','gate-valve.html','ball-valve.html','butterfly-valve.html','control-valve.html',
+  'angle-valve.html','flush-bottom-valve.html','strainer.html','check-valve.html','steam-trap.html','accessories.html'];
+
 /* ===== Hash Router for Direct Series Pages ===== */
 function handleRoute() {
   var hash = location.hash;
@@ -980,8 +983,7 @@ function showProducts(seriesIndex, subIndex) {
   html += '<h3 class="section-title">' + thName(sub.name) + ' (' + sub.products.length + ' ' + (currentLang === 'zh' ? '款产品' : (currentLang === 'th' ? 'รายการ' : 'Products')) + ')</h3>';
 
   html += '<div class="product-detail-grid">';
-  var _seriesPageMap = ['globe-valve.html','gate-valve.html','ball-valve.html','butterfly-valve.html','control-valve.html',
-    'angle-valve.html','flush-bottom-valve.html','strainer.html','check-valve.html','steam-trap.html','accessories.html'];
+  var _seriesPageMap = SERIES_PAGES;
   for (var i = 0; i < sub.products.length; i++) {
 var p = sub.products[i];
     var model = (p.model || '').trim() || (p.specs || '').split(/\s+/)[0] || (currentLang === 'zh' ? '查看规格' : (currentLang === 'th' ? 'ดูสเปก' : 'View Specs'));
@@ -1002,6 +1004,49 @@ var p = sub.products[i];
     '</a>';
   }
   html += '</div>';
+
+  grid.innerHTML = html;
+  grid.scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+
+// Level 2: Show the subcategories of one series (breadcrumb "up" from a drill-down view)
+function showSubcategories(seriesIndex) {
+  var grid = document.getElementById('productGrid');
+  var series = (products[currentLang] || products['en'])[seriesIndex];
+  if (!grid || !series) { return; }
+  var seriesName = (currentLang === 'th' && thSeriesNames[seriesIndex]) ? thSeriesNames[seriesIndex] : series.name;
+  var total = series.subcategories.reduce(function(a, b) { return a + b.products.length; }, 0);
+  var html = '';
+
+  html += '<div class="breadcrumb-nav">' +
+    '<button onclick="location.hash=\'\'; handleRoute()">' + (currentLang === 'zh' ? '产品中心' : (currentLang === 'th' ? 'สินค้า' : 'Products')) + '</button>' +
+    '<span>&#8250;</span>' +
+    '<span class="current">' + seriesName + '</span>' +
+  '</div>';
+
+  html += '<h3 class="section-title">' + seriesName + ' (' + total + ' ' + (currentLang === 'zh' ? '款产品' : (currentLang === 'th' ? 'รายการ' : 'Products')) + ')</h3>';
+  html += '<div class="product-detail-grid">';
+  for (var j = 0; j < series.subcategories.length; j++) {
+    var sub = series.subcategories[j];
+    var img = (sub.products && sub.products.length && sub.products[0].img) ? sub.products[0].img : '';
+    var subName = thName(sub.name);
+    html += '<a class="product-detail-card" href="#series/' + seriesIndex + '/' + j + '">' +
+      '<div class="product-detail-img">' +
+        (img ? '<img loading="lazy" src="' + img + '" alt="' + subName + '" onerror="handleImgError(this)">' : '<svg class="placeholder-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="80" width="120" height="50" rx="4" fill="rgba(30,111,217,.06)" stroke="#1e6fd9" stroke-width="1.5" stroke-opacity=".3"/></svg>') +
+      '</div>' +
+      '<div class="product-detail-body">' +
+        '<h4>' + subName + '</h4>' +
+        '<span class="model-tag">' + sub.products.length + ' ' + (currentLang === 'zh' ? '款' : (currentLang === 'th' ? 'รุ่น' : 'Models')) + '</span>' +
+        '<div class="product-action"><span>&#128073; ' + (currentLang === 'zh' ? '查看该子类产品' : (currentLang === 'th' ? 'ดูสินค้าในหมวดนี้' : 'View models')) + '</span></div>' +
+      '</div>' +
+    '</a>';
+  }
+  html += '</div>';
+
+  if (SERIES_PAGES[seriesIndex]) {
+    html += '<p style="margin-top:20px"><a href="' + SERIES_PAGES[seriesIndex] + '">' +
+      (currentLang === 'zh' ? '查看该系列完整页面 →' : (currentLang === 'th' ? 'ดูหน้าซีรีส์ทั้งหมด →' : 'Open the full series page →')) + '</a></p>';
+  }
 
   grid.innerHTML = html;
   grid.scrollIntoView({behavior: 'smooth', block: 'start'});
