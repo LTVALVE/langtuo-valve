@@ -147,6 +147,7 @@ function switchLang(lang) {
       el.innerHTML = i18n[lang][key];
     }
   }
-  handleRoute();
+  if (typeof handleRoute === 'function') { handleRoute(); }
+  if (typeof initProducts === 'function') { initProducts(); }
 }
 
