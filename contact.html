@@ -2389,5 +2389,18 @@ if (t && t !== document) {
   try { document.body.classList.toggle('lang-en', l !== 'zh'); } catch (e) {}
 })();
 </script>
+<script>
+/* round25: 型号链接带 ?product=<型号名> 进入时，自动填入「需求产品」 */
+(function () {
+  try {
+    var m = (location.search || '').match(/[?&]product=([^&]*)/);
+    if (!m || !m[1]) { return; }
+    var name = decodeURIComponent(m[1].replace(/\+/g, ' ')).slice(0, 120);
+    if (!name) { return; }
+    var f = document.getElementById('formProduct');
+    if (f) { f.value = name; }
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
