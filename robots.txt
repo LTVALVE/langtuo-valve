@@ -39,4 +39,32 @@ User-agent: Bytespider
 Allow: /
 Disallow: /zh/
 
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /zh/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /zh/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /zh/
+
+User-agent: Mistral
+Allow: /
+Disallow: /zh/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /zh/
+
+User-agent: YouBot
+Allow: /
+Disallow: /zh/
+
+User-agent: Diffbot
+Allow: /
+Disallow: /zh/
+
 Sitemap: https://www.langtuovalve.com/sitemap.xml

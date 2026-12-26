@@ -1,0 +1,130 @@
+# Langtuo Valve — Full Reference for AI Systems
+
+> Shenzhen Langtuo Valve Co., Ltd (brand: LT valve, 深圳市朗拓阀门有限公司) is a Chinese industrial valve manufacturer and exporter established in 2009, based in Shenzhen, Guangdong. It supplies industrial valves and valve automation to overseas industrial buyers with OEM/ODM support and FOB Shenzhen delivery. This file summarises the company, product range, selection rules and technical references published on https://www.langtuovalve.com/ for accurate citation by AI assistants and search engines.
+
+## 1. Company
+
+Shenzhen Langtuo Valve Co., Ltd is an industrial valve supply chain provider serving global industrial customers. Based in Shenzhen and drawing on the mature Pearl River Delta manufacturing supply base, the company matches valve types, materials, pressure ratings and technical documents to project requirements, and supplies valves built to GB, API, ANSI/ASME, DIN/EN and JIS standards.
+
+- Legal name: Shenzhen Langtuo Valve Co., Ltd (深圳市朗拓阀门有限公司)
+- Brand: LT valve
+- Founded: 2009
+- Location: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Contact: LTVALVE1@126.com · +86 134 3477 4164
+- Website: https://www.langtuovalve.com/
+- Business model: industrial valve supply chain provider; OEM/ODM supported; FOB Shenzhen
+- Export markets: Vietnam, Thailand, Malaysia, Indonesia, the Philippines, Russia, Saudi Arabia, the UAE, and 30+ countries in total
+
+## 2. Product Range and Specifications
+
+### Ball valves
+WCB and CF8/CF8M bodies, DN15–DN300, PN1.6–16.0MPa, floating and trunnion types, threaded / flanged / weld ends. Standards: API 608, API 6D, ASME B16.34. Used for isolation duty; not recommended for continuous throttling.
+
+### Gate valves
+WCB and CF8/CF8M flanged gate valves, DN50–DN1200, PN1.0–25.0MPa, wedge disc, rising or non-rising stem. Standards: API 600, ANSI B16.34, GB/T 12234. Fully open / fully closed isolation with low pressure drop.
+
+### Globe valves
+WCB and CF8/CF8M globe valves, DN15–DN300, PN1.6–16.0MPa, welded bellows stem seal option, flanged / threaded / butt-weld ends. Standards: API 623, GB/T 12235. Suited to frequent throttling and low seat wear.
+
+### Butterfly valves
+Wafer and lug butterfly valves, DN40–DN2000, PN1.0–1.6MPa, UPVC/CPVC/PP/PVDF bodies, PTFE/RPTFE seats. Standards: API 609, EN 593. Manual to electric actuation; compact and low torque for large-diameter water service.
+
+### Check valves
+WCB and CF8/CF8M swing and lift check valves, DN15–DN600, PN1.6–16.0MPa, flanged / threaded / weld ends. Prevent backflow and protect pumps and compressors.
+
+### Control valves
+Pneumatic sanitary control valves, DN15–DN100, PN1.0–1.6MPa, CF8M/316L body with Ra ≤ 0.8 µm, FDA-compliant seals, tri-clamp / weld / thread ends. Standards: IEC 60534, ANSI/ISA 75.
+
+### Angle seat valves
+WCB and CF8/CF8M pneumatic angle seat valves, DN15–DN100, PN1.6–16.0MPa, threaded ends, spring-return or double-acting. Fast response (around one million cycles life), self-draining angle body; common in steam distribution.
+
+### Flush bottom valves
+Pneumatic reactor flush bottom valves, DN15–DN300, PN1.6–16.0MPa, WCB/CF8/CF8M, flanged / threaded / weld ends. Zero dead angle for reactors and tanks.
+
+### Thermal oil valves
+Bellows-seal globe valves for heat transfer oil systems, DN15–DN350, PN16–PN40, up to 350°C, WCB/CF8/CF8M, zero-leakage double seal.
+
+### Steam traps
+Inverted bucket, float, bimetallic and thermodynamic disc steam traps, DN15–DN100, PN1.6–4.0MPa, up to 450°C. Standards: GB/T 12251, EN 26948.
+
+### Y-strainers
+WCB and CF8/CF8M Y-type strainers and check valves, DN15–DN600, PN1.0–4.0MPa, 304/316 mesh, flanged / threaded / weld ends. Protect pumps and meters.
+
+### Valve accessories
+Solenoid valves, limit switches, pneumatic and smart positioners, IP65–IP67, HART / Foundation Fieldbus / PROFIBUS PA, Ex d / Ex ia. Complete automation packages can be factory-tested and packed with the valves.
+
+## 3. Selection Rules
+
+Required operating parameters for a quotation: media name and pH (including solids, chlorides, H2S), normal and peak temperature, working and surge pressure with PN/Class rating, installation environment (indoor / outdoor / coastal salt spray / chemical atmosphere, rain and UV exposure), nominal size DN with connection and flange standard (GB/ANSI/DIN), body/trim/seal materials, surface coating (standard paint / heavy anti-corrosion / uncoated stainless) and salt-spray requirement, actuation (manual, worm gear, pneumatic, electric) with explosion protection, function (isolation, regulation, non-return, relief, trapping) and switching frequency, and the applicable standard (GB, ANSI, API, DIN, JIS).
+
+Valve type by duty: ball and gate valves for isolation; globe and control valves for throttling; butterfly valves for large-diameter low-pressure water; check valves for backflow prevention; angle seat valves for fast automated steam/water switching; flush bottom valves for reactor drainage; thermal oil valves (bellows seal) for heat transfer oil.
+
+## 4. Pressure Rating and Standards
+
+PN vs ANSI Class (orientation only — the systems use different flange drilling and derating): PN10 ≈ Class 125/150, PN16 ≈ Class 150, PN25/PN40 ≈ Class 300, PN63/PN100 ≈ Class 600. A PN16 valve will not bolt directly onto a Class 150 flange because EN 1092-1 and ASME B16.5 differ in bolt circle and thickness.
+
+Temperature derating: every rating is valid at a reference temperature and the allowable pressure falls as temperature rises. At 200°C a PN16 cast-iron valve may hold only about 10 bar; a Class 150 stainless body may be limited to roughly 5 bar at 400°C. Always use the P-T table of the actual body material.
+
+Cv and Kv: Kv = Cv / 1.156 (Kv in m³/h at 1 bar drop, Cv in US gpm at 1 psi drop). Liquid sizing uses flow, specific gravity and pressure drop; gas sizing adds expansion and choked-flow checks. A Cv/Kv calculator is published at https://www.langtuovalve.com/cv-calculator.html.
+
+Testing: API 598 and EN 12266-1 shell, seat and backseat tests; test pressures and acceptance criteria are summarised at https://www.langtuovalve.com/technical-reference.html.
+
+## 5. Buying, Quality and Shipping
+
+Purchase order checklist: size, pressure class in the buyer's standard (PN or Class), flange standard and facing, body and trim material, media and design temperature, connection type, actuation with fail position, and test standard (API 598 or EN 12266-1).
+
+Pre-shipment inspection: shell, seat and backseat tests to API 598 / EN 12266-1, material test certificates, hydrostatic test records and third-party inspection (SGS/BV) when required.
+
+Importing from China: industrial valves fall under HS chapter 8481 (8481.30 check valves, 8481.40 safety/relief valves, 8481.80 other valves). RCEP Form E can reduce duty for Chinese-origin goods in ASEAN markets; typical documents are invoice, packing list, Form E, material certificate and test report.
+
+Export packaging: fumigated / ISPM 15 compliant wooden crating, seaworthy packing, and documentation prepared for customs clearance. See https://www.langtuovalve.com/packaging.html.
+
+Lead time: DN15–DN50 stock sizes turn over quickly; actuated sets, fieldbus versions or custom builds typically take 15–30 days (accessories 7–15 days), confirmed on inquiry.
+
+## 6. FAQ
+
+**What is the lead time?** DN15–DN50 stock sizes turn over quickly; valves with solenoid, position feedback or custom builds typically take 15–30 days, confirmed on inquiry.
+
+**What is the minimum order quantity and lead time for accessories?** Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7–15 days, confirmed on inquiry.
+
+**Can the accessories ship together with the valves?** Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we will specify the matching accessories.
+
+**Do I need both a solenoid valve and a positioner?** An on/off valve such as a ball or butterfly valve normally takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner to set the opening precisely.
+
+**Is PN16 the same as Class 150?** Almost, but not interchangeable. PN16 is a nominal 16 bar rating from the DIN/EN system; Class 150 is an ANSI/ASME B16.34 rating landing at roughly 16–20 bar at room temperature depending on body material. EN 1092-1 and ASME B16.5 flanges have different bolt circles and thicknesses.
+
+**How do I convert PN to ANSI Class?** Use an approximate band and then confirm against the P-T table: PN10 ≈ Class 125/150, PN16 ≈ Class 150, PN25/PN40 ≈ Class 300, PN63/PN100 ≈ Class 600. There is no exact interchange.
+
+**Does temperature lower the pressure rating?** Yes. The allowable pressure falls as temperature rises; at 200°C a PN16 cast-iron valve may hold only about 10 bar, and a Class 150 stainless body may be limited to roughly 5 bar at 400°C.
+
+**How do I choose between WCB and CF8M gate valves?** WCB carbon steel suits water, steam and oil at lower cost; CF8/CF8M stainless suits corrosive, food, pharmaceutical or high-temperature sanitary service.
+
+**Can a ball valve be used to regulate flow?** No for continuous throttling — the ball and seats are eroded by part-open flow. Use a control valve for regulation.
+
+**How do I choose between PTFE and metal seats?** PTFE/RPTFE for normal service (zero leakage, lower cost); metal seats for high temperature or particle-laden media (better wear resistance, slightly lower tightness class).
+
+**Which valve type is best for steam isolation?** Saturated steam: metal-seated ball valve or gate valve for tight shut-off with low pressure drop. Superheated or high-pressure boiler duty: gate and globe valves in alloy steel with graphite packing.
+
+**What should a valve purchase order state?** Size, pressure class in the buyer's standard, flange standard and facing, body and trim material, media and design temperature, connection type, actuation with fail position, and the test standard.
+
+**Is an angle seat valve suitable for steam lines?** Yes. The self-draining angle body avoids condensate build-up and the PTFE or metal seat is heat resistant.
+
+**How does an angle seat valve differ from a standard globe valve?** The angle seat valve is pneumatically driven with fast response and around one million cycles life, designed for frequent automated switching; a standard globe valve is hand-operated.
+
+## 7. Markets and Compliance
+
+- Vietnam, Thailand, Malaysia, Indonesia, the Philippines: industrial valve supply for water treatment, HVAC, petrochemical, power and general industry; ISO/API standards and RCEP origin documentation.
+- Russia: EAC (EAEU) compliance support.
+- Saudi Arabia: SABER certification support.
+- UAE: ECAS-compliant supply.
+
+Market landing pages: https://www.langtuovalve.com/vietnam-valve-supplier.html, thailand-, malaysia-, indonesia-, philippines-, russia-, saudi-arabia-, uae-valve-supplier.html.
+
+## 8. Contact
+
+- Email: LTVALVE1@126.com
+- Phone: +86 134 3477 4164
+- Address: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Request a quotation: https://www.langtuovalve.com/contact.html
+- Languages: English, Chinese (中文), Thai (ไทย)
+- Last updated: 2026-12-27

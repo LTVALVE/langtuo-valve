@@ -1,17 +1,32 @@
-# Langtuo Valve - Industrial Valve Manufacturer
+# Langtuo Valve — Industrial Valve Manufacturer & Exporter (Shenzhen, China)
 
-> Langtuo Valve (Shenzhen Langtuo Valve Co., Ltd) is a Chinese industrial valve manufacturer and exporter in Shenzhen, China, established in 2009. We supply ball, gate, globe, butterfly, check, control and thermal-oil valves with manual, pneumatic and electric actuation. 50+ product models, GB/API/ANSI/DIN standards, OEM/ODM support, export to 30+ countries including Vietnam, Thailand, Malaysia, Indonesia, Philippines, Russia, Saudi Arabia and UAE. Contact: LTVALVE1@126.com
+> Shenzhen Langtuo Valve Co., Ltd (brand: LT valve, 深圳市朗拓阀门有限公司) is a Chinese industrial valve manufacturer and exporter established in 2009 and based in Shenzhen, Guangdong. It supplies ball, gate, globe, butterfly, check, control, angle-seat, flush-bottom and thermal-oil valves, steam traps, Y-strainers and valve accessories (solenoid valves, positioners, limit switches) with manual, pneumatic and electric actuation. Products follow GB, API, ANSI/ASME, DIN/EN and JIS standards; 50+ models; OEM/ODM supported; FOB Shenzhen; exports to 30+ countries, mainly Vietnam, Thailand, Malaysia, Indonesia, the Philippines, Russia, Saudi Arabia and the UAE. Quotations: LTVALVE1@126.com.
 
-## Company
-- [Home](https://www.langtuovalve.com/): Langtuo Valve official site - Chinese industrial valve manufacturer since 2009, 50+ models, 30+ export countries.
+## Company Facts
+
+- Legal name: Shenzhen Langtuo Valve Co., Ltd (Chinese: 深圳市朗拓阀门有限公司)
+- Brand: LT valve
+- Founded: 2009
+- Location: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Contact: LTVALVE1@126.com · +86 134 3477 4164 · https://www.langtuovalve.com/
+- Business model: industrial valve supply chain provider sourcing from the Pearl River Delta supply base; OEM/ODM supported; FOB Shenzhen
+- Product range: 11 series, 50+ models — ball, gate, globe, butterfly, check, control, angle-seat, flush-bottom and thermal-oil valves, steam traps, Y-strainers and valve accessories
+- Standards: GB/T, API (600, 608, 609, 6D, 598), ANSI/ASME (B16.34, B16.5), DIN/EN, JIS
+- Lead time: DN15–DN50 stock sizes turn over quickly; actuated sets, fieldbus or custom builds typically 15–30 days, confirmed on inquiry
+- Export markets: Vietnam, Thailand, Malaysia, Indonesia, the Philippines, Russia, Saudi Arabia, the UAE — 30+ countries in total
+
+## Company Pages
+
+- [Home](https://www.langtuovalve.com/): Langtuo Valve official site — Chinese industrial valve manufacturer since 2009, 50+ models, 30+ export countries.
 - [About Us](https://www.langtuovalve.com/about.html): Company profile and manufacturing supply chain of Shenzhen Langtuo Valve Co., Ltd.
 - [Products](https://www.langtuovalve.com/products.html): Ball, gate, globe, butterfly, check, control, thermal-oil valves and accessories.
 - [Valve Selection](https://www.langtuovalve.com/valve-selection.html): How to select valves by media, pressure, temperature and actuation.
 - [Quality & Supply Chain](https://www.langtuovalve.com/capabilities.html): Quality control, material certificates, inspection and supply chain management.
-- [Export Packaging](https://www.langtuovalve.com/packaging.html): Export packaging for valves - fumigation, seaworthy crating and documentation.
-- [Contact](https://www.langtuovalve.com/contact.html): Request a quotation - email LTVALVE1@126.com.
+- [Export Packaging](https://www.langtuovalve.com/packaging.html): Export packaging for valves — fumigation, seaworthy crating and documentation.
+- [Contact](https://www.langtuovalve.com/contact.html): Request a quotation — email LTVALVE1@126.com.
 
 ## Valve Products
+
 - [Gate Valves](https://www.langtuovalve.com/gate-valve.html): WCB and CF8/CF8M flanged gate valves, DN50-DN1200, PN1.0-25.0MPa, wedge disc, rising or non-rising stem, API 600, ANSI B16.34, GB/T 12234.
 - [Ball Valves](https://www.langtuovalve.com/ball-valve.html): WCB and CF8/CF8M ball valves, DN15-DN300, PN1.6-16.0MPa, floating and trunnion, threaded, flanged or weld ends, API 608, API 6D, ASME B16.34.
 - [Control Valves](https://www.langtuovalve.com/control-valve.html): Pneumatic sanitary control valves, DN15-DN100, PN1.0-1.6MPa, CF8M/316L body Ra<=0.8um, FDA seals, tri-clamp/weld/thread ends, IEC 60534, ANSI/ISA 75.
@@ -25,7 +40,46 @@
 - [Flush Bottom Valves](https://www.langtuovalve.com/flush-bottom-valve.html): Pneumatic reactor flush bottom valves, DN15-DN300, PN1.6-16.0MPa, WCB/CF8/CF8M, flanged, threaded or weld ends, zero dead angle for reactors and tanks.
 - [Valve Accessories](https://www.langtuovalve.com/accessories.html): Solenoid valves, limit switches, pneumatic and smart positioners, IP65-IP67, HART/FF/PROFIBUS PA, Ex d/Ex ia. Complete automation packages. Request a quote.
 
+## Technical Reference
+
+- [Valve Selection Guide](https://www.langtuovalve.com/valve-selection.html): Required operating parameters (media, pH, temperature, pressure, installation environment, size, materials, coating, actuation), valve type selection and coating/anti-corrosion notes.
+- [Technical Reference](https://www.langtuovalve.com/technical-reference.html): Cv/Kv conversion, Cv sizing formula, PN vs ANSI Class conversion bands, P-T derating, API 598 test pressures and seat materials for steam.
+- [Cv / Kv Calculator](https://www.langtuovalve.com/cv-calculator.html): Required Cv and Kv from flow rate, specific gravity and pressure drop, with Cv-to-Kv conversion.
+
+## FAQ
+
+**Q: What is the lead time?**
+A: DN15–DN50 stock sizes turn over quickly; valves with solenoid, position feedback or custom builds typically take 15–30 days, confirmed on inquiry.
+
+**Q: What is the minimum order quantity and lead time for accessories?**
+A: Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7–15 days, confirmed on inquiry.
+
+**Q: Can the accessories ship together with the valves?**
+A: Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we will specify the matching accessories.
+
+**Q: Do I need both a solenoid valve and a positioner?**
+A: An on/off valve such as a ball or butterfly valve normally takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner to set the opening precisely.
+
+**Q: Is PN16 the same as Class 150?**
+A: Almost, but not interchangeable. PN16 is a nominal 16 bar rating from the DIN/EN system; Class 150 is an ANSI/ASME B16.34 rating that lands at roughly 16–20 bar at room temperature depending on body material. EN 1092-1 and ASME B16.5 flanges have different bolt circles and thicknesses, so a PN16 valve will not bolt straight onto a Class 150 flange.
+
+**Q: Does temperature lower the pressure rating?**
+A: Yes. Every rating is valid at a reference temperature; the allowed pressure falls as temperature rises. At 200°C a PN16 cast-iron valve may hold only about 10 bar, and a Class 150 stainless body may be limited to roughly 5 bar at 400°C. Ask for the P-T table of the actual body material.
+
+**Q: How do I choose between WCB and CF8M gate valves?**
+A: For water, steam, oil and similar media, WCB carbon steel is sufficient and cost-effective; for corrosive media, food and pharmaceutical service or high-temperature sanitary requirements, choose CF8/CF8M stainless steel.
+
+**Q: Can a ball valve be used to regulate flow?**
+A: A ball valve is intended for isolation; continuous part-open throttling is not recommended, because the ball and seats are eroded by the flow. For continuous regulation use a control valve.
+
+**Q: How do I choose between PTFE and metal seats?**
+A: For normal service choose PTFE/RPTFE: zero leakage and lower cost. For high temperature or particle-laden media choose metal seats: better temperature and wear resistance, with a slightly lower tightness class.
+
+**Q: What should a valve purchase order state?**
+A: Size, pressure class in the buyer's standard (PN or Class), flange standard and facing, body and trim material, media and design temperature, connection type, actuation with fail position, and the test standard (API 598 or EN 12266-1).
+
 ## Global Markets
+
 - [Russia Valve Supplier](https://www.langtuovalve.com/russia-valve-supplier.html): Russia: industrial valve supplier with EAC (EAEU) compliance for the Russian market.
 - [Saudi Arabia Valve Supplier](https://www.langtuovalve.com/saudi-arabia-valve-supplier.html): Saudi Arabia: valve supplier supporting SABER certification for Saudi projects.
 - [UAE Valve Supplier](https://www.langtuovalve.com/uae-valve-supplier.html): UAE: industrial valve supplier for the Emirates, ECAS-compliant supply.
@@ -36,29 +90,41 @@
 - [Philippines Valve Supplier](https://www.langtuovalve.com/philippines-valve-supplier.html): Philippines: industrial valve supplier for the Philippine market.
 
 ## Blog & Guides
-- [Industrial valve buying guides and technical articles from Langtuo Valve.](https://www.langtuovalve.com/blog.html): Industrial valve buying guides and technical articles from Langtuo Valve.
-- [How to Choose a Ball Valve](https://www.langtuovalve.com/blog-01.html): How to Choose a Ball Valve - service conditions, materials, seats, connections, actuation.
-- [Stainless Steel vs Cast Iron Valves](https://www.langtuovalve.com/blog-02.html): Stainless Steel vs Cast Iron Valves - corrosion, temperature, pressure and cost.
-- [Gate Valve vs Globe Valve](https://www.langtuovalve.com/blog-03.html): Gate Valve vs Globe Valve - key differences and when to use which.
-- [Flanged vs Threaded Valve Connections](https://www.langtuovalve.com/blog-04.html): Flanged vs Threaded Valve Connections - how to decide.
-- [Valve Selection for Water Treatment Plants](https://www.langtuovalve.com/blog-05.html): Valve Selection for Water Treatment Plants - stage by stage guide.
-- [Check Valve Installation Direction and Common Failures.](https://www.langtuovalve.com/blog-06.html): Check Valve Installation Direction and Common Failures.
-- [Pneumatic vs Electric Actuated Valves](https://www.langtuovalve.com/blog-07.html): Pneumatic vs Electric Actuated Valves - response speed, fail-safe, cost.
-- [Valve Materials for High Temperature and High Pressure Service.](https://www.langtuovalve.com/blog-08.html): Valve Materials for High Temperature and High Pressure Service.
-- [Butterfly Valve Selection Guide](https://www.langtuovalve.com/blog-14.html): Butterfly Valve Selection Guide - wafer, lug, double flanged and materials.
-- [Knife Gate Valve: When and Where to Use It.](https://www.langtuovalve.com/blog-15.html): Knife Gate Valve: When and Where to Use It.
-- [Actuator Sizing Basics](https://www.langtuovalve.com/blog-16.html): Actuator Sizing Basics - torque, safety factor, air supply and failsafe.
-- [Valve Standards Explained](https://www.langtuovalve.com/blog-17.html): Valve Standards Explained - ANSI/ASME, JIS, DIN/EN, GB, NPT vs BSP.
-- [How to Prevent Valve Leakage](https://www.langtuovalve.com/blog-18.html): How to Prevent Valve Leakage - seat, packing, flange and body leakage.
-- [Stainless Steel 304 vs 316 for Valves](https://www.langtuovalve.com/blog-19.html): Stainless Steel 304 vs 316 for Valves - corrosion and cost.
-- [Globe Valve vs Butterfly Valve for Flow Control.](https://www.langtuovalve.com/blog-20.html): Globe Valve vs Butterfly Valve for Flow Control.
-- [Industrial Valve Maintenance Checklist.](https://www.langtuovalve.com/blog-21.html): Industrial Valve Maintenance Checklist.
-- [Ball Valve vs Butterfly Valve.](https://www.langtuovalve.com/blog-22.html): Ball Valve vs Butterfly Valve - isolation vs flow control, size range, torque and cost.
-- [How to Import Industrial Valves from China.](https://www.langtuovalve.com/blog-23.html): How to Import Industrial Valves from China - specification, vetting, HS codes, payment and packaging.
-- [Valve Pressure Rating Explained](https://www.langtuovalve.com/blog-24.html): Valve pressure rating - PN vs ANSI Class, P-T ratings and buying mistakes.
-- [Valve Technical Reference](https://www.langtuovalve.com/technical-reference.html): Cv/Kv conversion, Cv sizing formula, PN vs ANSI Class, API 598 test pressures and acceptance, seat materials for steam.
-- [How to Choose Valves for Steam Applications](https://www.langtuovalve.com/blog-25.html): Valves for steam - saturated vs superheated, types, materials and failures.
+
+- [Blog](https://www.langtuovalve.com/blog.html): Industrial valve buying guides and technical articles from Langtuo Valve.
+- [How to Choose a Ball Valve](https://www.langtuovalve.com/blog-01.html): How to Choose a Ball Valve — service conditions, materials, seats, connections, actuation.
+- [Stainless Steel vs Cast Iron Valves](https://www.langtuovalve.com/blog-02.html): Stainless Steel vs Cast Iron Valves — corrosion, temperature, pressure and cost.
+- [Gate Valve vs Globe Valve](https://www.langtuovalve.com/blog-03.html): Gate Valve vs Globe Valve — key differences and when to use which.
+- [Flanged vs Threaded Valve Connections](https://www.langtuovalve.com/blog-04.html): Flanged vs Threaded Valve Connections — how to decide.
+- [Valve Selection for Water Treatment Plants](https://www.langtuovalve.com/blog-05.html): Valve Selection for Water Treatment Plants — stage by stage guide.
+- [Check Valve Installation Direction and Common Failures](https://www.langtuovalve.com/blog-06.html): Check Valve Installation Direction and Common Failures.
+- [Pneumatic vs Electric Actuated Valves](https://www.langtuovalve.com/blog-07.html): Pneumatic vs Electric Actuated Valves — response speed, fail-safe, cost.
+- [Valve Materials for High Temperature and High Pressure Service](https://www.langtuovalve.com/blog-08.html): Valve Materials for High Temperature and High Pressure Service.
+- [Butterfly Valve Selection Guide](https://www.langtuovalve.com/blog-14.html): Butterfly Valve Selection Guide — wafer, lug, double flanged and materials.
+- [Knife Gate Valve: When and Where to Use It](https://www.langtuovalve.com/blog-15.html): Knife Gate Valve: When and Where to Use It.
+- [Actuator Sizing Basics](https://www.langtuovalve.com/blog-16.html): Actuator Sizing Basics — torque, safety factor, air supply and failsafe.
+- [Valve Standards Explained](https://www.langtuovalve.com/blog-17.html): Valve Standards Explained — ANSI/ASME, JIS, DIN/EN, GB, NPT vs BSP.
+- [How to Prevent Valve Leakage](https://www.langtuovalve.com/blog-18.html): How to Prevent Valve Leakage — seat, packing, flange and body leakage.
+- [Stainless Steel 304 vs 316 for Valves](https://www.langtuovalve.com/blog-19.html): Stainless Steel 304 vs 316 for Valves — corrosion and cost.
+- [Globe Valve vs Butterfly Valve for Flow Control](https://www.langtuovalve.com/blog-20.html): Globe Valve vs Butterfly Valve for Flow Control.
+- [Industrial Valve Maintenance Checklist](https://www.langtuovalve.com/blog-21.html): Industrial Valve Maintenance Checklist.
+- [Ball Valve vs Butterfly Valve](https://www.langtuovalve.com/blog-22.html): Ball Valve vs Butterfly Valve — isolation vs flow control, size range, torque and cost.
+- [How to Import Industrial Valves from China](https://www.langtuovalve.com/blog-23.html): How to Import Industrial Valves from China — specification, vetting, HS codes, payment and packaging.
+- [Valve Pressure Rating Explained](https://www.langtuovalve.com/blog-24.html): Valve pressure rating — PN vs ANSI Class, P-T ratings and buying mistakes.
+- [How to Choose Valves for Steam Applications](https://www.langtuovalve.com/blog-25.html): Valves for steam — saturated vs superheated, types, materials and failures.
 - [Valve Cv and Kv Explained](https://www.langtuovalve.com/blog-26.html): Cv vs Kv, the 1.156 conversion, sizing formulas for liquid and gas, choked flow.
 - [Valve Inspection and Testing Before Shipment](https://www.langtuovalve.com/blog-27.html): Shell, seat and backseat tests, API 598 and EN 12266-1 criteria, pre-shipment documents.
 
-- [Valve Cv and Kv Calculator](https://www.langtuovalve.com/cv-calculator.html): required Cv and Kv from flow, specific gravity and pressure drop, with Cv to Kv conversion.
+## Thai-Language Guides
+
+- [Thermal Oil Valve Guide (Thai)](https://www.langtuovalve.com/blog-07-th-thermal-oil.html): คู่มือเลือกวาล์วน้ำมันเทอร์มอล (thermal oil valve selection guide for Thai plants).
+- [Thermal Oil Valves in Thai Sugar Mills (Thai)](https://www.langtuovalve.com/blog-08-th-sugar-mill.html): วาล์วน้ำมันเทอร์มอลในโรงงานน้ำตาลไทย (thermal oil valves in Thai sugar mills).
+
+## Contact
+
+- Email: LTVALVE1@126.com
+- Phone: +86 134 3477 4164
+- Address: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Website: https://www.langtuovalve.com/
+- Request a quotation: https://www.langtuovalve.com/contact.html
+- Languages: English, Chinese (中文), Thai (ไทย)
