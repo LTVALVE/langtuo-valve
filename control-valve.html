@@ -2110,6 +2110,43 @@ var _hmt = _hmt || [];
     </div>
   </section>
 
+<!-- ===== Quick quote form ===== -->
+<section class="section" id="quick-quote" style="padding:64px 0;background:#f4f8ff;">
+  <div class="container" style="max-width:780px;">
+    <div class="section-header" style="text-align:center;">
+      <h2 class="section-title" data-i18n="qf.title">Get a quotation for this valve</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle" data-i18n="qf.sub">Send size, pressure class, medium and quantity — we reply within 24 hours.</p>
+    </div>
+    <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
+      <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
+      <input type="hidden" name="_subject" value="Quick quote - Control Valve">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://www.langtuovalve.com/thank-you.html">
+      <input type="hidden" name="_source" value="Product page quick quote - Control Valve">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <input type="hidden" name="_cc" id="qfCc" value="">
+      <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
+      <div class="form-group">
+        <label for="qfName" data-i18n="form.name">Your Name *</label>
+        <input type="text" class="form-input" id="qfName" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="qfEmail" data-i18n="form.email">Email *</label>
+        <input type="email" class="form-input" id="qfEmail" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="qfMsg" data-i18n="form.message">Inquiry Details *</label>
+        <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
+      </div>
+      <div style="text-align:center;margin-top:10px;">
+        <button type="submit" class="form-submit" data-i18n="form.submit">Send Inquiry</button>
+      </div>
+    </form>
+  </div>
+</section>
+
 <section style="padding:64px 0;background:linear-gradient(135deg,#1e6fd9,#1557b0);text-align:center;">
   <div class="container">
     <h2 style="color:#fff;font-size:1.6rem;margin-bottom:12px;" data-i18n="ct69">Need a control valve quote?</h2>
@@ -2193,7 +2230,7 @@ var currentLang = (function () {
 })();
 
 var i18n = {
-  zh: {
+  zh: {'qf.title': '获取该产品报价', 'qf.sub': '填写规格、压力等级、介质与数量，24 小时内回复报价。', 
     'ct11': '调节阀',
     'ct12': '朗拓配套气动卫生级调节阀，口径 DN15–DN100，压力 PN1.0–1.6MPa，阀体 CF8M / 316L 精铸、内表面 Ra≤0.8μm 抛光，密封采用 FDA 合规硅胶 / EPDM，端部为快装卡箍、焊接或螺纹（3A / SMS / DIN），配双作用或弹簧复位气动执行器，按 IEC 60534、GB/T 17213、ANSI/ISA 75 组织检验，服务食品、饮料、制药与日化流体自控回路。',
     'ct13': '产品概述',
@@ -2371,7 +2408,7 @@ var i18n = {
     'form.errEmail': '请填写有效邮箱',
     'form.errMsg': '请填写需求描述',
   },
-  en: {
+  en: {'qf.title': 'Get a quotation for this valve', 'qf.sub': 'Send size, pressure class, medium and quantity — we reply within 24 hours.', 
     'footer.rights':'All Rights Reserved.',
     'footer.addr':'2-3A11, Bldg 2, Yuanxiong Bldg, Huangjunshan, Bantian, Longgang, Shenzhen, China',
     'nav.blog':'Blog',
