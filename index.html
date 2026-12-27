@@ -396,7 +396,7 @@ var _hmt = _hmt || [];
         </div>
       </div>
       <div class="contact-form">
-        <form id="contactForm" method="POST" onsubmit="return submitForm(event)">
+        <form id="contactForm" method="POST" enctype="multipart/form-data" onsubmit="return submitForm(event)">
 <script>document.getElementById("contactForm").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
           <input type="hidden" name="_subject" value="New Inquiry from langtuovalve.com">
           <input type="hidden" name="_template" value="table">
@@ -423,6 +423,10 @@ var _hmt = _hmt || [];
           <div class="form-group">
             <label data-i18n="form.message">Inquiry Details *</label>
             <textarea class="form-input" id="formMessage" name="message" required=""></textarea>
+          <div class="form-group">
+            <label for="formFile" data-i18n="form.file">Drawings / Attachments (optional, max 10MB)</label>
+            <input type="file" class="form-input" id="formFile" name="attachment" accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx">
+          </div>
           </div>
           <button type="submit" class="form-submit" data-i18n="form.submit">Send Inquiry</button>
         </form>
@@ -612,6 +616,7 @@ var i18n = {
     'form.company': '公司名称',
     'form.product': '需求产品',
     'form.message': '需求描述 *',
+    'form.file': '图纸/附件（可选，≤10MB）',
     'form.submit': '发送询盘',
     'form.sending': '提交中…',
     'form.orContact': '邮件没收到回复？直接 WhatsApp：<a href="https://wa.me/8613434774164" target="_blank" rel="noopener" style="color:#1e6fd9;font-weight:600;text-decoration:underline;">+86 134 3477 4164</a>',
@@ -744,6 +749,7 @@ var i18n = {
     'form.company': 'Company',
     'form.product': 'Product Required',
     'form.message': 'Inquiry Details *',
+    'form.file': 'Drawings / Attachments (optional, max 10MB)',
     'form.submit': 'Send Inquiry',
     'form.sending': 'Sending…',
     'form.orContact': 'No reply by email? Message us on WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener" style="color:#1e6fd9;font-weight:600;text-decoration:underline;">+86 134 3477 4164</a>',
@@ -837,6 +843,7 @@ var i18n = {
     'form.company': 'ชื่อบริษัท',
     'form.product': 'สินค้าที่ต้องการ',
     'form.message': 'รายละเอียดความต้องการ *',
+    'form.file': "แบบ Drawing / เอกสารแนบ (ไม่บังคับ ≤10MB)",
     'form.submit': 'ส่งข้อความสอบถาม',
     'form.sending': 'กำลังส่ง…',
     'form.orContact': 'ไม่ได้รับการตอบกลับทางอีเมล? ทัก WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener" style="color:#1e6fd9;font-weight:600;text-decoration:underline;">+86 134 3477 4164</a>',
