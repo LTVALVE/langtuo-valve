@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -128,6 +128,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '夹套阀与伴热',
   't2': '有些介质并不腐蚀阀门，而是在阀内凝固。保持阀门温度的三种方式、夹套必须覆盖哪些部位，以及一个常被忽略的压力边界。',
   't3': '有些介质并不腐蚀阀门——它们会在阀内凝固。树脂、沥青、硫磺、糖浆、脂肪酸和巧克力，会在温度比管线低二十度的阀腔里固化，一旦阀芯被粘死，阀座质量再好也无济于事。解决办法是让阀门本身保持温度，有三种做法。',
@@ -194,6 +200,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Jacketed Valves and Heat Tracing',
   't2': 'Some media do not attack the valve, they set inside it. Three ways to hold a valve at temperature, what the jacket has to cover, and the one pressure boundary people forget.',
   't3': 'Some media do not attack the valve — they set inside it. Resins, asphalt, sulphur, syrups, fatty acids and chocolate solidify in a valve cavity that drops even twenty degrees below the line temperature, and no seat quality helps once the plug is glued shut. The answer is to keep the valve itself at temperature, and there are three ways to do it.',

@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -128,6 +128,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '阀门安装方向',
   't2': '多数阀门不关心朝哪个方向装。少数在乎的，失效方式看起来像制造缺陷，而几乎总是安装问题。',
   't3': '多数阀门不关心朝哪个方向装：闸阀、截止阀、球阀或蝶阀在水平管线、立管或任意角度都能工作。少数阀门在乎，装错后失效方式看起来像制造缺陷——止回阀颤振、对夹式蝶阀渗漏、过滤器排不干净。',
@@ -178,6 +184,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Valve Installation Orientation',
   't2': 'Most valves do not care which way up they sit. The ones that do fail in a way that looks like a manufacturing fault and is almost always an installation one.',
   't3': 'Most valves do not care which way up they sit: a gate, globe, ball or butterfly valve works in a horizontal line, a vertical line or at any angle between. A few do care, and when they are installed wrong they fail in a way that looks like a manufacturing defect — a check valve that chatters, a wafer butterfly that weeps, a strainer that will not drain.',

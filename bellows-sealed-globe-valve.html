@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -131,6 +131,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '波纹管密封截止阀',
   't2': '蒸汽、导热油与有毒介质的阀杆零泄漏：技术参数、WJ41H 型号含义，以及波纹管优于填料函的场合。',
   't3': '波纹管密封截止阀以焊接金属波纹管替代填料函，取消了会泄漏的滑动阀杆密封。在高温蒸汽、导热油、有毒或易挥发介质上，这一改动决定装置能否通过泄漏检测。本页介绍技术参数、WJ41H 型号编制的含义，以及波纹管结构值得增加成本的场合。',
@@ -194,6 +200,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Bellows-Sealed Globe Valve',
   't2': 'Zero stem leakage for steam, thermal oil and toxic media: specification, the WJ41H code, and where bellows beats gland packing.',
   't3': 'A bellows-sealed globe valve replaces the gland packing with a welded metal bellows, so there is no sliding stem seal to leak. On high-temperature steam, thermal oil, toxic or volatile media that single change decides whether the plant passes its leak survey. This page covers the specification, what the WJ41H model designation means, and where the bellows version is worth the extra cost.',

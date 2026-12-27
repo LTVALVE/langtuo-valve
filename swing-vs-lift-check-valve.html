@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -125,6 +125,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '旋启式与升降式止回阀',
   't2': '哪种结构适合您的管线、H41H-16C 的含义，以及为什么止回阀绝不能替代切断阀。',
   't3': '旋启式与升降式是几乎每次询价都要在两者之间确定的两种止回阀结构，选择取决于管线走向、口径以及所需的关闭严密程度。本页按现场真正关键的要点对比两者，并说明我们图纸上 H41H 型号编制的含义。',
@@ -201,6 +207,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Swing vs Lift Check Valve',
   't2': 'Which design belongs in your line, what H41H-16C means, and why a check valve never replaces an isolation valve.',
   't3': 'Swing and lift are the two check valve designs nearly every enquiry comes down to, and the choice is decided by line orientation, size and how tight the shutoff has to be. This page compares them on the points that matter in the field, and explains what the H41H model code on our drawings means.',

@@ -49,7 +49,7 @@
 
 ## Technical Guides (specification-level pages)
 
-Twenty-four pages that answer one selection question each, written against the product data on this site.
+Twenty-four pages that answer one selection question each, written against the product data on this site. Every guide also has a Chinese version at the same URL with `?lang=zh` appended (for example https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html?lang=zh).
 
 - [DN50 PN16 Stainless Steel Ball Valve](https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html): Size-specific data sheet: bore, face-to-face, materials, testing and selection notes for DN50 PN16 ball valves.
 - [WCB Gate Valve Class 150](https://www.langtuovalve.com/wcb-gate-valve-class-150.html): Body, trim, stem and seat options for Class 150 WCB gate valves, with the pressure-temperature limits that apply.

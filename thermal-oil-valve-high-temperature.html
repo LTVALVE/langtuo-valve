@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -130,6 +130,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '最高 350 °C 的导热油阀',
   't2': '为什么波纹管密封截止阀是导热油系统的默认选择、哪种阀体材料覆盖哪个温度区间，以及何时延伸阀盖值得投入。',
   't3': '导热油是那种填料泄漏不只是维护麻烦，而是成本与火灾风险的介质：油品价格高，运行温度足以在保温层表面自燃，并会在渗漏的填料周围结焦。这就是我们的导热油阀采用波纹管密封截止阀、并把填料作为第二道而非唯一屏障的原因。',
@@ -203,6 +209,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Thermal Oil Valve up to 350 °C',
   't2': 'Why a bellows-sealed globe valve is the default on heat transfer oil, which body material covers which temperature, and when the extended bonnet pays for itself.',
   't3': 'Heat transfer oil is the one medium where a leaking gland is not a maintenance nuisance but a cost and a fire risk: the oil is expensive, it runs hot enough to ignite on an insulated surface, and it carbonises around a packing that weeps. That is why the thermal oil valve in our range is a bellows-sealed globe valve with the packing kept as a second barrier rather than the only one.',

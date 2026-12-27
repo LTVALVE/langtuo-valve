@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -128,6 +128,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '不锈钢阀为何比碳钢阀贵',
   't2': '差别不是一个数字。它分布在制造的五个环节，这也解释了为什么小口径差价最大、随口径增大而收窄。',
   't3': '不锈钢阀不是把碳钢阀的阀体换成更贵的材料那么简单。差别分布在制造的五个环节，弄清哪些环节占主导，可以解释买家常觉得奇怪的两件事：为什么小口径差价最大，以及为什么同一台不锈钢阀的两份报价，差距会超过材料价格的差异。',
@@ -206,6 +212,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Why Stainless Valves Cost More Than Carbon Steel',
   't2': 'The difference is not one number. It is spread across five stages of manufacture, and that explains why the gap is widest on small sizes and narrows as diameter grows.',
   't3': 'A stainless valve is not simply a carbon steel valve with a more expensive body. The difference is spread across five stages of manufacture, and knowing which stages dominate explains two things buyers find odd: why the gap is widest on small sizes, and why two quotations for the same stainless valve can differ by more than the material price suggests.',

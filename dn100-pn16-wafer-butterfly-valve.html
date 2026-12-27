@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -138,6 +138,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': 'DN100 PN16 对夹式蝶阀',
   't2': '4 英寸、16 bar 对夹式蝶阀：技术参数、对夹式与凸耳式的取舍，以及手动杠杆仍然够用的场合。',
   't3': 'DN100 PN16 对夹式蝶阀是 4 英寸水、空气或化学品管线的标准切断阀：它夹在两片法兰之间，只需一套法兰垫片，四分之一圈即可操作，重量仅为同口径闸阀或球阀的一小部分。本页给出我们的制造参数，以及决定能否一次装配到位的三个选择。',
@@ -207,6 +213,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'DN100 PN16 Wafer Butterfly Valve',
   't2': '4-inch, 16 bar wafer butterfly valve: specification, wafer versus lug, and when a lever is still enough.',
   't3': 'A DN100 PN16 wafer butterfly valve is the standard isolation valve for a 4-inch water, air or chemical line: it slips between two flanges, needs one flange gasket set and a quarter turn to operate, and weighs a fraction of a gate or ball valve of the same bore. This page gives the specification we build to and the three choices that decide whether it fits first time.',

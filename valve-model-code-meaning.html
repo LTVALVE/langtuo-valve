@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -127,6 +127,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '如何解读阀门型号代码',
   't2': 'WJ41H-16C 是用简写表达的规格，不是零件编号。本页说明各段固定的排列顺序，并用我们自己的三个型号逐字母读出。',
   't3': '像 WJ41H-16C 这样的阀门型号不是产品目录里的零件编号——它是用简写写成的规格，遵循固定顺序。按顺序读各段，就能在打开图纸之前知道阀门类型、操作方式、端部连接、内部结构、阀座材料、公称压力和阀体材料。',
@@ -190,6 +196,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'How to Read a Valve Model Code',
   't2': 'WJ41H-16C is a specification in shorthand, not a part number. Here is the fixed order of the segments, and three codes from our own range read out letter by letter.',
   't3': 'A valve model such as WJ41H-16C is not a catalogue part number — it is a specification written in shorthand, and it follows a fixed order. Read the segments in sequence and you have the valve type, the operation, the end connection, the internal structure, the seat material, the pressure rating and the body material before anyone opens a drawing.',

@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -128,6 +128,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '卫生级卡箍控制阀',
   't2': '可清洗性、排空与密封：决定卫生级控制阀能否通过审核的要素，以及如何选择卡箍端、密封组与驱动方式。',
   't3': '在食品、饮料与生物制药管线上，阀门的清洗频率与使用频率一样高，因此设计问题与通用控制阀不同：能否拆解清洗、能否排空，以及密封件能否耐受清洗循环。本页介绍卡箍端卫生级控制阀、其密封与驱动方式选择，以及决定其能否通过卫生审核的要点。',
@@ -201,6 +207,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Hygienic Clamp Control Valve',
   't2': 'Cleanability, drainage and seals: what decides whether a sanitary control valve passes the audit, and how to choose clamp ends, seal set and actuation.',
   't3': 'In food, beverage and biopharma lines the valve is cleaned as often as it is used, so the design questions are different from a general control valve: can it be stripped and cleaned, does it drain, and will the seals survive the cleaning cycle. This page covers the clamp-ended sanitary control valve, its sealing and actuation choices, and the points that decide whether it passes the hygiene audit.',

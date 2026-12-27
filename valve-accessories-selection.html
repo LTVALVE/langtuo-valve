@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -132,6 +132,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '阀门附件选型',
   't2': '电磁阀、限位开关、气源处理件、定位器：各自的作用、如何与执行器匹配，以及两种导致现场阀门无法工作的错配。',
   't3': '执行器驱动的阀门，其表现取决于安装在其上的四个小部件。本页说明每个附件的作用、如何与执行器匹配，以及现场最常引发问题的两个选择：电磁阀的通数配置与定位器的安装标准。',
@@ -212,6 +218,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Valve Accessories Selection',
   't2': 'Solenoid, limit switch, air set, positioner: what each one does, how to match it to the actuator, and the two mismatches that stop a valve working on site.',
   't3': 'An actuated valve is only as good as the four small items bolted to it. This page sets out what each accessory does, how to match it to the actuator, and the two choices that cause most of the problems on site: the solenoid\'s way configuration and the positioner\'s mounting standard.',

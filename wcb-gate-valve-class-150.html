@@ -30,18 +30,18 @@
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
     <nav class="nav">
-      <a href="index.html" data-i18n="nav0">Home</a>
-      <a href="products.html" data-i18n="nav1">Products</a>
-      <a href="technical-reference.html" data-i18n="nav2">Technical Reference</a>
-      <a href="blog.html" data-i18n="nav3">Blog</a>
-      <a href="contact.html" data-i18n="nav4">Contact</a>
-    
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -129,6 +129,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': 'WCB 闸阀，Class 150',
   't2': '用于水、蒸汽与油品的碳钢法兰闸阀：制造规格、要避开的法兰坑，以及阀杆与阀座怎么选。',
   't3': 'WCB 材质的 Class 150 闸阀，是 DN50–DN300 范围内水、蒸汽、油品管线的默认切断阀：碳钢阀体、法兰端、金属对金属或弹性阀座，全开时闸板完全退出流道。本页列出我们供货的规格，以及决定报价能否一次报对的四个要点。',
@@ -189,6 +195,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'WCB Gate Valve, Class 150',
   't2': 'Carbon steel flanged gate valve for water, steam and oil: the specification, the flange traps to avoid, and how to choose stem and seat.',
   't3': 'A WCB gate valve in Class 150 is the default isolation valve for water, steam and oil lines in the DN50–DN300 range: carbon steel body, flanged ends, metal-to-metal or resilient seat, and a wedge that clears the bore when fully open. This page sets out the specification we supply and the four points that decide whether a quotation comes back right the first time.',

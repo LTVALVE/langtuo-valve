@@ -29,19 +29,19 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav" data-i18n="nav0">
-      <a href="index.html" data-i18n="nav1">Home</a>
-      <a href="products.html">Products</a data-i18n="nav2">
-      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
-      <a href="blog.html" data-i18n="nav4">Blog</a>
-      <a href="contact.html">Contact</a>
-    
+    <nav class="nav">
+      <a href="index.html" data-i18n="nv1">Home</a>
+      <a href="products.html" data-i18n="nv2">Products</a>
+      <a href="technical-reference.html" data-i18n="nv3">Technical Reference</a>
+      <a href="blog.html" data-i18n="nv4">Blog</a>
+      <a href="contact.html" data-i18n="nv5">Contact</a>
+    </nav>
     <div class="header-actions">
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       </div>
-    </div></nav>
+    </div>
   </div>
 </header>
 <main>
@@ -131,6 +131,12 @@ var currentLang = (function () {
 })();
 var i18n = {
   zh: {
+  'nv1': '首页',
+  'nv2': '产品中心',
+  'nv3': '技术参考',
+  'nv4': '博客',
+  'nv5': '联系我们',
+  'nv6': 'Cv 计算器',
   't1': '螺纹球阀（NPT / BSPT）',
   't2': 'NPT 与 BSPT、一片式与三片式阀体，以及决定小口径阀门寿命的阀座选择。',
   't3': '螺纹球阀是仪表安装人员常用的选择：空气管线、水路支管或加药撬块上的小口径切断阀，无需焊接、也不需要一对法兰即可连接。最容易出问题的是螺纹标准，因此本页介绍 NPT 与 BSPT、阀体形式以及我们的制造参数。',
@@ -195,6 +201,11 @@ var i18n = {
   'nav4': '联系我们'
   },
   en: {
+  'nv1': 'Home',
+  'nv2': 'Products',
+  'nv3': 'Technical Reference',
+  'nv4': 'Blog',
+  'nv5': 'Contact',
   't1': 'Threaded Ball Valve (NPT / BSPT)',
   't2': 'NPT versus BSPT, one-piece versus three-piece body, and the seat choice that decides how long a small-bore valve lasts.',
   't3': 'Threaded ball valves are what an instrument fitter reaches for: a small-bore isolation valve on an air line, a water branch or a dosing skid, joined without welding and without a flange pair. The thread standard is the part that goes wrong most often, so this page covers NPT versus BSPT, the body styles, and the specification we build to.',

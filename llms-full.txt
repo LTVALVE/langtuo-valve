@@ -131,7 +131,7 @@ Market landing pages: https://www.langtuovalve.com/vietnam-valve-supplier.html, 
 
 ## 9. Technical Guides (specification-level pages)
 
-Each guide answers one selection question using the actual product data published on the site, and closes with four buyer questions.
+Each guide answers one selection question using the actual product data published on the site, and closes with four buyer questions. Every guide also has a Chinese version at the same URL with `?lang=zh` appended (for example https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html?lang=zh).
 
 ### DN50 PN16 Stainless Steel Ball Valve
 URL: https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html
