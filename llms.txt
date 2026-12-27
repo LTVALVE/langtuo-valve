@@ -46,6 +46,36 @@
 - [Technical Reference](https://www.langtuovalve.com/technical-reference.html): Cv/Kv conversion, Cv sizing formula, PN vs ANSI Class conversion bands, P-T derating, API 598 test pressures and seat materials for steam.
 - [Cv / Kv Calculator](https://www.langtuovalve.com/cv-calculator.html): Required Cv and Kv from flow rate, specific gravity and pressure drop, with Cv-to-Kv conversion.
 
+
+## Technical Guides (specification-level pages)
+
+Twenty-four pages that answer one selection question each, written against the product data on this site.
+
+- [DN50 PN16 Stainless Steel Ball Valve](https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html): Size-specific data sheet: bore, face-to-face, materials, testing and selection notes for DN50 PN16 ball valves.
+- [WCB Gate Valve Class 150](https://www.langtuovalve.com/wcb-gate-valve-class-150.html): Body, trim, stem and seat options for Class 150 WCB gate valves, with the pressure-temperature limits that apply.
+- [Y-Strainer Mesh Selection](https://www.langtuovalve.com/y-strainer-mesh-selection.html): How to choose 40 to 60 mesh screens from the smallest particle the downstream equipment can tolerate.
+- [DN100 PN16 Wafer Butterfly Valve](https://www.langtuovalve.com/dn100-pn16-wafer-butterfly-valve.html): Wafer butterfly data sheet: disc, seat, face-to-face and actuator options at DN100 PN16.
+- [Bellows-Sealed Globe Valve](https://www.langtuovalve.com/bellows-sealed-globe-valve.html): WJ41H bellows design for zero stem leakage on toxic, flammable, vacuum and thermal oil duty.
+- [Steam Trap Selection](https://www.langtuovalve.com/steam-trap-selection-guide.html): Float, inverted bucket, thermodynamic and bimetallic traps compared by load, differential pressure and installation point.
+- [Class 300 Gate Valve](https://www.langtuovalve.com/class-300-gate-valve.html): Where Class 300 changes trim, bonnet and face-to-face dimensions compared with Class 150.
+- [Threaded NPT / BSPT Ball Valve](https://www.langtuovalve.com/threaded-ball-valve-npt.html): NPT versus BSPT versus G threads, one-piece to three-piece bodies, and seat options for threaded ball valves.
+- [Swing vs Lift Check Valve](https://www.langtuovalve.com/swing-vs-lift-check-valve.html): Six-point comparison, permitted installation orientation, and how to deal with water hammer.
+- [Control Valve Cv Sizing](https://www.langtuovalve.com/control-valve-cv-sizing.html): Four-step sizing, pressure drop budget, valve authority and the 60 to 80 percent travel band.
+- [Angle Seat Valve for Steam](https://www.langtuovalve.com/angle-seat-valve-steam.html): Pneumatic angle seat valves on steam and tracing: seat material by temperature, fail-safe action and warm-up practice.
+- [Flush Bottom Valve for Reactors](https://www.langtuovalve.com/flush-bottom-valve-reactor.html): Dead-space free discharge, bottom versus top outlet, jacketed versions and reactor flange matching.
+- [Thermal Oil Valve to 350 °C](https://www.langtuovalve.com/thermal-oil-valve-high-temperature.html): Bellows plus packing in series, body material by temperature, and testing for heat transfer oil systems.
+- [Valve Accessories Selection](https://www.langtuovalve.com/valve-accessories-selection.html): Solenoid 3/2 versus 5/2, limit switch standards, air preparation, and positioner options with diagnostics.
+- [Hygienic Clamp Control Valve](https://www.langtuovalve.com/hygienic-clamp-control-valve.html): Tri-clamp control valves with Ra 0.8 um finish, FDA seals and 3A, SMS or DIN connections.
+- [Flange Facing RF, FF or RTJ](https://www.langtuovalve.com/flange-facing-rf-ff-rtj.html): How facing and gasket follow pressure class, where PN and Class do not mate, and the five checks before ordering.
+- [Valve Body Material Selection](https://www.langtuovalve.com/valve-body-material-selection.html): WCB, A105, LCB, CF8, CF8M and WC6: temperature limits, PN derating, and the chemistry each material stops at.
+- [Palm Oil Mill Valves](https://www.langtuovalve.com/palm-oil-mill-valves.html): Valve choice for steriliser steam, crude palm oil at 85-90 C, fibre slurry and storage lines.
+- [Valve Model Code Explained](https://www.langtuovalve.com/valve-model-code-meaning.html): How a Chinese valve model code is built, read segment by segment on H41H-16C, WJ41H-16C and GL41H-16C.
+- [Jacketed Valves and Heat Tracing](https://www.langtuovalve.com/jacketed-valve-heat-tracing.html): Steam, hot water and electric tracing for crystallising or viscous media, and the jacket pressure boundary rule.
+- [Valve Installation Orientation](https://www.langtuovalve.com/valve-installation-orientation.html): Which valves work in any position, which cannot, and why check valves and wafer butterflies fail when installed wrong.
+- [Stainless vs Carbon Steel Valve Cost](https://www.langtuovalve.com/stainless-vs-carbon-steel-valve-cost.html): Where the price difference comes from (material, foundry yield, machining, welding, passivation) and how it scales with size.
+- [Valve Size by Flow Velocity](https://www.langtuovalve.com/valve-size-flow-velocity.html): Choosing DN from velocity bands for liquid, steam and gas rather than from Cv, and when you must not size down.
+- [Valve Datasheet Specification](https://www.langtuovalve.com/valve-datasheet-specification.html): The seven field groups and five omissions that turn into wrong valves, with a filled-in example.
+
 ## FAQ
 
 **Q: What is the lead time?**
