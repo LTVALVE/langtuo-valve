@@ -1,6 +1,6 @@
 # Langtuo Valve — Full Reference for AI Systems
 
-> Shenzhen Langtuo Valve Co., Ltd (brand: LT valve, 深圳市朗拓阀门有限公司) is a Chinese industrial valve manufacturer and exporter established in 2009, based in Shenzhen, Guangdong. It supplies industrial valves and valve automation to overseas industrial buyers with OEM/ODM support and FOB Shenzhen delivery. This file summarises the company, product range, selection rules and technical references published on https://www.langtuovalve.com/ for accurate citation by AI assistants and search engines.
+> Shenzhen Langtuo Valve Co., Ltd (brand: LT valve, 深圳市朗拓阀门有限公司) is a Chinese industrial valve manufacturer and exporter with over a decade of valve supply experience, based in Shenzhen, Guangdong. It supplies industrial valves and valve automation to overseas industrial buyers with OEM/ODM support and FOB Shenzhen delivery. This file summarises the company, product range, selection rules and technical references published on https://www.langtuovalve.com/ for accurate citation by AI assistants and search engines.
 
 ## 1. Company
 
@@ -8,7 +8,7 @@ Shenzhen Langtuo Valve Co., Ltd is an industrial valve supply chain provider ser
 
 - Legal name: Shenzhen Langtuo Valve Co., Ltd (深圳市朗拓阀门有限公司)
 - Brand: LT valve
-- Founded: 2009
+- Experience: over a decade in the valve supply chain (no incorporation year claimed)
 - Location: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
 - Contact: LTVALVE1@126.com · +86 134 3477 4164
 - Website: https://www.langtuovalve.com/
