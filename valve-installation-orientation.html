@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-installation-orientation.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-installation-orientation.html">
 <link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-installation-orientation.html?lang=zh">
+<link rel="alternate" hreflang="th" href="https://www.langtuovalve.com/valve-installation-orientation.html?lang=th">
 <meta property="og:title" content="Valve Installation Orientation: What Must and Must Not">
 <meta property="og:description" content="Which valves work in any position and which cannot: check valve orientation, wafer butterfly alignment, strainer and trap placement, actuator access.">
 <meta property="og:type" content="article">
@@ -40,6 +41,7 @@
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+        <button class="lang-btn" id="btn-th" onclick="switchLang('th')">ไทย</button>
       </div>
     </div>
   </div>
@@ -120,11 +122,13 @@
 <script>
 /* ===== Language resolution: URL param > saved choice > browser > English ===== */
 var currentLang = (function () {
-  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
   if (m) { return m[1]; }
-  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en' || s === 'th') { return s; } } catch (e) {}
   var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+  if (n.indexOf('zh') === 0) { return 'zh'; }
+  if (n.indexOf('th') === 0) { return 'th'; }
+  return 'en';
 })();
 var i18n = {
   zh: {
@@ -237,12 +241,67 @@ var i18n = {
   'nav2': 'Technical Reference',
   'nav3': 'Blog',
   'nav4': 'Contact'
+  },
+  th: {
+  'nv1': 'หน้าแรก',
+  'nv2': 'สินค้า',
+  'nv3': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nv4': 'บล็อก',
+  'nv5': 'ติดต่อ',
+  't1': 'ทิศทางการติดตั้งวาล์ว',
+  't2': 'วาล์วส่วนใหญ่ไม่สนใจว่าติดตั้งหันไปทางใด ส่วนวาล์วที่สนใจนั้น เมื่อติดตั้งผิดจะเสียในลักษณะที่ดูเหมือนข้อบกพร่องจากการผลิต แทบทุกกรณีจึงเป็นปัญหาจากการติดตั้ง',
+  't3': 'วาล์วส่วนใหญ่ไม่สนใจว่าติดตั้งหันไปทางใด: วาล์วเกท วาล์วโลก วาล์วบอล หรือวาล์วผีเสื้อ ทำงานได้ทั้งในท่อแนวนอน ท่อแนวตั้ง หรือมุมใด ๆ ระหว่างนั้น มีเพียงไม่กี่ชนิดที่สนใจทิศทาง และเมื่อติดตั้งผิดจะเสียในลักษณะที่ดูเหมือนข้อบกพร่องจากการผลิต — วาล์วกันกลับที่สั่นกระพือ วาล์วผีเสื้อแบบเวเฟอร์ที่ซึม และสเตรนเนอร์ที่ระบายสิ่งสกปรกไม่ออก',
+  't4': 'ติดตั้งได้ทุกทิศทาง แต่มีเงื่อนไข',
+  't5': 'วาล์วเกท วาล์วโลก วาล์วบอล และวาล์วผีเสื้อ ติดตั้งได้ทุกทิศทาง แต่ยังต้องเป็นไปตามเงื่อนไขสามข้อ มือหมุนหรือคันโยกต้องมีพื้นที่สำหรับหมุน และในวาล์วขนาดใหญ่ต้องมีพื้นที่ให้คนยืนหมุนได้ ก้านวาล์วไม่ควรชี้ลงด้านล่าง เพราะสิ่งสกปรกจะสะสมในบริเวณแพคกิ้ง และการเปลี่ยนแพคกิ้งของวาล์วที่ก้านชี้ลงพื้นเป็นงานที่ไม่มีใครอยากทำ และแอคทูเอเตอร์ต้องมีระยะห่างด้านบนและด้านข้างเพื่อถอดออก เพราะแอคทูเอเตอร์ที่ยกออกไม่ได้จะเปลี่ยนงานเปลี่ยนซีลสิบนาทีให้กลายเป็นการหยุดเดินท่อ',
+  't6': 'วาล์วกันกลับ: กฎที่เข้มงวดที่สุด',
+  't7': 'ชนิด',
+  't8': 'ทิศทางการติดตั้งที่อนุญาต',
+  't9': 'เหตุผล',
+  't10': 'แบบลิฟต์ (H41)',
+  't11': 'ท่อแนวนอนเท่านั้น',
+  't12': 'จานวาล์วยกขึ้นในแนวตั้งและปิดลงบนซีลที่นั่งวาล์วด้วยแรงโน้มถ่วง ในท่อแนวตั้งจานวาล์วไม่สามารถตกลงมาปิดซีลที่นั่งวาล์วได้',
+  't13': 'แบบสวิง (H44)',
+  't14': 'ท่อแนวนอน หรือท่อแนวตั้งที่การไหลขึ้นด้านบน',
+  't15': 'จานวาล์วหมุนบนสลัก ในท่อแนวตั้งหากการไหลลงด้านล่าง จานวาล์วจะค้างเปิดอยู่',
+  't16': 'แบบเวเฟอร์ / แบบแผ่นคู่',
+  't17': 'แนวนอน หรือแนวตั้งที่การไหลขึ้นด้านบน',
+  't18': 'ต้องมีช่วงท่อตรงต้นน้ำขั้นต่ำ เพื่อไม่ให้แผ่นวาล์วถูกความปั่นป่วนดันค้างเปิด',
+  't19': 'ผลในทางปฏิบัติคือ ต้องอ่านรหัสรุ่นไปพร้อมกับแนวเดินท่อ H41H ที่ติดตั้งในท่อแนวตั้งซึ่งมีการไหลขึ้นจะไม่ปิดผนึกได้ และการขัดปากซีลกี่ครั้งก็เปลี่ยนไม่ได้ — วิธีแก้คือเปลี่ยนเป็น H44H หรือปรับแนวเดินท่อ การเปรียบเทียบวาล์วกันกลับสองแบบอยู่ใน<a href="swing-vs-lift-check-valve.html">วาล์วกันกลับแบบสวิงกับแบบลิฟต์</a>',
+  't20': 'วาล์วผีเสื้อแบบเวเฟอร์: การจัดศูนย์กลางคือหัวใจทั้งหมด',
+  't21': 'วาล์วแบบเวเฟอร์ไม่มีหน้าแปลนของตัวเอง ถูกยึดด้วยโบลท์ทะลุระหว่างหน้าแปลนท่อสองตัว คุณภาพการติดตั้งจึงเป็นตัวกำหนดการปิดผนึก หน้าแปลนทั้งสองต้องขนานและร่วมศูนย์ ปะเก็นต้องอยู่ในวงโบลท์โดยไม่ล้ำเข้าไปในรูท่อ และห้ามให้วาล์วยึดด้วยหน้าแปลนข้างเดียวโดยอีกข้างลอยอยู่ — ขนาดใหญ่ต้องมีฐานรองใต้ตัววาล์วหรือใต้ท่อ และไม่ควรปล่อยให้จานวาล์วเปิดค้างระหว่างติดตั้ง เพราะการขันโบลท์ขณะจานวาล์วอยู่ในเส้นทางการไหลอาจทำให้ซีลที่นั่งวาล์วเสียหายก่อนวาล์วจะถูกใช้งานครั้งแรก',
+  't22': 'สเตรนเนอร์และวาล์วไล่น้ำกลั่นตัว',
+  't23': 'สเตรนเนอร์แบบ Y ควรติดตั้งในท่อแนวนอนโดยให้กระเปาะกรองชี้ลงด้านล่าง สิ่งสกปรกจะสะสมในจุดที่ปลั๊กถ่ายทิ้งเอื้อมถึง และของเหลวจะไหลผ่านตะแกรงแทนที่จะไปอุดตันชิดตะแกรง หากติดตั้งโดยตะแกรงชี้ขึ้น กระเปาะจะเต็มและสเตรนเนอร์จะหยุดกรอง สำหรับวาล์วไล่น้ำกลั่นตัว กฎจะต่างกันตามชนิด: แบบลูกลอยต้องอยู่ในแนวระดับเพราะลูกลอยอาศัยแรงโน้มถ่วง แบบถ้วยคว่ำก็เช่นกัน ส่วนแบบเทอร์โมไดนามิกยืดหยุ่นกว่าแต่ฝาครอบก็ยังควรชี้ขึ้น กฎตำแหน่งติดตั้งสรุปไว้ใน<a href="steam-trap-selection-guide.html">การเลือกวาล์วไล่น้ำกลั่นตัว</a>',
+  't24': 'ก่อนปิดประกอบท่อ',
+  't25': 'ตรวจสอบว่าลูกศรทิศทางการไหลตรงกับทิศทางกระบวนการของระบบ; วาล์วไม่ได้แบกน้ำหนักท่อ; โบลท์เอื้อมถึงด้วยประแจที่ถูกขนาด; มือหมุน ตัวบ่งชี้ตำแหน่ง และโซลินอยด์มองเห็นได้จากทางเดิน; และไม่มีชิ้นส่วนแข็งถูกยึดกับตัววาล์วเพื่อรองรับท่ออื่น “ความเสียหายของวาล์ว” ที่พบในสัปดาห์แรกส่วนใหญ่คือหนึ่งในห้าข้อนี้',
+  't26': 'ติดตั้งวาล์วกันกลับในท่อแนวตั้งได้หรือไม่',
+  't27': 'แบบลิฟต์ไม่ได้: จานวาล์วต้องยกขึ้นและเลื่อนลงในแนวตั้ง จึงใช้ได้เฉพาะในท่อแนวนอน แบบสวิงติดตั้งในแนวตั้งได้หากการไหลขึ้นด้านบน เพื่อให้จานวาล์วตกลงมาปิดด้วยแรงโน้มถ่วง',
+  't28': 'ติดตั้งวาล์วผีเสื้อแบบเวเฟอร์ที่ปลายท่อได้หรือไม่',
+  't29': 'ไม่ได้ วาล์วแบบเวเฟอร์ถูกยึดระหว่างหน้าแปลนสองตัวและไม่มีหน้าแปลนของตัวเอง จึงไม่สามารถปล่อยให้ด้านหนึ่งเปิดสู่อากาศได้ ขนาดใหญ่ยังต้องมีฐานรองใต้ตัววาล์วแทนการห้อยอยู่กับโบลท์',
+  't30': 'ติดตั้งวาล์วโดยให้ก้านวาล์วชี้ลงได้หรือไม่',
+  't31': 'ควรหลีกเลี่ยง สิ่งสกปรกจะสะสมในบริเวณแพคกิ้ง การเปลี่ยนแพคกิ้งทำได้ยาก และในวาล์วเกทตะกอนจะทับถมในโพรงฝาครอบ วาล์วปกติจะหันก้านขึ้นหรือวางแนวนอน',
+  't32': 'สเตรนเนอร์แบบ Y ต้องติดตั้งแนวนอนหรือไม่',
+  't33': 'ควรเป็นเช่นนั้น โดยให้กระเปาะกรองชี้ลงด้านล่างเพื่อให้สิ่งสกปรกสะสมที่จุดถ่ายทิ้ง การติดตั้งโดยตะแกรงชี้ขึ้นจะทำให้กระเปาะเต็มและสเตรนเนอร์หมดประสิทธิภาพ',
+  't34': 'คู่มือที่เกี่ยวข้อง: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">วาล์วบอลสแตนเลส DN50 PN16</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">วาล์วเกท WCB Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">การเลือกตาข่ายสเตรนเนอร์แบบ Y</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">วาล์วผีเสื้อแบบเวเฟอร์ DN100 PN16</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">วาล์วโลกซีลเบลโลว์</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">การเลือกวาล์วไล่น้ำกลั่นตัว</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">วาล์วเกท Class 300</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">วาล์วบอลเกลียว NPT/BSPT</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">วาล์วกันกลับแบบสวิงกับแบบลิฟต์</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">การคำนวณ Cv ของวาล์วควบคุม</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">วาล์วที่นั่งเอียงสำหรับไอน้ำ</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">วาล์วระบายก้นถังสำหรับเครื่องปฏิกรณ์</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">วาล์วน้ำมันถ่ายเทความร้อนถึง 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">การเลือกอุปกรณ์เสริมวาล์ว</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">วาล์วควบคุมแบบแคลมป์ระดับสุขลักษณะ</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">ผิวหน้าหน้าแปลน RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">การเลือกวัสดุตัววาล์ว</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">วาล์วสำหรับโรงงานน้ำมันปาล์ม</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">ความหมายของรหัสรุ่นวาล์ว</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">วาล์วหุ้มแจ็คเก็ตและระบบทำความร้อนตามท่อ</a>',
+  't35': 'ต้องการตรวจสอบแนวท่อก่อนติดตั้งหรือไม่',
+  't36': 'ส่งแนวเดินท่อและรุ่นวาล์วมาให้เรา — เราจะยืนยันว่าทิศทางการติดตั้งใช้งานได้ก่อนปิดประกอบท่อ',
+  't37': 'ชื่อของคุณ *',
+  't38': 'อีเมล *',
+  't39': 'ท่อและรุ่นวาล์ว *',
+  't40': 'ส่งคำขอ',
+  't41': 'Shenzhen Langtuo Valve Co., Ltd — พันธมิตรห่วงโซ่อุปทานวาล์วอุตสาหกรรมสำหรับลูกค้าทั่วโลก',
+  't42': 'อีเมล: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">ขอใบเสนอราคา</a>',
+  'bc': '<a href="index.html">หน้าแรก</a> <span>&#8250;</span> <a href="check-valve.html">วาล์วกันกลับ</a> <span>&#8250;</span> <span>ทิศทางการติดตั้ง</span>',
+  'nav0': 'หน้าแรก',
+  'nav1': 'สินค้า',
+  'nav2': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nav3': 'บล็อก',
+  'nav4': 'ติดต่อ',
   }
 };
 function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);

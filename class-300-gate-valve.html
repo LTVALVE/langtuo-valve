@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/class-300-gate-valve.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/class-300-gate-valve.html">
 <link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/class-300-gate-valve.html?lang=zh">
+<link rel="alternate" hreflang="th" href="https://www.langtuovalve.com/class-300-gate-valve.html?lang=th">
 <meta property="og:title" content="Class 300 Gate Valve, Flanged | Langtuo Valve">
 <meta property="og:description" content="Class 300 gate valve: DN50–DN1200, WCB/CF8/CF8M bodies, 13Cr/STL trim, ASME B16.5 flanges, API 598 and ISO 5208 tested, handwheel or gear operation.">
 <meta property="og:type" content="article">
@@ -40,6 +41,7 @@
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+        <button class="lang-btn" id="btn-th" onclick="switchLang('th')">ไทย</button>
       </div>
     </div>
   </div>
@@ -118,11 +120,13 @@
 <script>
 /* ===== Language resolution: URL param > saved choice > browser > English ===== */
 var currentLang = (function () {
-  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
   if (m) { return m[1]; }
-  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en' || s === 'th') { return s; } } catch (e) {}
   var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+  if (n.indexOf('zh') === 0) { return 'zh'; }
+  if (n.indexOf('th') === 0) { return 'th'; }
+  return 'en';
 })();
 var i18n = {
   zh: {
@@ -251,12 +255,75 @@ var i18n = {
   'nav2': 'Technical Reference',
   'nav3': 'Blog',
   'nav4': 'Contact'
+  },
+  th: {
+  'nv1': 'หน้าแรก',
+  'nv2': 'สินค้า',
+  'nv3': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nv4': 'บล็อก',
+  'nv5': 'ติดต่อเรา',
+  't1': 'วาล์วเกท Class 300',
+  't2': 'ระดับความดันที่อยู่ระหว่าง Class 150 และ Class 600: ข้อมูลจำเพาะ การเลือกชิ้นส่วนภายใน และกรณีที่ Class 300 กับ PN40 ใช้แทนกันไม่ได้',
+  't3': 'Class 300 เป็นระดับความดันที่ใช้เมื่อท่อเกินกว่า Class 150 แล้วแต่ยังไม่ต้องถึง Class 600: ท่อรวบรวมก๊าซ น้ำป้อนหม้อไอน้ำ ท่อเมนไอน้ำแรงดันสูง และท่อกระบวนการโรงกลั่น หน้านี้ระบุข้อมูลจำเพาะที่เราผลิตสำหรับวาล์วเกท Class 300 ความแตกต่างจาก PN25 และ PN40 และการเลือกชิ้นส่วนภายในที่กำหนดอายุการใช้งาน',
+  't4': 'Class 300 หมายถึงอะไร',
+  't5': 'Class 300 เป็นระดับความดันตาม ASME: ประมาณ 51 bar (740 psi) สำหรับเหล็กกล้าคาร์บอนกลุ่ม 1.1 ที่อุณหภูมิแวดล้อม พร้อมหน้าแปลนตาม ASME B16.5 ใช้แทน EN 1092-1 PN25 หรือ PN40 ไม่ได้ — ระบบทั้งสองต่างกันที่วงกลมรูสลัก ขนาดสลัก และความหนาหน้าแปลน — จึงโปรดระบุมาตรฐานหน้าแปลนมาพร้อมการสอบถาม Class 300 อยู่ระหว่าง Class 150 และ Class 600 และที่ขนาดระบุเดียวกัน เส้นผ่านศูนย์กลางภายนอกของหน้าแปลนจะใหญ่กว่า Class 150 ซึ่งสำคัญเมื่อท่อมีที่รองรับอยู่แล้วและพื้นที่จำกัด',
+  't6': 'ข้อมูลจำเพาะที่เราผลิต',
+  't7': 'พารามิเตอร์',
+  't8': 'ค่า',
+  't9': 'ช่วงขนาด',
+  't10': 'ระดับความดัน',
+  't11': 'PN1.0–25.0 MPa; มีจำหน่าย Class 150–1500',
+  't12': 'วัสดุตัววาล์ว',
+  't13': 'เหล็กกล้าคาร์บอน WCB; สแตนเลส CF8/CF8M; เหล็กอุณหภูมิต่ำ LCB; เหล็กกล้าตีขึ้นรูป A105',
+  't14': 'ชิ้นส่วนภายในและซีลที่นั่งวาล์ว',
+  't15': '13Cr / 304 / 316 / STL (สเตลไลต์) / PTFE',
+  't16': 'การเชื่อมต่อ',
+  't17': 'หน้าแปลน RF / RTJ / FM — ASME B16.5 Class 300, GB/T 9113, DIN EN 1092-1',
+  't18': 'รูปแบบการทำงาน',
+  't19': 'มือหมุนหรือเกียร์หนอน; แอคทูเอเตอร์ไฟฟ้าหรือนิวเมติกตามต้องการ',
+  't20': 'การตรวจสอบ',
+  't21': 'GB/T 13927, API 598, ISO 5208 — ตัวเรือน 1.5 × PN, ซีลที่นั่งวาล์ว 1.1 × PN, ซีลด้านหลังก้านวาล์ว 1.1 × PN',
+  't22': 'ความแน่น',
+  't23': 'Class VI ปิดสนิทระดับฟองอากาศเมื่อใช้ซีลอ่อน, Class IV เมื่อใช้ซีลที่นั่งวาล์วโลหะ',
+  't24': 'รายงานการทดสอบ',
+  't25': 'ให้บันทึกการทดสอบแรงดันพร้อมสินค้า',
+  't26': 'ระยะเวลาส่งมอบ',
+  't27': 'ขนาดมาตรฐาน DN50–DN300 พร้อมส่งเร็ว; วาล์วขนาดใหญ่หรือผลิตตามแบบมักใช้เวลา 15–30 วัน',
+  't28': 'ชิ้นส่วนภายใน: ส่วนที่กำหนดอายุการใช้งาน',
+  't29': 'ในวาล์วเกท ตัววาล์วแทบไม่เคยเสียก่อน — ใบหน้าซีลที่นั่งวาล์วและก้านวาล์วต่างหากที่เสียก่อน 13Cr เป็นตัวเลือกพื้นฐานสำหรับน้ำ ไอน้ำ และน้ำมัน; สแตนเลส 304 หรือ 316 สำหรับตัวกลางที่กัดกร่อนเล็กน้อย; การเชื่อมผิวแข็งด้วยสเตลไลต์ในกรณีที่ตัวกลางมีอนุภาคและซีลที่นั่งวาล์วจะถูกกัดเซาะเป็นร่อง ในงานไอน้ำสะอาดที่อุณหภูมิไม่เกินราว 425 °C ตัววาล์ว WCB พร้อมชิ้นส่วนภายใน 13Cr และซีลที่นั่งวาล์วโลหะเป็นชุดที่ประหยัดและยังคงความแน่นระดับ Class IV ได้',
+  't30': 'Class 300 กับ PN40',
+  't31': 'PN40 กับ Class 300 มีความสามารถด้านแรงดันใกล้เคียงกัน และผู้ซื้อมักถือว่าเป็นวาล์วเดียวกัน ตัววาล์วคล้ายกัน แต่หน้าแปลนไม่เหมือนกัน วาล์ว Class 300 ยึดด้วยสลักเข้ากับท่อ PN40 ไม่ได้หากไม่มีหน้าแปลนแปลง และชนิดปะเก็นก็ต่างกัน (งาน ASME แรงดันสูงใช้ RTJ หรือปะเก็นแบบพันเกลียว ส่วน EN ใช้รูปหน้าปะเก็นตามมาตรฐาน EN) โปรดยืนยันมาตรฐานหน้าแปลน รูปหน้าซีล และปะเก็นก่อนสั่งซื้อ',
+  't32': 'ก้านวาล์วแบบยกขึ้นหรือแบบไม่ยก และเมื่อใดควรเพิ่มชุดเฟือง',
+  't33': 'ก้านวาล์วแบบไม่ยกเก็บน็อตก้านวาล์วไว้ภายในฝาครอบวาล์วที่ซีลไว้ จึงเหมาะกับการติดตั้งฝังดินและกลางแจ้ง ก้านวาล์วแบบยกขึ้นแสดงตำแหน่งเปิดเหนือมือหมุน ซึ่งผู้ควบคุมในโรงงานในร่มชื่นชอบ ที่ขนาดเกินราว DN250 แรงบิดที่ต้องใช้กับมือหมุนเริ่มสูงเกินกว่าจะใช้ได้จริง จึงใช้เกียร์หนอนเป็นมาตรฐาน; สำหรับการควบคุมระยะไกล ให้เพิ่มแอคทูเอเตอร์ไฟฟ้าพร้อมสวิตช์จำกัดตำแหน่งและอินเทอร์เฟซส่งสัญญาณตำแหน่ง',
+  't34': 'วาล์วเกท Class 300 เหมือนกับ PN40 หรือไม่',
+  't35': 'ไม่เหมือน ความสามารถด้านแรงดันใกล้เคียงกัน แต่หน้าแปลน ASME B16.5 Class 300 กับ EN 1092-1 PN40 ต่างกันที่วงกลมรูสลัก ขนาดสลัก และรูปหน้าซีล และไม่สามารถยึดสลักเข้าด้วยกันได้หากไม่มีหน้าแปลนแปลง',
+  't36': 'วาล์วเกท Class 300 ใช้ในงานใด',
+  't37': 'ท่อรวบรวมก๊าซและท่อกระบวนการ น้ำป้อนหม้อไอน้ำ ท่อเมนไอน้ำแรงดันสูง และท่อโรงกลั่นที่เกิน Class 150 แต่ยังไม่ต้องใช้ Class 600',
+  't38': 'วาล์วเกท Class 300 ใช้ปรับลดอัตราการไหลได้หรือไม่',
+  't39': 'ไม่ได้ วาล์วเกทควรเปิดเต็มที่หรือปิดเต็มที่; ลิ่มวาล์วที่เปิดเพียงบางส่วนจะถูกตัวกลางความเร็วสูงกัดเซาะและซีลที่นั่งวาล์วสึกเร็ว การปรับควรใช้วาล์วควบคุมหรือวาล์วโลก',
+  't40': 'วาล์วเกท DN300 Class 300 ใช้เวลาส่งมอบเท่าไร',
+  't41': 'ขนาดมาตรฐาน DN50–DN300 พร้อมส่งเร็ว; ขนาดใหญ่หรือวาล์วผลิตตามแบบมักใช้เวลา 15–30 วัน โดยยืนยันสต็อกและตารางผลิตเมื่อสอบถาม',
+  't42': 'คู่มือที่เกี่ยวข้อง: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">วาล์วบอลสแตนเลส DN50 PN16</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">วาล์วเกท WCB Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">การเลือกตาข่ายสเตรนเนอร์แบบ Y</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">วาล์วผีเสื้อแบบเวเฟอร์ DN100 PN16</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">วาล์วโลกซีลเบลโลว์</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">การเลือกวาล์วไล่น้ำกลั่นตัว</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">วาล์วบอลข้อต่อเกลียว NPT/BSPT</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">วาล์วกันกลับแบบสวิงกับแบบลิฟต์</a>',
+  't43': 'ขอใบเสนอราคา',
+  't44': 'ส่งขนาด ระดับความดัน ตัวกลาง และจำนวน — เราตอบกลับภายใน 24 ชั่วโมง',
+  't45': 'ชื่อของท่าน *',
+  't46': 'อีเมล *',
+  't47': 'รายละเอียดการสอบถาม *',
+  't48': 'ส่งคำสอบถาม',
+  't49': 'Shenzhen Langtuo Valve Co., Ltd — พันธมิตรห่วงโซ่อุปทานวาล์วอุตสาหกรรมสำหรับลูกค้าทั่วโลก',
+  't50': 'อีเมล: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">ขอใบเสนอราคา</a>',
+  'bc': '<a href="index.html">หน้าแรก</a> <span>&#8250;</span> <a href="gate-valve.html">วาล์วเกท</a> <span>&#8250;</span> <span>วาล์วเกท Class 300</span>',
+  'nav0': 'หน้าแรก',
+  'nav1': 'สินค้า',
+  'nav2': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nav3': 'บล็อก',
+  'nav4': 'ติดต่อเรา',
   }
 };
 function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);

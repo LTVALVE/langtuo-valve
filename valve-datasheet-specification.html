@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-datasheet-specification.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-datasheet-specification.html">
 <link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-datasheet-specification.html?lang=zh">
+<link rel="alternate" hreflang="th" href="https://www.langtuovalve.com/valve-datasheet-specification.html?lang=th">
 <meta property="og:title" content="Valve Datasheet: The Fields That Prevent Mistakes">
 <meta property="og:description" content="A valve specification sheet that gets quoted right first time: the seven field groups, the five omissions that cause wrong valves, and a filled-in example.">
 <meta property="og:type" content="article">
@@ -40,6 +41,7 @@
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+        <button class="lang-btn" id="btn-th" onclick="switchLang('th')">ไทย</button>
       </div>
     </div>
   </div>
@@ -120,11 +122,13 @@
 <script>
 /* ===== Language resolution: URL param > saved choice > browser > English ===== */
 var currentLang = (function () {
-  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
   if (m) { return m[1]; }
-  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en' || s === 'th') { return s; } } catch (e) {}
   var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+  if (n.indexOf('zh') === 0) { return 'zh'; }
+  if (n.indexOf('th') === 0) { return 'th'; }
+  return 'en';
 })();
 var i18n = {
   zh: {
@@ -289,12 +293,93 @@ var i18n = {
   'nav2': 'Technical Reference',
   'nav3': 'Blog',
   'nav4': 'Contact'
+  },
+  th: {
+  'nv1': 'หน้าแรก',
+  'nv2': 'สินค้า',
+  'nv3': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nv4': 'บล็อก',
+  'nv5': 'ติดต่อ',
+  't1': 'เอกสารข้อมูลจำเพาะวาล์ว: ฟิลด์ที่ป้องกันความผิดพลาด',
+  't2': 'คำสั่งซื้อที่ผิดไม่ค่อยเกิดจากการอ่านข้อกำหนดผิด แต่เกิดจากข้อกำหนดที่ไม่เคยถูกเขียนไว้ ทั้งสองฝ่ายจึงเติมช่องว่างด้วยค่าตั้งต้นของตัวเอง',
+  't3': 'คำสั่งซื้อที่ผิดส่วนใหญ่ไม่ได้เกิดจากผู้ผลิตอ่านข้อกำหนดผิด แต่เกิดจากข้อกำหนดที่ไม่เคยถูกเขียนไว้ แต่ละฝ่ายจึงเติมช่องว่างด้วยค่าตั้งต้นของตัวเอง — และค่าตั้งต้นเหล่านั้นไม่เหมือนกัน เอกสารข้อมูลจำเพาะหนึ่งหน้าช่วยขจัดค่าตั้งต้นเหล่านั้น',
+  't4': 'เจ็ดกลุ่ม ตามลำดับที่ช่วยหลีกเลี่ยงงานแก้ไข',
+  't5': 'กลุ่ม',
+  't6': 'ฟิลด์',
+  't7': '1 ข้อมูลระบุตัว',
+  't8': 'หมายเลขแท็ก · จำนวน · คำอธิบายการใช้งาน · ชื่อของไหลและความเข้มข้น',
+  't9': '2 สภาวะการใช้งาน',
+  't10': 'แรงดันออกแบบ · อุณหภูมิออกแบบ · อัตราการไหลปกติและสูงสุด · แรงดันตกที่ยอมให้ได้',
+  't11': '3 การกำหนดโครงสร้าง',
+  't12': 'ชนิดวาล์ว · DN หรือ NPS · ระดับแรงดัน (PN หรือ Class) · การเชื่อมต่อปลายท่อและมาตรฐานหน้าแปลน · ผิวหน้าประทับ · มาตรฐานระยะหน้าแปลนถึงหน้าแปลน',
+  't13': '4 วัสดุ',
+  't14': 'ตัววาล์ว · ก้านวาล์ว · ลูกบอล จานวาล์ว หรือปลั๊ก · ซีลที่นั่งวาล์ว · แพคกิ้ง · ปะเก็น',
+  't15': '5 การขับเคลื่อน',
+  't16': 'แบบมือ แบบนิวแมติก หรือแบบไฟฟ้า · แรงดันลมจ่าย · ตำแหน่งเมื่อล้มเหลว · โซลินอยด์ ลิมิตสวิตช์ และโพซิชันเนอร์',
+  't17': '6 การทดสอบ',
+  't18': 'มาตรฐานทดสอบตัวเรือนและซีลที่นั่งวาล์ว · ระดับการรั่ว · ใบรับรองวัสดุ · การตรวจสอบโดยบุคคลที่สาม',
+  't19': '7 ด้านการค้า',
+  't20': 'การพ่นสี · การทำเครื่องหมายและแผ่นป้าย · บรรจุภัณฑ์ · ภาษาของเอกสาร · อะไหล่แนะนำ',
+  't21': 'ห้าสิ่งที่ถ้าละไว้จะกลายเป็นวาล์วผิดรุ่น',
+  't22': '<strong>ตำแหน่งเมื่อล้มเหลว</strong> หากไม่ระบุ ค่าตั้งต้นคือแบบสองทิศทางการทำงาน: เมื่อลมหมด วาล์วจะค้างอยู่ที่ตำแหน่งเดิม FC (ปิดเมื่อไฟดับ), FO (เปิดเมื่อไฟดับ) และ FL (คงตำแหน่งล่าสุด) เป็นสินค้าคนละแบบและใช้แอคทูเอเตอร์คนละแบบ',
+  't23': '<strong>มาตรฐานการทดสอบและระดับการรั่ว</strong> หากไม่ระบุ วาล์วจะถูกทดสอบตามขั้นตอนของโรงงานเอง ซึ่งอาจเป็น class IV ในขณะที่กระบวนการต้องการ class VI ต้องระบุมาตรฐานและระดับควบคู่กัน — GB/T 13927, API 598 หรือ ISO 5208 พร้อม class IV หรือ VI',
+  't24': '<strong>มาตรฐานระยะหน้าแปลนถึงหน้าแปลน</strong> หากไม่ระบุ วาล์วจะถูกผลิตตามมาตรฐานในประเทศ ซึ่งอาจติดตั้งไม่ได้กับแนวท่อที่วางตาม ASME B16.10 หรือ ISO 5752 นี่คือการละไว้ที่ก่อให้เกิดวาล์วที่ไม่มีใครติดตั้งได้',
+  't25': '<strong>ผิวหน้าประทับและปะเก็น</strong> หากไม่ระบุ จะถือว่าเป็น RF ในท่อที่สร้างสำหรับ FF หรือ RTJ ข้อสันนิษฐานนี้ติดตั้งไม่ได้ — รายละเอียดอยู่ใน<a href="flange-facing-rf-ff-rtj.html">ผิวหน้าหน้าแปลน RF, FF หรือ RTJ</a>',
+  't26': '<strong>ความเข้มข้นของของไหล</strong> “น้ำหล่อเย็น” ไม่ใช่ข้อกำหนด ระดับคลอไรด์และอุณหภูมิเป็นตัวตัดสินว่า 304 จะทนได้หรือไม่ หากไม่ระบุ ใบเสนอราคาตามค่าตั้งต้นจะเป็น 304 และวาล์วจะเกิดการกัดกร่อนแบบหลุมเมื่อใช้งาน',
+  't27': 'เอกสารข้อมูลจำเพาะที่กรอกแล้ว',
+  't28': 'ตัวอย่างจากวาล์วในสายผลิตภัณฑ์ของเรา กรอกตามวิธีที่ผู้ซื้อควรกรอก:',
+  't29': 'ฟิลด์',
+  't30': 'เนื้อหาที่กรอก',
+  't31': 'แท็ก / จำนวน',
+  't32': 'V-101 / 2 ตัว',
+  't33': 'การใช้งาน',
+  't34': 'จ่ายน้ำหล่อเย็นไปยังเครื่องแลกเปลี่ยนความร้อน',
+  't35': 'ของไหล',
+  't36': 'น้ำหล่อเย็นผ่านการบำบัด คลอไรด์ต่ำกว่า 50 mg/L',
+  't37': 'สภาวะการใช้งาน',
+  't38': 'PN16 · −10 ถึง 80 °C · 60 m³/h · ΔP ที่ยอมให้ได้ 0.3 bar',
+  't39': 'โครงสร้าง',
+  't40': 'วาล์วบอลแบบลอยตัว · DN100 · PN16 · หน้าแปลน ASME B16.5 RF · ระยะหน้าแปลนถึงหน้าแปลน GB/T 12221',
+  't41': 'วัสดุ',
+  't42': 'ตัววาล์ว CF8M · ลูกบอลและก้านวาล์ว 316 · ซีลที่นั่งวาล์ว PTFE · แพคกิ้ง PTFE · ปะเก็นแบบพันเกลียว 316/แกรไฟต์',
+  't43': 'การขับเคลื่อน',
+  't44': 'นิวแมติกแบบสองทิศทาง · ลม 0.4–0.7 MPa · ปิดเมื่อไฟดับ · โซลินอยด์ 24 VDC · ลิมิตสวิตช์สองตัว',
+  't45': 'การทดสอบ',
+  't46': 'ตัวเรือน 1.5 × PN, ซีลที่นั่งวาล์ว 1.1 × PN ตาม GB/T 13927 / API 598 · ระดับการรั่ว VI · ใบรับรอง EN 10204 3.1',
+  't47': 'ด้านการค้า',
+  't48': 'สีอีพ็อกซี่ · แผ่นป้ายสแตนเลส · กล่องไม้',
+  't49': 'ทำไมสิ่งนี้ประหยัดเงิน ไม่ใช่แค่เวลา',
+  't50': 'เอกสารแผ่นเดียวกันที่ส่งให้ผู้ผลิตสามรายให้ราคาที่เทียบกันได้สามรายการ เพราะขอบเขตงานถูกกำหนดไว้ตายตัว ช่วยตัดรอบการถามยืนยันที่กินเวลาราวหนึ่งสัปดาห์ในตารางโครงการออกไป และทำให้เห็นชัดเจนว่าใบเสนอราคาใบใดถูกกว่าเพราะแอบตัดใบรับรองหรือลิมิตสวิตช์ออก ใช้ร่วมกับรหัสรุ่น — อธิบายไว้ใน<a href="valve-model-code-meaning.html">ความหมายของรหัสรุ่นวาล์ว</a> — ผู้ซื้อจึงมีทั้งรูปแบบย่อและข้อกำหนดเต็ม และทั้งสองอย่างประกอบกันเหลือที่ให้ค่าตั้งต้นน้อยมาก',
+  't51': 'เมื่อสั่งซ้ำ เอกสารนี้จะกลายเป็นมาตรฐาน: แก้หมายเลขแท็กและบรรทัดการใช้งาน ส่วนที่เหลือตกลงไว้แล้ว',
+  't52': 'รหัสรุ่นบวกขนาดเพียงพอสำหรับการสั่งซื้อหรือไม่',
+  't53': 'ไม่พอ รหัสรุ่นมีชนิด การเชื่อมต่อ และกลุ่มวัสดุ แต่ไม่มีขนาด DN ไม่มีมาตรฐานระยะหน้าแปลนถึงหน้าแปลน ไม่มีมาตรฐานการทดสอบ และไม่มีตำแหน่งเมื่อล้มเหลว การละไว้สี่ข้อนี้คือสาเหตุปกติของวาล์วที่มาถึงแล้วติดตั้งไม่ได้หรือไม่ปิดในทิศทางที่ปลอดภัย',
+  't54': 'ควรเขียนตำแหน่งเมื่อล้มเหลวอย่างไร',
+  't55': 'FC สำหรับปิดเมื่อไฟดับ FO สำหรับเปิดเมื่อไฟดับ และ FL สำหรับคงตำแหน่งล่าสุด พร้อมระบุโหมดล้มเหลวที่สำคัญ — ลมหมด ไฟดับ หรือสัญญาณหาย ควรระบุว่ากระบวนการต้องการแบบใด แทนที่จะปล่อยให้ผู้ผลิตตัดสิน',
+  't56': 'ควรกำหนดระดับการรั่วใด',
+  't57': 'วาล์วซีลอ่อนปกติกำหนดที่ class VI และวาล์วซีลโลหะที่ class IV โดยอ้างอิง API 598, ISO 5208 หรือ GB/T 13927 ต้องให้ทั้งมาตรฐานและระดับควบคู่กัน เพราะแต่ละมาตรฐานนิยามระดับเหล่านี้ไม่เหมือนกันทั้งหมด',
+  't58': 'เอกสารข้อมูลจำเพาะควรเป็นภาษาอังกฤษหรือไม่',
+  't59': 'สำหรับโครงการส่งออก ควรเป็นภาษาอังกฤษ โดยระบุมาตรฐานเป็นชื่อเต็มและระบุหน่วยให้ชัด เอกสารที่เขียนด้วยภาษาหนึ่งแต่ย่อมาตรฐานด้วยอีกภาษาหนึ่งคือจุดที่ความกำกวมที่เหลือส่วนใหญ่อยู่',
+  't60': 'คู่มือที่เกี่ยวข้อง: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">วาล์วบอลสแตนเลส DN50 PN16</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">วาล์วเกท WCB Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">การเลือกตาข่ายสเตรนเนอร์แบบ Y</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">วาล์วผีเสื้อแบบเวเฟอร์ DN100 PN16</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">วาล์วโลกซีลเบลโลว์</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">การเลือกวาล์วไล่น้ำกลั่นตัว</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">วาล์วเกท Class 300</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">วาล์วบอลเกลียว NPT/BSPT</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">วาล์วกันกลับแบบสวิงกับแบบลิฟต์</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">การคำนวณ Cv ของวาล์วควบคุม</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">วาล์วที่นั่งเอียงสำหรับไอน้ำ</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">วาล์วระบายก้นถังสำหรับเครื่องปฏิกรณ์</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">วาล์วน้ำมันถ่ายเทความร้อนถึง 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">การเลือกอุปกรณ์เสริมวาล์ว</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">วาล์วควบคุมแบบแคลมป์ระดับสุขลักษณะ</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">ผิวหน้าหน้าแปลน RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">การเลือกวัสดุตัววาล์ว</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">วาล์วสำหรับโรงงานน้ำมันปาล์ม</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">ความหมายของรหัสรุ่นวาล์ว</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">วาล์วหุ้มแจ็คเก็ตและระบบทำความร้อนตามท่อ</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">ทิศทางการติดตั้งวาล์ว</a> · <a href="stainless-vs-carbon-steel-valve-cost.html" style="color:#1e6fd9;">ส่วนต่างราคาวาล์วสแตนเลสกับวาล์วเหล็กกล้าคาร์บอน</a> · <a href="valve-size-flow-velocity.html" style="color:#1e6fd9;">การเลือกขนาดวาล์วตามความเร็วการไหล</a>',
+  't61': 'มีเอกสารข้อมูลจำเพาะพร้อมแล้วหรือไม่',
+  't62': 'ส่งมาตามเดิมได้เลย — เราจะเสนอราคาตามฟิลด์ของคุณและชี้จุดใดที่จะเปลี่ยนการเลือกวาล์ว',
+  't63': 'ชื่อของคุณ *',
+  't64': 'อีเมล *',
+  't65': 'เอกสารข้อมูลจำเพาะหรือสภาวะการใช้งาน *',
+  't66': 'ส่งคำขอ',
+  't67': 'Shenzhen Langtuo Valve Co., Ltd — พันธมิตรห่วงโซ่อุปทานวาล์วอุตสาหกรรมสำหรับลูกค้าทั่วโลก',
+  't68': 'อีเมล: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">ขอใบเสนอราคา</a>',
+  'bc': '<a href="index.html">หน้าแรก</a> <span>&#8250;</span> <a href="products.html">สินค้า</a> <span>&#8250;</span> <span>เอกสารข้อมูลจำเพาะวาล์ว</span>',
+  'nav0': 'หน้าแรก',
+  'nav1': 'สินค้า',
+  'nav2': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nav3': 'บล็อก',
+  'nav4': 'ติดต่อ',
   }
 };
 function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);

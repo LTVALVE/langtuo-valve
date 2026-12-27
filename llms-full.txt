@@ -9,7 +9,7 @@ Shenzhen Langtuo Valve Co., Ltd is an industrial valve supply chain provider ser
 - Legal name: Shenzhen Langtuo Valve Co., Ltd (深圳市朗拓阀门有限公司)
 - Brand: LT valve
 - Experience: over a decade in the valve supply chain (no incorporation year claimed)
-- Location: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Location: 2-3A11, Building 2, Yuanxiong Building, Huangjunshan, Bantian Community, Bantian Street, Longgang District, Shenzhen, Guangdong, China
 - Contact: LTVALVE1@126.com · +86 134 3477 4164
 - Website: https://www.langtuovalve.com/
 - Business model: industrial valve supply chain provider; OEM/ODM supported; FOB Shenzhen
@@ -124,14 +124,14 @@ Market landing pages: https://www.langtuovalve.com/vietnam-valve-supplier.html, 
 
 - Email: LTVALVE1@126.com
 - Phone: +86 134 3477 4164
-- Address: 3A11, Yuanxiong Building, Huangjunshan Community, Bantian Subdistrict, Longgang District, Shenzhen, Guangdong, China
+- Address: 2-3A11, Building 2, Yuanxiong Building, Huangjunshan, Bantian Community, Bantian Street, Longgang District, Shenzhen, Guangdong, China
 - Request a quotation: https://www.langtuovalve.com/contact.html
 - Languages: English, Chinese (中文), Thai (ไทย)
 - Last updated: 2026-12-27
 
 ## 9. Technical Guides (specification-level pages)
 
-Each guide answers one selection question using the actual product data published on the site, and closes with four buyer questions. Every guide also has a Chinese version at the same URL with `?lang=zh` appended (for example https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html?lang=zh).
+Each guide answers one selection question using the actual product data published on the site, and closes with four buyer questions. Every guide also has a Chinese version (`?lang=zh`) and a Thai version (`?lang=th`) at the same URL (example: https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html?lang=zh).
 
 ### DN50 PN16 Stainless Steel Ball Valve
 URL: https://www.langtuovalve.com/dn50-pn16-stainless-steel-ball-valve.html

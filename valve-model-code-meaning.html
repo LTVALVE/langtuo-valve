@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-model-code-meaning.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-model-code-meaning.html">
 <link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-model-code-meaning.html?lang=zh">
+<link rel="alternate" hreflang="th" href="https://www.langtuovalve.com/valve-model-code-meaning.html?lang=th">
 <meta property="og:title" content="Valve Model Code: Reading H41H, WJ41H, GL41H">
 <meta property="og:description" content="Type, drive, connection, structure, seat, pressure and body material: how a Chinese valve model code is built, read segment by segment on real examples.">
 <meta property="og:type" content="article">
@@ -40,6 +41,7 @@
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+        <button class="lang-btn" id="btn-th" onclick="switchLang('th')">ไทย</button>
       </div>
     </div>
   </div>
@@ -119,11 +121,13 @@
 <script>
 /* ===== Language resolution: URL param > saved choice > browser > English ===== */
 var currentLang = (function () {
-  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
   if (m) { return m[1]; }
-  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en' || s === 'th') { return s; } } catch (e) {}
   var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+  if (n.indexOf('zh') === 0) { return 'zh'; }
+  if (n.indexOf('th') === 0) { return 'th'; }
+  return 'en';
 })();
 var i18n = {
   zh: {
@@ -262,12 +266,80 @@ var i18n = {
   'nav2': 'Technical Reference',
   'nav3': 'Blog',
   'nav4': 'Contact'
+  },
+  th: {
+  'nv1': 'หน้าแรก',
+  'nv2': 'สินค้า',
+  'nv3': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nv4': 'บล็อก',
+  'nv5': 'ติดต่อเรา',
+  't1': 'วิธีอ่านรหัสรุ่นวาล์ว',
+  't2': 'WJ41H-16C คือข้อกำหนดที่เขียนแบบย่อ ไม่ใช่หมายเลขอะไหล่ บทความนี้อธิบายลำดับของแต่ละส่วนที่ตายตัว และอ่านรหัสสามตัวอย่างจากสินค้าของเรา ทีละตัวอักษร',
+  't3': 'รหัสรุ่นวาล์วอย่าง WJ41H-16C ไม่ใช่หมายเลขอะไหล่ในแคตตาล็อก แต่เป็นข้อกำหนดที่เขียนแบบย่อและมีลำดับตายตัว อ่านส่วนต่าง ๆ ตามลำดับแล้วจะได้ชนิดวาล์ว ระบบขับเคลื่อน การเชื่อมต่อ โครงสร้างภายใน วัสดุซีลที่นั่งวาล์ว ชั้นแรงดัน และวัสดุตัววาล์ว ก่อนที่ใครจะเปิดดูแบบ',
+  't4': 'ส่วนประกอบตามลำดับ',
+  't5': 'รหัสวาล์วจีนสร้างตาม GB/T 32808 (เดิม JB/T 308) ลำดับไม่เคยเปลี่ยน คือ ตัวอักษรชนิดวาล์ว ตัวเลขระบบขับเคลื่อน ตัวเลขการเชื่อมต่อ ตัวเลขโครงสร้าง ตัวอักษรวัสดุซีลที่นั่งวาล์ว แรงดัน แล้วตามด้วยตัวอักษรวัสดุตัววาล์ว',
+  't6': 'ส่วน',
+  't7': 'รูปแบบ',
+  't8': 'ค่า',
+  't9': '1 · ชนิดวาล์ว',
+  't10': 'ตัวอักษร',
+  't11': 'Z วาล์วเกท · J วาล์วโลก · H วาล์วกันกลับ · D วาล์วผีเสื้อ · Q วาล์วบอล · G สเตรนเนอร์ · A วาล์วนิรภัย · Y วาล์วลดแรงดัน · X วาล์วปลั๊ก · S วาล์วไล่น้ำกลั่นตัว · U วาล์วลูกสูบ',
+  't12': '2 · ระบบขับเคลื่อน',
+  't13': 'ตัวเลข จะไม่ระบุเมื่อเป็นแบบมือหมุน',
+  't14': '3 เกียร์หนอน · 4 เกียร์ฟันตรง · 5 เกียร์บายเวิล · 6 นิวเมติก · 7 ไฮดรอลิก · 9 ไฟฟ้า',
+  't15': '3 · การเชื่อมต่อ',
+  't16': 'ตัวเลข',
+  't17': '1 เกลียวใน · 2 เกลียวนอก · 4 หน้าแปลน · 6 เชื่อมชน · 7 เวเฟอร์ (ระหว่างหน้าแปลน) · 8 แคลมป์',
+  't18': '4 · โครงสร้าง',
+  't19': 'ตัวเลข ความหมายขึ้นอยู่กับชนิดวาล์ว',
+  't20': 'วาล์วกันกลับ: 1 แบบลิฟต์, 4 แบบสวิง · วาล์วผีเสื้อ: 1 แบบศูนย์กลางร่วม, 3 แบบออฟเซ็ตสามชั้น · วาล์วบอล: 1 แบบทางตรง, 4 แบบสามทาง',
+  't21': '5 · ซีลที่นั่งวาล์ว',
+  't22': 'ตัวอักษร',
+  't23': 'W ซีลที่นั่งวาล์วโลหะในตัว · T ทองเหลือง · X ยาง · F PTFE · H สแตนเลสหรือ 13Cr · Y โลหะผสมแข็ง (STL)',
+  't24': '6 · แรงดัน',
+  't25': 'ตัวเลขหลังเครื่องหมายขีด',
+  't26': '-10 PN10 · -16 PN16 · -25 PN25 · -40 PN40 โดย PN16 หมายถึง 1.6 MPa ที่อุณหภูมิแวดล้อม',
+  't27': '7 · วัสดุตัววาล์ว',
+  't28': 'ตัวอักษรต่อท้าย',
+  't29': 'C เหล็กกล้าคาร์บอน (WCB) · P 304 · R 316 · I โลหะผสม Cr-Mo · V เหล็กกล้าสำหรับอุณหภูมิต่ำ',
+  't30': 'อ่านรหัสสามตัวอย่างจากสินค้าของเรา',
+  't31': 'ลองดู <strong>WJ41H-16C</strong>: W คือการออกแบบซีลเบลโลว์ J คือวาล์วโลก 4 คือหน้าแปลน 1 คือทางตรง H คือซีลที่นั่งวาล์วสแตนเลส -16 คือ PN16 และ C คือตัววาล์วเหล็กกล้าคาร์บอน แปลเป็นภาษาธรรมดาคือ วาล์วโลกแบบหน้าแปลนซีลเบลโลว์ ไม่ระบุ DN แรงดัน PN16 ตัววาล์ว WCB พร้อมซีลที่นั่งวาล์วสแตนเลส',
+  't32': '<strong>H41H-16C</strong> มีลำดับเดียวกันโดยไม่มีคำนำหน้าเบลโลว์ คือ H วาล์วกันกลับ 4 หน้าแปลน 1 แบบลิฟต์ H ซีลที่นั่งวาล์วสแตนเลส PN16 ตัววาล์วเหล็กกล้าคาร์บอน สังเกตว่าตัวเลขตัวที่สี่คือสิ่งที่แยกจาก H44H ซึ่งเป็นแบบสวิง และความแตกต่างนี้เป็นตัวกำหนดว่าวาล์วติดตั้งในท่อแนวดิ่งได้หรือไม่',
+  't33': '<strong>GL41H-16C</strong> คือสเตรนเนอร์แบบ Y: คำนำหน้า G/L ระบุชนิดตัวเรือนสเตรนเนอร์ 4 หน้าแปลน 1 ทางตรง H ตะแกรงและซีลที่นั่งวาล์วสแตนเลส PN16 ตัววาล์วเหล็กกล้าคาร์บอน',
+  't34': 'สิ่งที่รหัสไม่ได้บอก',
+  't35': 'มีสี่สิ่งที่ไม่มีอยู่ในรหัสรุ่นใด ๆ และเป็นสี่สิ่งที่มักตัดสินว่าวาล์วจะเข้ากับท่อหรือไม่ ได้แก่ ขนาดระบุ (DN ไม่เคยอยู่ในรหัส) มาตรฐานความยาวหน้าแปลนถึงหน้าแปลน มาตรฐานการทดสอบที่ใช้ตรวจวาล์ว และช่วงอุณหภูมิ วาล์วสองตัวที่มีรหัสเหมือนกันจากสองโรงงานก็อาจต่างกันในความหมายใช้งานจริงของตัวเลขโครงสร้าง เพราะตัวเลขนั้นกำหนดกลุ่มของแบบ ไม่ใช่แบบเดียว',
+  't36': 'รหัสนี้ยังอยู่ในระบบ PN ด้วย วาล์วแบบอเมริกันหรือแบบ API อธิบายด้วยคำแทนการเข้ารหัส เช่น วาล์วเกท ตาม API 600, Class 300, WCB, RF ดังนั้นวาล์ว Class 300 จึงไม่มีรหัสรุ่นให้อ้างอิง ความไม่ตรงกันนี้เป็นเหตุให้เราขอทั้งรหัสและชั้นแรงดันเมื่อต้องแปลงท่อจากระบบหนึ่งไปอีกระบบ',
+  't37': 'สิ่งที่ต้องเพิ่มเมื่อส่งรุ่นขอใบเสนอราคา',
+  't38': 'ส่งรุ่นอย่างเดียวจะได้ราคาของกลุ่มสินค้า ถ้าต้องการราคาของวาล์วที่ติดตั้งได้จริง ให้เพิ่มขนาด ชั้นแรงดันหรือ PN วัสดุตัววาล์ว การเชื่อมต่อ วัสดุซีลที่นั่งวาล์ว ของไหลและอุณหภูมิออกแบบ และระบบขับเคลื่อนถ้ามี เมื่อมีข้อมูลเหล่านี้ รหัสจะเป็นทางลัด ไม่ใช่การเดา',
+  't39': 'H41H กับ H44H ต่างกันอย่างไร',
+  't40': 'ตัวเลขตัวที่สี่คือโครงสร้าง: 1 คือวาล์วกันกลับแบบลิฟต์ที่แผ่นปิดเคลื่อนที่ในแนวดิ่ง และต้องติดตั้งในท่อแนวนอน ส่วน 4 คือวาล์วกันกลับแบบสวิงที่แผ่นปิดเปิดด้วยบานพับ และติดตั้งในท่อแนวดิ่งที่มีการไหลขึ้นได้ด้วย',
+  't41': '-16 หมายถึง 16 บาร์ที่อุณหภูมิใดก็ได้หรือไม่',
+  't42': 'หมายถึง PN16 ซึ่งคือ 1.6 MPa ที่อุณหภูมิแวดล้อม เมื่อสูงกว่าประมาณ 120 °C แรงดันที่ยอมให้จะลดลงตามเส้นโค้งแรงดัน-อุณหภูมิของวัสดุ จึงต้องตรวจอุณหภูมิออกแบบกับเส้นโค้งนั้น ไม่ใช่กับรหัส',
+  't43': 'ตัวอักษร C, P และ R ท้ายรหัสหมายถึงอะไร',
+  't44': 'เป็นตัวอักษรวัสดุตัววาล์ว: C คือเหล็กกล้าคาร์บอน (WCB) P คือสแตนเลส 304 และ R คือสแตนเลส 316 ส่วน I คือตัววาล์วโลหะผสม Cr-Mo และ V คือตัววาล์วเหล็กกล้าสำหรับอุณหภูมิต่ำ',
+  't45': 'สั่งซื้อโดยใช้เพียงรหัสรุ่นได้หรือไม่',
+  't46': 'ไม่ปลอดภัย รหัสไม่มีขนาดระบุ มาตรฐานความยาวหน้าแปลนถึงหน้าแปลน หรือมาตรฐานการทดสอบ จึงควรส่งรหัสพร้อม DN ชั้นแรงดัน การเชื่อมต่อ วัสดุตัววาล์วและวัสดุซีลที่นั่งวาล์ว ของไหล และอุณหภูมิออกแบบ',
+  't47': 'คู่มือที่เกี่ยวข้อง: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">วาล์วบอลสแตนเลส DN50 PN16</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">วาล์วเกท WCB Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">การเลือกตาข่ายสเตรนเนอร์แบบ Y</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">วาล์วผีเสื้อแบบเวเฟอร์ DN100 PN16</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">วาล์วโลกซีลเบลโลว์</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">การเลือกวาล์วไล่น้ำกลั่นตัว</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">วาล์วเกท Class 300</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">วาล์วบอลเกลียว NPT/BSPT</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">วาล์วกันกลับแบบสวิงกับแบบลิฟต์</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">การคำนวณ Cv ของวาล์วควบคุม</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">วาล์วมุมสำหรับไอน้ำ</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">วาล์วระบายก้นถังสำหรับรีแอกเตอร์</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">วาล์วน้ำมันเทอร์มอลถึง 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">การเลือกอุปกรณ์เสริมวาล์ว</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">วาล์วควบคุมแบบแคลมป์ระดับสุขลักษณะ</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">รูปแบบผิวหน้าแปลน RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">การเลือกวัสดุตัววาล์ว</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">วาล์วสำหรับโรงงานน้ำมันปาล์ม</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">วาล์วแจ็คเก็ตและการทำความร้อนตามท่อ</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">ทิศทางการติดตั้งวาล์ว</a>',
+  't48': 'มีรหัสรุ่นที่ต้องการขอราคาหรือไม่',
+  't49': 'ส่งรหัสพร้อม DN ชั้นแรงดัน วัสดุตัววาล์วและซีลที่นั่งวาล์ว เราจะเสนอราคาของวาล์วตรงรุ่น ไม่ใช่ของทั้งกลุ่ม',
+  't50': 'ชื่อของคุณ *',
+  't51': 'อีเมล *',
+  't52': 'รหัสรุ่นและขนาด *',
+  't53': 'ส่งคำขอใบเสนอราคา',
+  't54': 'Shenzhen Langtuo Valve Co., Ltd — พันธมิตรห่วงโซ่อุปทานวาล์วอุตสาหกรรมสำหรับลูกค้าทั่วโลก',
+  't55': 'อีเมล: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">ขอใบเสนอราคา</a>',
+  'bc': '<a href="index.html">หน้าแรก</a> <span>&#8250;</span> <a href="globe-valve.html">วาล์วโลก</a> <span>&#8250;</span> <span>รหัสรุ่น</span>',
+  'nav0': 'หน้าแรก',
+  'nav1': 'สินค้า',
+  'nav2': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nav3': 'บล็อก',
+  'nav4': 'ติดต่อเรา',
   }
 };
 function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);

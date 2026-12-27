@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/flange-facing-rf-ff-rtj.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/flange-facing-rf-ff-rtj.html">
 <link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/flange-facing-rf-ff-rtj.html?lang=zh">
+<link rel="alternate" hreflang="th" href="https://www.langtuovalve.com/flange-facing-rf-ff-rtj.html?lang=th">
 <meta property="og:title" content="Flange Facing RF, FF or RTJ: How to Choose">
 <meta property="og:description" content="RF, FF, RTJ or FM: how flange facing and gasket type follow pressure class, and what to check before mating a valve to existing pipe flanges.">
 <meta property="og:type" content="article">
@@ -40,6 +41,7 @@
       <div class="lang-toggle">
         <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
         <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+        <button class="lang-btn" id="btn-th" onclick="switchLang('th')">ไทย</button>
       </div>
     </div>
   </div>
@@ -119,11 +121,13 @@
 <script>
 /* ===== Language resolution: URL param > saved choice > browser > English ===== */
 var currentLang = (function () {
-  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  var m = (location.search || '').match(/[?&]lang=(zh|en|th)/);
   if (m) { return m[1]; }
-  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en' || s === 'th') { return s; } } catch (e) {}
   var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+  if (n.indexOf('zh') === 0) { return 'zh'; }
+  if (n.indexOf('th') === 0) { return 'th'; }
+  return 'en';
 })();
 var i18n = {
   zh: {
@@ -274,12 +278,86 @@ var i18n = {
   'nav2': 'Technical Reference',
   'nav3': 'Blog',
   'nav4': 'Contact'
+  },
+  th: {
+  'nv1': 'หน้าแรก',
+  'nv2': 'ผลิตภัณฑ์',
+  'nv3': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nv4': 'บล็อก',
+  'nv5': 'ติดต่อเรา',
+  't1': 'หน้าซีลหน้าแปลน: RF, FF หรือ RTJ',
+  't2': 'หน้าซีลและปะเก็นถูกกำหนดก่อนสั่งซื้อวาล์ว และหน้าซีลที่ผิดไม่สามารถแก้ไขได้หน้างาน ต่อไปนี้คือวิธีที่หน้าซีลแต่ละแบบผนึกซีล ปะเก็นใดที่ใช้คู่กัน และสิ่งที่ต้องตรวจเทียบกับหน้าแปลนท่อ',
+  't3': 'หน้าซีลหน้าแปลนถูกกำหนดก่อนตัววาล์ว เพราะขึ้นกับระดับแรงดันและปะเก็นที่ท่อถูกออกแบบรองรับ และยังเป็นความผิดพลาดด้านสเปกเพียงข้อเดียวที่แก้ไขหน้างานไม่ได้: วาล์วที่มีหน้าซีลผิดจะขันติดกับท่อไม่ได้ ไม่ว่าทริมหรือวัสดุตัววาล์วจะเป็นอะไร',
+  't4': 'สี่หน้าซีล สี่หน้าที่',
+  't5': 'หน้าซีล',
+  't6': 'วิธีการผนึกซีล',
+  't7': 'การใช้งาน',
+  't8': 'FF — หน้าซีลเรียบ',
+  't9': 'ปะเก็นวางบนหน้าหน้าแปลนเต็มพื้นที่ ไม่มีส่วนนูน',
+  't10': 'ระบบงานหล่อและแรงดันต่ำ PN6–PN16; พบบ่อยในวาล์วหล่อมาตรฐาน DIN และ GB',
+  't11': 'RF — หน้าซีลนูน',
+  't12': 'ปะเก็นถูกจำกัดอยู่ในส่วนนูน แรงขันโบลต์ต่อหน่วยพื้นที่ปะเก็นสูงขึ้น',
+  't13': 'ค่ามาตรฐานตั้งแต่ Class 150 ถึง Class 600 และ PN16 ถึง PN40',
+  't14': 'RTJ — ข้อต่อชนิดวงแหวน',
+  't15': 'ปะเก็นวงแหวนโลหะวางอยู่ในร่องที่กลึงบนหน้าแปลนทั้งสองข้าง',
+  't16': 'Class 900 ขึ้นไป งานแรงดันสูง อุณหภูมิสูง และงานที่มีรอบการเปลี่ยนแปลงซ้ำ',
+  't17': 'FM — แบบลิ้นและร่อง (male and female)',
+  't18': 'ลิ้นของหน้าแปลนข้างหนึ่งสอดเข้าสู่ร่องของอีกข้าง ปะเก็นถูกจำกัดเต็มที่',
+  't19': 'เมื่อต้องป้องกันการถูกดันหลุดที่แรงดันปานกลาง; พบบ่อยในท่อ DIN และ GB',
+  't20': 'ปะเก็นต้องตามหน้าซีล ไม่ใช่กลับกัน',
+  't21': 'หน้าซีลแต่ละแบบมีปะเก็นอยู่หนึ่งตระกูลที่ใช้ด้วยกันได้ FF ใช้ปะเก็นแผ่นเต็มหน้า (เส้นใยปลอดแร่ใยหินหรือ PTFE) เพราะไม่มีส่วนนูนที่จะจำกัดอะไรได้ RF ใช้ปะเก็นแบบสไปรัลวาวด์ (ขดลวดสแตนเลส 316 ไส้กราไฟต์) หรือแผ่นกราไฟต์ โดยมีขนาดให้อยู่ภายในวงโบลต์บนส่วนนูน RTJ ใช้วงแหวนโลหะแข็ง — แบบ R, RX หรือ BX — ซึ่งผนึกโลหะต่อโลหะในร่องและถูกดันหลุดไม่ได้',
+  't22': 'การนำมาใช้ปนกันคือต้นเหตุของการรั่วที่ไม่หายแม้ขันโบลต์ใหม่: ปะเก็นสไปรัลวาวด์บนหน้าซีลเรียบไม่มีอะไรจำกัดมัน และปะเก็นแผ่นในร่อง RTJ จะนั่งไม่สนิทเลย',
+  't23': 'ระดับ PN ไม่เหมือนกับระดับ Class',
+  't24': 'จุดนี้ทำให้การสอบถามราคาต้องสะดุดมากกว่าประเด็นอื่นใด PN16 กับ Class 150 มีเจตนาเดียวกัน และในหลายขนาดเล็กวงโบลต์กับจำนวนโบลต์บังเอิญตรงกัน — แต่พิกัดแรงดัน-อุณหภูมิ เส้นผ่านศูนย์กลางภายนอกของหน้าแปลน และความหนาของหน้าแปลนล้วนกำหนดโดยมาตรฐานที่ต่างกัน และใช้แทนกันไม่ได้เมื่อขนาดใหญ่ขึ้นระดับหนึ่ง ASME B16.5 (Class 150–2500, NPS ½–24), ASME B16.47 (NPS 26 ขึ้นไป), DIN EN 1092-1 (PN), JIS B2220 (5K / 10K / 20K) และ GB/T 9113 (PN) ต่างมีขนาดของตัวเอง',
+  't25': 'ดังนั้นก่อนสั่งซื้อ ควรตรวจห้าอย่างเทียบกับแบบเขียน ไม่ใช่ดูแค่ระดับแรงดัน: ขนาดระบุ ระดับแรงดัน เส้นผ่านศูนย์กลางภายนอกของหน้าแปลน วงโบลต์พร้อมจำนวนและขนาดโบลต์ และหน้าซีล หากท่อมีอยู่แล้ว ส่งแบบหน้าแปลนมาให้เรา แล้วเราจะยืนยันว่าวาล์วจะเข้าคู่ได้ ภาพรวมมาตรฐานที่กว้างขึ้นอธิบายไว้ในบทความ <a href="blog-17.html">อธิบาย ANSI, JIS, DIN และ GB</a>',
+  't26': 'สิ่งที่เราผลิตและสิ่งที่เราเทียบให้ได้',
+  't27': 'พารามิเตอร์',
+  't28': 'ค่า',
+  't29': 'ช่วงขนาด',
+  't30': 'DN15–DN1200 ขึ้นกับผลิตภัณฑ์ (เกท DN50–DN1200, ผีเสื้อ DN40–DN2000, บอล DN15–DN300, โกลบ DN15–DN300)',
+  't31': 'ระดับแรงดัน',
+  't32': 'PN1.0–PN40 และ Class 150–900',
+  't33': 'หน้าซีล',
+  't34': 'RF, FF, RTJ และ FM เลือกตอนสั่งซื้อ',
+  't35': 'มาตรฐานหน้าแปลน',
+  't36': 'ASME B16.5 / B16.47, DIN EN 1092-1, JIS B2220 และ GB/T 9113',
+  't37': 'ระยะหน้าถึงหน้า',
+  't38': 'GB/T 12221, ASME B16.10, ISO 5752 หรือ API 609 ตามประเภทผลิตภัณฑ์',
+  't39': 'การทดสอบ',
+  't40': 'GB/T 13927, API 598, ISO 5208 — ตัวเรือน 1.5 × PN, ที่นั่งวาล์ว 1.1 × PN',
+  't41': 'แบบเขียน',
+  't42': 'แบบหน้าแปลนและแบบระยะหน้าถึงหน้าจัดส่งในขั้นตอนเสนอราคา เพื่อให้ตรวจการเข้าคู่ได้ก่อนผลิต',
+  't43': 'รายการตรวจสอบก่อนสั่งซื้อ',
+  't44': 'ชนิดหน้าซีลและปะเก็น; มาตรฐานหน้าแปลนและระดับแรงดันที่ท่อใช้จริง; หน้าแปลนท่อทั้งสองข้างของวาล์วเป็นมาตรฐานเดียวกันหรือไม่; และสำหรับ RTJ หน้าแปลนคู่ตรงข้ามทั้งสองข้างมีร่องหรือไม่ วาล์วที่สั่งเป็นแบบ RTJ ไปใช้กับหน้าแปลนท่อที่เป็นหน้าซีลนูนธรรมดาถือเป็นของเสีย — และการตรวจนี้ใช้เวลาเพียงสองนาทีในขั้นตอนสอบถามราคา',
+  't45': 'วาล์ว PN16 ขันติดกับหน้าแปลน Class 150 ได้หรือไม่',
+  't46': 'บางครั้งในขนาดเล็กทำได้ เพราะวงโบลต์บังเอิญตรงกัน แต่มาตรฐานทั้งสองกำหนดพิกัดแรงดัน-อุณหภูมิ เส้นผ่านศูนย์กลางภายนอก และความหนาต่างกัน ตรวจขนาด ระดับ Class เส้นผ่านศูนย์กลางภายนอกหน้าแปลน วงโบลต์ และหน้าซีลเทียบกับแบบเขียนก่อนสั่งซื้อ; หากไม่แน่ใจ ส่งแบบหน้าแปลนมาให้เรา แล้วเราจะยืนยันให้',
+  't47': 'สายท่อไอน้ำควรใช้หน้าซีลแบบใด',
+  't48': 'RF พร้อมปะเก็นสไปรัลวาวด์ไส้กราไฟต์เป็นมาตรฐานถึง Class 600 เหนือ Class 900 ขึ้นไป หรือในงานอุณหภูมิสูงที่มีรอบซ้ำซึ่งปะเก็นอาจคลานตัวและถูกดันหลุด RTJ ที่ใช้วงแหวนโลหะเป็นทางเลือกที่ปลอดภัยกว่า',
+  't49': 'ทำไมจึงใช้ RTJ ที่แรงดันสูงแทน RF',
+  't50': 'วงแหวนโลหะถูกจำกัดอยู่ในร่องที่กลึงบนหน้าแปลนทั้งสองข้างและผนึกโลหะต่อโลหะ จึงไม่สามารถถูกอัดรีดหรือดันหลุดภายใต้แรงดัน ข้อเสียคือหน้าแปลนคู่ตรงข้ามทั้งสองข้างต้องมีร่อง และการประกอบไม่ผ่อนปรนต่อความคลาดเคลื่อน',
+  't51': 'หน้าซีล FM (male and female) คืออะไร',
+  't52': 'หน้าแปลนข้างหนึ่งมีลิ้นที่สอดเข้าสู่ร่องของอีกข้าง จำกัดปะเก็นไว้อย่างสมบูรณ์ ใช้ในงานที่ต้องป้องกันการดันหลุดที่แรงดันปานกลาง และพบบ่อยในท่อ DIN และ GB',
+  't53': 'คู่มือที่เกี่ยวข้อง: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">วาล์วบอลสแตนเลส DN50 PN16</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">วาล์วเกท WCB Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">การเลือกตะแกรงสเตรนเนอร์แบบ Y</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">วาล์วผีเสื้อชนิดแผ่นประกบ DN100 PN16</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">วาล์วโกลบแบบซีลเบลโลว์</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">การเลือกวาล์วไล่น้ำกลั่นตัว</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">วาล์วเกท Class 300</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">วาล์วบอลแบบเกลียว NPT/BSPT</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">วาล์วกันกลับแบบบานสวิงเทียบกับแบบลิฟต์</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">การคำนวณ Cv ของวาล์วควบคุม</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">วาล์วซีตเอียงสำหรับไอน้ำ</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">วาล์วก้นถังแบบฟลัชสำหรับถังปฏิกรณ์</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">วาล์วน้ำมันถ่ายเทความร้อนถึง 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">การเลือกอุปกรณ์เสริมวาล์ว</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">วาล์วควบคุมแบบแคลมป์สุขลักษณะ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">การเลือกวัสดุตัววาล์ว</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">วาล์วสำหรับโรงงานน้ำมันปาล์ม</a>',
+  't54': 'ต้องการวาล์วที่เข้าคู่กับหน้าแปลนของคุณหรือไม่',
+  't55': 'ส่งแบบหน้าแปลน ระดับแรงดัน และหน้าซีล — เรายืนยันการเข้าคู่ก่อนผลิต',
+  't56': 'ชื่อของคุณ *',
+  't57': 'อีเมล *',
+  't58': 'หน้าแปลนและขนาด *',
+  't59': 'ส่งคำขอใบเสนอราคา',
+  't60': 'Shenzhen Langtuo Valve Co., Ltd — พันธมิตรห่วงโซ่อุปทานวาล์วอุตสาหกรรมสำหรับลูกค้าทั่วโลก',
+  't61': 'อีเมล: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">ขอใบเสนอราคา</a>',
+  'bc': '<a href="index.html">หน้าแรก</a> <span>&#8250;</span> <a href="gate-valve.html">วาล์วเกท</a> <span>&#8250;</span> <span>หน้าซีลหน้าแปลน</span>',
+  'nav0': 'หน้าแรก',
+  'nav1': 'ผลิตภัณฑ์',
+  'nav2': 'ข้อมูลอ้างอิงทางเทคนิค',
+  'nav3': 'บล็อก',
+  'nav4': 'ติดต่อเรา',
   }
 };
 function switchLang(lang) {
   currentLang = lang;
   try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   var btns = document.querySelectorAll('.lang-btn');
   for (var i = 0; i < btns.length; i++) {
     btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
