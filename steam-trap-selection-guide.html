@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/steam-trap-selection-guide.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/steam-trap-selection-guide.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/steam-trap-selection-guide.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/steam-trap-selection-guide.html?lang=zh">
 <meta property="og:title" content="Steam Trap Selection Guide | Langtuo Valve">
 <meta property="og:description" content="Steam trap selection: float, inverted bucket, thermodynamic disc and bimetallic compared; size on differential pressure, place it right. DN15–DN100, to 450 °C.">
 <meta property="og:type" content="article">
@@ -28,55 +29,61 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="technical-reference.html">Technical Reference</a>
-      <a href="blog.html">Blog</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
+      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
+      <a href="blog.html" data-i18n="nav4">Blog</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="steam-trap.html">Steam Trap</a> <span>&#8250;</span> <span>Steam trap selection</span></div>
-    <h1 class="section-title">Steam Trap Selection Guide</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">Four working principles, the sizing rule that matters, and the placement errors that make a good trap look faulty.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="steam-trap.html">Steam Trap</a> <span>&#8250;</span> <span>Steam trap selection</span></div>
+    <h1 class="section-title" data-i18n="t1">Steam Trap Selection Guide</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">Four working principles, the sizing rule that matters, and the placement errors that make a good trap look faulty.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>Four working principles cover almost every steam trap duty, and the choice is decided by how the condensate arrives at the trap, not by price. This page sets the four principles side by side, gives the sizing rule we use, and lists the placement mistakes that make a correctly sized trap look faulty.</p>
+<p data-i18n="t3">Four working principles cover almost every steam trap duty, and the choice is decided by how the condensate arrives at the trap, not by price. This page sets the four principles side by side, gives the sizing rule we use, and lists the placement mistakes that make a correctly sized trap look faulty.</p>
 
-<h2>The four principles at a glance</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Principle</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">How it behaves</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Where it fits</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Float (lever or bellows)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Continuous discharge as condensate collects; largest air-handling capacity</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Heat exchangers, dryers, unit heaters, steam mains</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Inverted bucket</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Intermittent discharge; the bucket holds the valve closed against live steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Duties with water hammer risk, high back pressure, superheated steam</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Thermodynamic disc</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Cycles on the flash re-evaporation across the disc; compact and simple</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Steam tracing lines, small loads, outdoor and vibration-heavy locations</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Bimetallic</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Opens on temperature, so the discharge temperature can be adjusted below saturation</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Where sub-cooled condensate is wanted, or to reduce flash loss on tracing</td></tr></tbody></table>
-<h2>Specification we build to</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Size range</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Pressure rating</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–4.0 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Rated to 450 °C</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Body material</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">WCB carbon steel; CF8 / CF8M stainless</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Sealing</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Stainless steel or cemented carbide</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Ends</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Flanged, threaded or welded, mating PN16–PN40 steam piping</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Working principle</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Float, inverted bucket, thermodynamic disc or bimetallic</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Test</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">GB/T 12251, EN 26948 — operating, air venting, maximum back pressure and condensate discharge tests</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Steam tightness</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">No live steam loss under normal operation</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN50 stock sizes turn over quickly; large or special pressure classes typically 15–30 days</td></tr></tbody></table>
-<h2>Sizing: condensate load, then margin</h2>
-<p>Start from the condensate load the exchanger, coil or tracing line actually produces, then apply a safety factor for start-up — a cold plant dumps far more condensate than it does at running temperature. Size the trap on the differential pressure it will see, not on the line pressure: if the condensate return runs at 0.5 bar back pressure and the steam main is at 6 bar, the trap works against 5.5 bar, and its capacity drops accordingly. Inverted bucket traps tolerate high back pressure best; thermodynamic disc traps are the most sensitive to it.</p>
+<h2 data-i18n="t4">The four principles at a glance</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t5">Principle</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t6">How it behaves</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t7">Where it fits</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t8">Float (lever or bellows)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t9">Continuous discharge as condensate collects; largest air-handling capacity</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t10">Heat exchangers, dryers, unit heaters, steam mains</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t11">Inverted bucket</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t12">Intermittent discharge; the bucket holds the valve closed against live steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t13">Duties with water hammer risk, high back pressure, superheated steam</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t14">Thermodynamic disc</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t15">Cycles on the flash re-evaporation across the disc; compact and simple</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t16">Steam tracing lines, small loads, outdoor and vibration-heavy locations</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t17">Bimetallic</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t18">Opens on temperature, so the discharge temperature can be adjusted below saturation</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t19">Where sub-cooled condensate is wanted, or to reduce flash loss on tracing</td></tr></tbody></table>
+<h2 data-i18n="t20">Specification we build to</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t21">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t22">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t23">Size range</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t24">Pressure rating</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t25">PN1.6–4.0 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t26">Temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t27">Rated to 450 °C</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t28">Body material</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t29">WCB carbon steel; CF8 / CF8M stainless</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t30">Sealing</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t31">Stainless steel or cemented carbide</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t32">Ends</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t33">Flanged, threaded or welded, mating PN16–PN40 steam piping</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t34">Working principle</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t35">Float, inverted bucket, thermodynamic disc or bimetallic</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t36">Test</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t37">GB/T 12251, EN 26948 — operating, air venting, maximum back pressure and condensate discharge tests</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t38">Steam tightness</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t39">No live steam loss under normal operation</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t40">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t41">DN15–DN50 stock sizes turn over quickly; large or special pressure classes typically 15–30 days</td></tr></tbody></table>
+<h2 data-i18n="t42">Sizing: condensate load, then margin</h2>
+<p data-i18n="t43">Start from the condensate load the exchanger, coil or tracing line actually produces, then apply a safety factor for start-up — a cold plant dumps far more condensate than it does at running temperature. Size the trap on the differential pressure it will see, not on the line pressure: if the condensate return runs at 0.5 bar back pressure and the steam main is at 6 bar, the trap works against 5.5 bar, and its capacity drops accordingly. Inverted bucket traps tolerate high back pressure best; thermodynamic disc traps are the most sensitive to it.</p>
 
-<h2>Placement rules that decide whether it works</h2>
+<h2 data-i18n="t44">Placement rules that decide whether it works</h2>
 <ul>
-<li>At the outlet of every heat exchanger, dryer, coil and unit heater — as close to the equipment as practical.</li>
-<li>At low points and at the ends of steam mains, with a dirt pocket below the trap connection.</li>
-<li>At the end of each tracing line, not at the supply end.</li>
-<li>Never downstream of a control valve: the trap needs the pressure upstream of the valve to work against.</li>
-<li>On critical equipment, install duty and standby side by side with isolating valves, so maintenance does not stop production.</li>
-<li>Fit a strainer ahead of the trap; the disc and seat are the parts that debris destroys first.</li>
+<li data-i18n="t45">At the outlet of every heat exchanger, dryer, coil and unit heater — as close to the equipment as practical.</li>
+<li data-i18n="t46">At low points and at the ends of steam mains, with a dirt pocket below the trap connection.</li>
+<li data-i18n="t47">At the end of each tracing line, not at the supply end.</li>
+<li data-i18n="t48">Never downstream of a control valve: the trap needs the pressure upstream of the valve to work against.</li>
+<li data-i18n="t49">On critical equipment, install duty and standby side by side with isolating valves, so maintenance does not stop production.</li>
+<li data-i18n="t50">Fit a strainer ahead of the trap; the disc and seat are the parts that debris destroys first.</li>
 </ul>
 
-<h2>When the trap looks like the problem but is not</h2>
-<p>A trap blowing live steam usually means internal leakage — a worn disc or seat — or the wrong selection for the duty. A trap that stays cold usually has a blocked strainer, a closed isolation valve, or lost prime in an inverted bucket. Check temperature downstream and the sound of the cycle before changing the trap; the pattern points to which of the two it is.</p>
-<h3>Which steam trap type should I choose?</h3><p>Float traps for high-capacity heat exchangers, inverted bucket where water hammer or high back pressure is a concern, thermodynamic disc traps on small tracing lines, and bimetallic where the discharge temperature must be held below saturation.</p><h3>Where should a steam trap be installed?</h3><p>At the heat exchanger outlet, at low points on the steam main and at the end of tracing lines, always ahead of the condensate return and never downstream of a control valve.</p><h3>Why is my steam trap blowing live steam?</h3><p>Internal leakage from a worn disc or seat, or a trap selected for the wrong duty. Check the temperature downstream and the cycle pattern before replacing it.</p><h3>What is the lead time for steam traps?</h3><p>DN15–DN50 stock sizes turn over quickly; large sizes or special pressure classes typically take 15–30 days, confirmed on enquiry.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which steam trap type should I choose?","acceptedAnswer":{"@type":"Answer","text":"Float traps for high-capacity heat exchangers, inverted bucket where water hammer or high back pressure is a concern, thermodynamic disc traps on small tracing lines, and bimetallic where the discharge temperature must be held below saturation."}},{"@type":"Question","name":"Where should a steam trap be installed?","acceptedAnswer":{"@type":"Answer","text":"At the heat exchanger outlet, at low points on the steam main and at the end of tracing lines, always ahead of the condensate return and never downstream of a control valve."}},{"@type":"Question","name":"Why is my steam trap blowing live steam?","acceptedAnswer":{"@type":"Answer","text":"Internal leakage from a worn disc or seat, or a trap selected for the wrong duty. Check the temperature downstream and the cycle pattern before replacing it."}},{"@type":"Question","name":"What is the lead time for steam traps?","acceptedAnswer":{"@type":"Answer","text":"DN15\u2013DN50 stock sizes turn over quickly; large sizes or special pressure classes typically take 15\u201330 days, confirmed on enquiry."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a></p></div>
+<h2 data-i18n="t51">When the trap looks like the problem but is not</h2>
+<p data-i18n="t52">A trap blowing live steam usually means internal leakage — a worn disc or seat — or the wrong selection for the duty. A trap that stays cold usually has a blocked strainer, a closed isolation valve, or lost prime in an inverted bucket. Check temperature downstream and the sound of the cycle before changing the trap; the pattern points to which of the two it is.</p>
+<h3 data-i18n="t53">Which steam trap type should I choose?</h3><p data-i18n="t54">Float traps for high-capacity heat exchangers, inverted bucket where water hammer or high back pressure is a concern, thermodynamic disc traps on small tracing lines, and bimetallic where the discharge temperature must be held below saturation.</p><h3 data-i18n="t55">Where should a steam trap be installed?</h3><p data-i18n="t56">At the heat exchanger outlet, at low points on the steam main and at the end of tracing lines, always ahead of the condensate return and never downstream of a control valve.</p><h3 data-i18n="t57">Why is my steam trap blowing live steam?</h3><p data-i18n="t58">Internal leakage from a worn disc or seat, or a trap selected for the wrong duty. Check the temperature downstream and the cycle pattern before replacing it.</p><h3 data-i18n="t59">What is the lead time for steam traps?</h3><p data-i18n="t60">DN15–DN50 stock sizes turn over quickly; large sizes or special pressure classes typically take 15–30 days, confirmed on enquiry.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which steam trap type should I choose?","acceptedAnswer":{"@type":"Answer","text":"Float traps for high-capacity heat exchangers, inverted bucket where water hammer or high back pressure is a concern, thermodynamic disc traps on small tracing lines, and bimetallic where the discharge temperature must be held below saturation."}},{"@type":"Question","name":"Where should a steam trap be installed?","acceptedAnswer":{"@type":"Answer","text":"At the heat exchanger outlet, at low points on the steam main and at the end of tracing lines, always ahead of the condensate return and never downstream of a control valve."}},{"@type":"Question","name":"Why is my steam trap blowing live steam?","acceptedAnswer":{"@type":"Answer","text":"Internal leakage from a worn disc or seat, or a trap selected for the wrong duty. Check the temperature downstream and the cycle pattern before replacing it."}},{"@type":"Question","name":"What is the lead time for steam traps?","acceptedAnswer":{"@type":"Answer","text":"DN15\u2013DN50 stock sizes turn over quickly; large sizes or special pressure classes typically take 15\u201330 days, confirmed on enquiry."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t61">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Ask for a quotation</h2>
+      <h2 class="section-title" data-i18n="t62">Ask for a quotation</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Send size, pressure class, medium and quantity — we reply within 24 hours.</p>
+      <p class="section-subtitle" data-i18n="t63">Send size, pressure class, medium and quantity — we reply within 24 hours.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -89,19 +96,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t64">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t65">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Inquiry Details *</label>
+        <label for="qfMsg" data-i18n="t66">Inquiry Details *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t67">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -109,9 +116,191 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t68">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t69">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '疏水阀选型指南',
+  't2': '四种工作原理、真正决定选型的规则，以及让合格疏水阀看似故障的安装位置错误。',
+  't3': '四种工作原理几乎覆盖所有疏水阀工况，选型取决于凝结水到达疏水阀的方式，而不是价格。本页并列比较四种原理，给出我们使用的选型规则，并列出会让选型正确的疏水阀看似故障的安装位置错误。',
+  't4': '四种原理一览',
+  't5': '原理',
+  't6': '工作特性',
+  't7': '适用场合',
+  't8': '浮球式（杠杆或波纹管）',
+  't9': '凝结水聚集即连续排放；排空气能力最大',
+  't10': '换热器、干燥机、暖风机、蒸汽干管',
+  't11': '倒吊桶式',
+  't12': '间歇排放；吊桶在活蒸汽作用下保持阀门关闭',
+  't13': '有水锤风险、背压高、过热蒸汽的工况',
+  't14': '热动力圆盘式',
+  't15': '靠圆盘两侧的二次闪蒸循环动作；结构紧凑、简单',
+  't16': '蒸汽伴热管线、小负荷、室外及振动较大的场所',
+  't17': '双金属片式',
+  't18': '按温度开启，排放温度可调至饱和温度以下',
+  't19': '需要过冷凝结水的场合，或用于减少伴热闪蒸损失',
+  't20': '制造参数',
+  't21': '参数',
+  't22': '数值',
+  't23': '口径范围',
+  't24': '公称压力',
+  't25': 'PN1.6–4.0 MPa',
+  't26': '温度',
+  't27': '额定至 450 °C',
+  't28': '阀体材质',
+  't29': 'WCB 碳钢；CF8 / CF8M 不锈钢',
+  't30': '密封',
+  't31': '不锈钢或硬质合金',
+  't32': '端部连接',
+  't33': '法兰、螺纹或焊接，与 PN16–PN40 蒸汽管道配套',
+  't34': '工作原理',
+  't35': '浮球式、倒吊桶式、热动力圆盘式或双金属片式',
+  't36': '试验',
+  't37': 'GB/T 12251、EN 26948——动作、排空气、最大背压与凝结水排量试验',
+  't38': '蒸汽密封',
+  't39': '正常运行时不损失活蒸汽',
+  't40': '交期',
+  't41': 'DN15–DN50 常规口径现货周转快；大口径或特殊压力等级通常 15–30 天',
+  't42': '选型计算：先定凝结水负荷，再留裕量',
+  't43': '先以换热器、盘管或伴热管线实际产生的凝结水负荷为起点，再为启动工况取安全系数——冷态开车时的凝结水量远高于运行温度下的排放量。应按疏水阀实际承受的压差选型，而不是按管线压力：若凝结水回水背压为 0.5 bar、蒸汽干管为 6 bar，疏水阀实际工作在 5.5 bar 压差下，排量也相应下降。倒吊桶式疏水阀耐背压能力最好；热动力圆盘式对背压最敏感。',
+  't44': '决定能否正常工作的安装位置规则',
+  't45': '每台换热器、干燥机、盘管与暖风机的出口——尽可能靠近设备。',
+  't46': '蒸汽干管的低点与末端，疏水阀接口下方设沉污袋。',
+  't47': '每条伴热管线的末端，而不是供汽端。',
+  't48': '绝不可装在控制阀下游：疏水阀需要控制阀上游的压力才能工作。',
+  't49': '关键设备上，工作与备用疏水阀并排安装并各配切断阀，使检修不影响生产。',
+  't50': '疏水阀前装过滤器；圆盘与阀座是最先被杂质损坏的零件。',
+  't51': '疏水阀看似故障、实际并非故障的情况',
+  't52': '疏水阀冒活蒸汽通常是内漏——圆盘或阀座磨损——或选型与工况不符。疏水阀始终不热，则多为过滤器堵塞、切断阀未开，或倒吊桶失去水封。更换疏水阀前先测下游温度并听动作声响，据此判断属于哪一种。',
+  't53': '应选择哪种类型的疏水阀？',
+  't54': '大排量换热器用浮球式；存在水锤或高背压顾虑时用倒吊桶式；小型伴热管线用热动力圆盘式；排放温度须保持在饱和温度以下时用双金属片式。',
+  't55': '疏水阀应安装在什么位置？',
+  't56': '换热器出口、蒸汽干管低点及伴热管线末端，始终位于凝结水回水之前，绝不可装在控制阀下游。',
+  't57': '疏水阀为什么冒活蒸汽？',
+  't58': '圆盘或阀座磨损造成内漏，或疏水阀选型与工况不符。更换前先测下游温度并观察动作规律。',
+  't59': '疏水阀的交期是多久？',
+  't60': 'DN15–DN50 常规口径现货周转快；大口径或特殊压力等级通常需 15–30 天，以询价确认为准。',
+  't61': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网选择</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a>',
+  't62': '询价',
+  't63': '请提供口径、压力等级、介质与数量——我们将在 24 小时内回复。',
+  't64': '您的姓名 *',
+  't65': '邮箱 *',
+  't66': '询价详情 *',
+  't67': '提交询价',
+  't68': '深圳市朗拓阀门有限公司——面向全球客户的工业阀门供应链伙伴。',
+  't69': '邮箱：<a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp：<a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="steam-trap.html">疏水阀</a> <span>&#8250;</span> <span>疏水阀选型指南</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav3': '博客',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'Steam Trap Selection Guide',
+  't2': 'Four working principles, the sizing rule that matters, and the placement errors that make a good trap look faulty.',
+  't3': 'Four working principles cover almost every steam trap duty, and the choice is decided by how the condensate arrives at the trap, not by price. This page sets the four principles side by side, gives the sizing rule we use, and lists the placement mistakes that make a correctly sized trap look faulty.',
+  't4': 'The four principles at a glance',
+  't5': 'Principle',
+  't6': 'How it behaves',
+  't7': 'Where it fits',
+  't8': 'Float (lever or bellows)',
+  't9': 'Continuous discharge as condensate collects; largest air-handling capacity',
+  't10': 'Heat exchangers, dryers, unit heaters, steam mains',
+  't11': 'Inverted bucket',
+  't12': 'Intermittent discharge; the bucket holds the valve closed against live steam',
+  't13': 'Duties with water hammer risk, high back pressure, superheated steam',
+  't14': 'Thermodynamic disc',
+  't15': 'Cycles on the flash re-evaporation across the disc; compact and simple',
+  't16': 'Steam tracing lines, small loads, outdoor and vibration-heavy locations',
+  't17': 'Bimetallic',
+  't18': 'Opens on temperature, so the discharge temperature can be adjusted below saturation',
+  't19': 'Where sub-cooled condensate is wanted, or to reduce flash loss on tracing',
+  't20': 'Specification we build to',
+  't21': 'Parameter',
+  't22': 'Value',
+  't23': 'Size range',
+  't24': 'Pressure rating',
+  't25': 'PN1.6–4.0 MPa',
+  't26': 'Temperature',
+  't27': 'Rated to 450 °C',
+  't28': 'Body material',
+  't29': 'WCB carbon steel; CF8 / CF8M stainless',
+  't30': 'Sealing',
+  't31': 'Stainless steel or cemented carbide',
+  't32': 'Ends',
+  't33': 'Flanged, threaded or welded, mating PN16–PN40 steam piping',
+  't34': 'Working principle',
+  't35': 'Float, inverted bucket, thermodynamic disc or bimetallic',
+  't36': 'Test',
+  't37': 'GB/T 12251, EN 26948 — operating, air venting, maximum back pressure and condensate discharge tests',
+  't38': 'Steam tightness',
+  't39': 'No live steam loss under normal operation',
+  't40': 'Lead time',
+  't41': 'DN15–DN50 stock sizes turn over quickly; large or special pressure classes typically 15–30 days',
+  't42': 'Sizing: condensate load, then margin',
+  't43': 'Start from the condensate load the exchanger, coil or tracing line actually produces, then apply a safety factor for start-up — a cold plant dumps far more condensate than it does at running temperature. Size the trap on the differential pressure it will see, not on the line pressure: if the condensate return runs at 0.5 bar back pressure and the steam main is at 6 bar, the trap works against 5.5 bar, and its capacity drops accordingly. Inverted bucket traps tolerate high back pressure best; thermodynamic disc traps are the most sensitive to it.',
+  't44': 'Placement rules that decide whether it works',
+  't45': 'At the outlet of every heat exchanger, dryer, coil and unit heater — as close to the equipment as practical.',
+  't46': 'At low points and at the ends of steam mains, with a dirt pocket below the trap connection.',
+  't47': 'At the end of each tracing line, not at the supply end.',
+  't48': 'Never downstream of a control valve: the trap needs the pressure upstream of the valve to work against.',
+  't49': 'On critical equipment, install duty and standby side by side with isolating valves, so maintenance does not stop production.',
+  't50': 'Fit a strainer ahead of the trap; the disc and seat are the parts that debris destroys first.',
+  't51': 'When the trap looks like the problem but is not',
+  't52': 'A trap blowing live steam usually means internal leakage — a worn disc or seat — or the wrong selection for the duty. A trap that stays cold usually has a blocked strainer, a closed isolation valve, or lost prime in an inverted bucket. Check temperature downstream and the sound of the cycle before changing the trap; the pattern points to which of the two it is.',
+  't53': 'Which steam trap type should I choose?',
+  't54': 'Float traps for high-capacity heat exchangers, inverted bucket where water hammer or high back pressure is a concern, thermodynamic disc traps on small tracing lines, and bimetallic where the discharge temperature must be held below saturation.',
+  't55': 'Where should a steam trap be installed?',
+  't56': 'At the heat exchanger outlet, at low points on the steam main and at the end of tracing lines, always ahead of the condensate return and never downstream of a control valve.',
+  't57': 'Why is my steam trap blowing live steam?',
+  't58': 'Internal leakage from a worn disc or seat, or a trap selected for the wrong duty. Check the temperature downstream and the cycle pattern before replacing it.',
+  't59': 'What is the lead time for steam traps?',
+  't60': 'DN15–DN50 stock sizes turn over quickly; large sizes or special pressure classes typically take 15–30 days, confirmed on enquiry.',
+  't61': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a>',
+  't62': 'Ask for a quotation',
+  't63': 'Send size, pressure class, medium and quantity — we reply within 24 hours.',
+  't64': 'Your Name *',
+  't65': 'Email *',
+  't66': 'Inquiry Details *',
+  't67': 'Send Inquiry',
+  't68': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't69': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="steam-trap.html">Steam Trap</a> <span>&#8250;</span> <span>Steam trap selection</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav3': 'Blog',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>

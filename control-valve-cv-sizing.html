@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/control-valve-cv-sizing.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/control-valve-cv-sizing.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/control-valve-cv-sizing.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/control-valve-cv-sizing.html?lang=zh">
 <meta property="og:title" content="Control Valve Cv Sizing and Selection | Langtuo Valve">
 <meta property="og:description" content="How to size a control valve: required Cv, pressure-drop budget, 60–80% travel band, valve authority, gas and steam limits, with a worked example.">
 <meta property="og:type" content="article">
@@ -28,70 +29,76 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
       <a href="technical-reference.html">Technical Reference</a>
-      <a href="cv-calculator.html">Cv Calculator</a>
+      <a href="cv-calculator.html">Cv Calculator</a data-i18n="nav4">
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="control-valve.html">Control Valve</a> <span>&#8250;</span> <span>Control valve Cv sizing</span></div>
-    <h1 class="section-title">Control Valve Cv Sizing</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">From the duty to a body size in four steps — with the margin, travel band and authority checks that decide whether the loop behaves.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="control-valve.html">Control Valve</a> <span>&#8250;</span> <span>Control valve Cv sizing</span></div>
+    <h1 class="section-title" data-i18n="t1">Control Valve Cv Sizing</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">From the duty to a body size in four steps — with the margin, travel band and authority checks that decide whether the loop behaves.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>Sizing a control valve is not the same as sizing an isolation valve. An isolation valve is chosen to pass the design flow; a control valve has to <em>modulate</em> it, so the size is set by where the plug sits at normal flow, not by whether the bore is big enough. This page walks the four steps we use, then lists the checks that catch most selection errors before the valve reaches site.</p>
+<p data-i18n="t3">Sizing a control valve is not the same as sizing an isolation valve. An isolation valve is chosen to pass the design flow; a control valve has to <em>modulate</em> it, so the size is set by where the plug sits at normal flow, not by whether the bore is big enough. This page walks the four steps we use, then lists the checks that catch most selection errors before the valve reaches site.</p>
 
-<h2>Step 1 — Required Cv from the duty</h2>
-<p>For liquid service start with the flow coefficient the duty demands:</p>
+<h2 data-i18n="t4">Step 1 — Required Cv from the duty</h2>
+<p data-i18n="t5">For liquid service start with the flow coefficient the duty demands:</p>
 <p style="padding:12px 16px;background:#f4f8ff;border-left:3px solid #1e6fd9;font-family:ui-monospace,monospace;">Cv = Q × √(SG / ΔP)　　　　Kv = Cv × 0.865</p>
-<p>Keep Q and ΔP in one unit system: metric gives Kv directly with Q in m³/h and ΔP in bar, multiply by 1.156 for Cv; US units give Cv directly with Q in gpm and ΔP in psi. The ΔP is the drop you <em>allow across the valve</em>, not the pump head. If the flow range varies — start-up, turndown, batch emptying — size on the maximum and check the minimum against the valve's rangeability.</p>
+<p data-i18n="t6">Keep Q and ΔP in one unit system: metric gives Kv directly with Q in m³/h and ΔP in bar, multiply by 1.156 for Cv; US units give Cv directly with Q in gpm and ΔP in psi. The ΔP is the drop you <em>allow across the valve</em>, not the pump head. If the flow range varies — start-up, turndown, batch emptying — size on the maximum and check the minimum against the valve's rangeability.</p>
 
-<h2>Step 2 — Choose the drop you are willing to spend</h2>
-<p>The pressure drop across a control valve is a budget: too little and the valve has no authority over the loop, too much and you pay for pump head and risk cavitation. A practical starting point for control duty is 20–50 % of the circuit's total dynamic drop. Valve authority is the share of that circuit drop the valve itself takes; below roughly 0.3 the loop tends to hunt, because the valve is no longer the dominant resistance.</p>
+<h2 data-i18n="t7">Step 2 — Choose the drop you are willing to spend</h2>
+<p data-i18n="t8">The pressure drop across a control valve is a budget: too little and the valve has no authority over the loop, too much and you pay for pump head and risk cavitation. A practical starting point for control duty is 20–50 % of the circuit's total dynamic drop. Valve authority is the share of that circuit drop the valve itself takes; below roughly 0.3 the loop tends to hunt, because the valve is no longer the dominant resistance.</p>
 
-<h2>Step 3 — Convert required Cv into a body size</h2>
-<p>Divide the required Cv by about 0.7 and pick the body size whose catalogue rated Cv is just above that figure. The division is deliberate: at maximum flow the plug then sits near 70 % travel, with room to open further if the plant runs above design, and enough travel left at the bottom for turndown. Taking the smallest body that physically passes the flow is the most common sizing error — the plug then runs at 95 % travel, the loop has no margin and the actuator is fighting the seat.</p>
+<h2 data-i18n="t9">Step 3 — Convert required Cv into a body size</h2>
+<p data-i18n="t10">Divide the required Cv by about 0.7 and pick the body size whose catalogue rated Cv is just above that figure. The division is deliberate: at maximum flow the plug then sits near 70 % travel, with room to open further if the plant runs above design, and enough travel left at the bottom for turndown. Taking the smallest body that physically passes the flow is the most common sizing error — the plug then runs at 95 % travel, the loop has no margin and the actuator is fighting the seat.</p>
 
-<h2>Step 4 — Check the travel band and the characteristic</h2>
-<p>Normal flow should land in the 60–80 % open band. Below that the valve is oversized and control is coarse; above it there is no room to respond. For temperature, pressure and most flow loops an equal-percentage characteristic keeps the loop gain reasonably constant as load falls; a linear characteristic suits level control and duties where the pressure drop is nearly fixed. A smart positioner is what makes the band usable — it holds the plug where the 4–20 mA signal puts it, and the IEC 60534-4 test on rated travel, hysteresis and dead band is what tells you it will.</p>
+<h2 data-i18n="t11">Step 4 — Check the travel band and the characteristic</h2>
+<p data-i18n="t12">Normal flow should land in the 60–80 % open band. Below that the valve is oversized and control is coarse; above it there is no room to respond. For temperature, pressure and most flow loops an equal-percentage characteristic keeps the loop gain reasonably constant as load falls; a linear characteristic suits level control and duties where the pressure drop is nearly fixed. A smart positioner is what makes the band usable — it holds the plug where the 4–20 mA signal puts it, and the IEC 60534-4 test on rated travel, hysteresis and dead band is what tells you it will.</p>
 
-<h2>Worked example (numbers for illustration)</h2>
-<p>20 m³/h of water, SG 1.0, with 1.5 bar allowed across the valve:</p>
+<h2 data-i18n="t13">Worked example (numbers for illustration)</h2>
+<p data-i18n="t14">20 m³/h of water, SG 1.0, with 1.5 bar allowed across the valve:</p>
 <ul>
 <li>Kv = 20 / √1.5 = 16.3</li>
 <li>Cv = 16.3 × 1.156 = 18.8</li>
-<li>Rated Cv to look for = 18.8 / 0.7 = 27</li>
-<li>Pick the body size whose catalogue Cv is just above 27, then confirm that the minimum flow you need still sits above about 20 % travel.</li>
+<li data-i18n="t15">Rated Cv to look for = 18.8 / 0.7 = 27</li>
+<li data-i18n="t16">Pick the body size whose catalogue Cv is just above 27, then confirm that the minimum flow you need still sits above about 20 % travel.</li>
 </ul>
-<p>Send us the duty and we will run the same calculation against the trim actually available at that size, rather than against a generic table.</p>
+<p data-i18n="t17">Send us the duty and we will run the same calculation against the trim actually available at that size, rather than against a generic table.</p>
 
-<h2>Gas and steam are different equations</h2>
-<p>The liquid formula above will undersize a gas or steam valve, because the flow can become choked: once the pressure ratio across the seat passes the critical value, further downstream pressure has no effect and the capacity is fixed. Gas sizing uses absolute pressures, a specific-gravity and compressibility factor and an expansion-factor correction; steam adds superheat and critical-flow checks. Do not carry a liquid Cv across to a steam duty. The <a href="cv-calculator.html">Cv calculator</a> on this site covers the liquid case; gas and steam sizing should be confirmed with the manufacturer using the actual fluid data.</p>
+<h2 data-i18n="t18">Gas and steam are different equations</h2>
+<p data-i18n="t19">The liquid formula above will undersize a gas or steam valve, because the flow can become choked: once the pressure ratio across the seat passes the critical value, further downstream pressure has no effect and the capacity is fixed. Gas sizing uses absolute pressures, a specific-gravity and compressibility factor and an expansion-factor correction; steam adds superheat and critical-flow checks. Do not carry a liquid Cv across to a steam duty. The <a href="cv-calculator.html">Cv calculator</a> on this site covers the liquid case; gas and steam sizing should be confirmed with the manufacturer using the actual fluid data.</p>
 
-<h2>Flashing and cavitation</h2>
-<p>Cavitation begins when the vena contracta pressure falls below the vapour pressure and the bubbles collapse downstream; flashing is the same condition but the outlet pressure stays below vapour pressure, so the fluid remains two-phase. Both are decided by ΔP and by the trim, not by the body size. Where the margin is thin, specify a hardened trim and a body that can take the velocity, and consider an angle body so the jet does not impinge on the seat.</p>
+<h2 data-i18n="t20">Flashing and cavitation</h2>
+<p data-i18n="t21">Cavitation begins when the vena contracta pressure falls below the vapour pressure and the bubbles collapse downstream; flashing is the same condition but the outlet pressure stays below vapour pressure, so the fluid remains two-phase. Both are decided by ΔP and by the trim, not by the body size. Where the margin is thin, specify a hardened trim and a body that can take the velocity, and consider an angle body so the jet does not impinge on the seat.</p>
 
-<h2>Specification we build to</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Size range</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Pressure rating</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.0–1.6 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Medium temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">To suit the FDA-grade seal set (silicone / EPDM)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Body</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">CF8M / 316L investment cast, internal surfaces polished to Ra ≤ 0.8 μm, no dead legs</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Seals</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">FDA-compliant silicone or EPDM</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">End fitting</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Clamp / welded / threaded (3A, SMS, DIN)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Actuator</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Pneumatic, double-acting or spring-return, air supply 0.4–0.7 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Accessories</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Smart positioner for 4–20 mA proportional control; solenoid valve for on/off duty</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Test items</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">GB/T 4213, IEC 60534-4 — rated travel, leakage, hysteresis and dead band</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Leakage</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Class IV–VI to IEC 60534-4 / GB/T 17213.4: Class VI bubble-tight with a soft seat, Class IV with a metal seat</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN50 stock sizes turn over quickly; positioner-equipped builds typically 15–30 days</td></tr></tbody></table>
-<h2>What to send with the enquiry</h2>
-<p>Fluid and state, minimum, normal and maximum flow, inlet and outlet pressure (or the allowable drop), temperature, line size and connection standard, body and seal requirements, the control signal and the fail position on air loss. With those we return a Cv-matched size, the actuator and positioner selection, and the test report that goes with the valve.</p>
-<h3>How do I calculate the Cv required for a control valve?</h3><p>For liquids, Cv = Q × √(SG / ΔP), with Q in US gpm and ΔP in psi; the metric form gives Kv with Q in m³/h and ΔP in bar. Use the pressure drop allowed across the valve, not the pump head, and size on the maximum flow of the range.</p><h3>Which Cv should I choose — the required Cv or a bigger one?</h3><p>Divide the required Cv by about 0.7 and pick the body whose rated Cv is just above that, so the plug runs near 70 % travel at maximum flow. A much larger valve runs at high travel with no margin and controls poorly.</p><h3>Can I use the liquid Cv formula for steam or gas?</h3><p>No. Gas and steam can choke, so they need different equations with absolute pressures, an expansion factor and critical-flow checks. The liquid formula will undersize the valve and the final figure should come from the manufacturer with the actual fluid data.</p><h3>What is valve authority and why does it matter?</h3><p>Authority is the share of the circuit's total dynamic pressure drop taken by the valve. Below roughly 0.3 the valve no longer dominates the loop and control becomes unstable, however good the valve is.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the Cv required for a control valve?","acceptedAnswer":{"@type":"Answer","text":"For liquids, Cv = Q \u00d7 \u221a(SG / \u0394P), with Q in US gpm and \u0394P in psi; the metric form gives Kv with Q in m\u00b3/h and \u0394P in bar. Use the pressure drop allowed across the valve, not the pump head, and size on the maximum flow of the range."}},{"@type":"Question","name":"Which Cv should I choose \u2014 the required Cv or a bigger one?","acceptedAnswer":{"@type":"Answer","text":"Divide the required Cv by about 0.7 and pick the body whose rated Cv is just above that, so the plug runs near 70 % travel at maximum flow. A much larger valve runs at high travel with no margin and controls poorly."}},{"@type":"Question","name":"Can I use the liquid Cv formula for steam or gas?","acceptedAnswer":{"@type":"Answer","text":"No. Gas and steam can choke, so they need different equations with absolute pressures, an expansion factor and critical-flow checks. The liquid formula will undersize the valve and the final figure should come from the manufacturer with the actual fluid data."}},{"@type":"Question","name":"What is valve authority and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Authority is the share of the circuit's total dynamic pressure drop taken by the valve. Below roughly 0.3 the valve no longer dominates the loop and control becomes unstable, however good the valve is."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a></p></div>
+<h2 data-i18n="t22">Specification we build to</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t23">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t24">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t25">Size range</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t26">Pressure rating</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t27">PN1.0–1.6 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t28">Medium temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t29">To suit the FDA-grade seal set (silicone / EPDM)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t30">Body</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t31">CF8M / 316L investment cast, internal surfaces polished to Ra ≤ 0.8 μm, no dead legs</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t32">Seals</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t33">FDA-compliant silicone or EPDM</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t34">End fitting</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t35">Clamp / welded / threaded (3A, SMS, DIN)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t36">Actuator</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t37">Pneumatic, double-acting or spring-return, air supply 0.4–0.7 MPa</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t38">Accessories</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t39">Smart positioner for 4–20 mA proportional control; solenoid valve for on/off duty</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t40">Test items</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t41">GB/T 4213, IEC 60534-4 — rated travel, leakage, hysteresis and dead band</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t42">Leakage</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t43">Class IV–VI to IEC 60534-4 / GB/T 17213.4: Class VI bubble-tight with a soft seat, Class IV with a metal seat</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:34%;" data-i18n="t44">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t45">DN15–DN50 stock sizes turn over quickly; positioner-equipped builds typically 15–30 days</td></tr></tbody></table>
+<h2 data-i18n="t46">What to send with the enquiry</h2>
+<p data-i18n="t47">Fluid and state, minimum, normal and maximum flow, inlet and outlet pressure (or the allowable drop), temperature, line size and connection standard, body and seal requirements, the control signal and the fail position on air loss. With those we return a Cv-matched size, the actuator and positioner selection, and the test report that goes with the valve.</p>
+<h3 data-i18n="t48">How do I calculate the Cv required for a control valve?</h3><p data-i18n="t49">For liquids, Cv = Q × √(SG / ΔP), with Q in US gpm and ΔP in psi; the metric form gives Kv with Q in m³/h and ΔP in bar. Use the pressure drop allowed across the valve, not the pump head, and size on the maximum flow of the range.</p><h3 data-i18n="t50">Which Cv should I choose — the required Cv or a bigger one?</h3><p data-i18n="t51">Divide the required Cv by about 0.7 and pick the body whose rated Cv is just above that, so the plug runs near 70 % travel at maximum flow. A much larger valve runs at high travel with no margin and controls poorly.</p><h3 data-i18n="t52">Can I use the liquid Cv formula for steam or gas?</h3><p data-i18n="t53">No. Gas and steam can choke, so they need different equations with absolute pressures, an expansion factor and critical-flow checks. The liquid formula will undersize the valve and the final figure should come from the manufacturer with the actual fluid data.</p><h3 data-i18n="t54">What is valve authority and why does it matter?</h3><p data-i18n="t55">Authority is the share of the circuit's total dynamic pressure drop taken by the valve. Below roughly 0.3 the valve no longer dominates the loop and control becomes unstable, however good the valve is.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the Cv required for a control valve?","acceptedAnswer":{"@type":"Answer","text":"For liquids, Cv = Q \u00d7 \u221a(SG / \u0394P), with Q in US gpm and \u0394P in psi; the metric form gives Kv with Q in m\u00b3/h and \u0394P in bar. Use the pressure drop allowed across the valve, not the pump head, and size on the maximum flow of the range."}},{"@type":"Question","name":"Which Cv should I choose \u2014 the required Cv or a bigger one?","acceptedAnswer":{"@type":"Answer","text":"Divide the required Cv by about 0.7 and pick the body whose rated Cv is just above that, so the plug runs near 70 % travel at maximum flow. A much larger valve runs at high travel with no margin and controls poorly."}},{"@type":"Question","name":"Can I use the liquid Cv formula for steam or gas?","acceptedAnswer":{"@type":"Answer","text":"No. Gas and steam can choke, so they need different equations with absolute pressures, an expansion factor and critical-flow checks. The liquid formula will undersize the valve and the final figure should come from the manufacturer with the actual fluid data."}},{"@type":"Question","name":"What is valve authority and why does it matter?","acceptedAnswer":{"@type":"Answer","text":"Authority is the share of the circuit's total dynamic pressure drop taken by the valve. Below roughly 0.3 the valve no longer dominates the loop and control becomes unstable, however good the valve is."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t56">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Have the duty checked?</h2>
+      <h2 class="section-title" data-i18n="t57">Have the duty checked?</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Send flow range, pressures, temperature and line size — we come back with a Cv-matched size and the actuator selection.</p>
+      <p class="section-subtitle" data-i18n="t58">Send flow range, pressures, temperature and line size — we come back with a Cv-matched size and the actuator selection.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -104,19 +111,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t59">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t60">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Duty details *</label>
+        <label for="qfMsg" data-i18n="t61">Duty details *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t62">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -124,9 +131,179 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t63">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t64">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '控制阀 Cv 选型计算',
+  't2': '四步完成从工况到阀体口径的选型——附决定回路是否稳定的裕量、行程带与阀权度校核。',
+  't3': '控制阀选型与切断阀选型不同。切断阀只需能通过设计流量；控制阀必须对流量进行<em>调节</em>，因此口径取决于正常流量下阀芯所处的位置，而不是通道是否足够大。本页给出我们使用的四个步骤，随后列出在阀门到货前就能发现多数选型错误的校核项。',
+  't4': '第 1 步——按工况求所需 Cv',
+  't5': '液体工况先求工况所需的流量系数：',
+  't6': 'Q 与 ΔP 须使用同一单位体系：公制下 Q 用 m³/h、ΔP 用 bar 直接得到 Kv，乘 1.156 得 Cv；美制下 Q 用 gpm、ΔP 用 psi 直接得到 Cv。ΔP 是<em>允许在阀上消耗的</em>压降，不是泵扬程。若流量范围有变化——启动、调节比、间歇排空——应按最大值选型，再用最小值校核阀门的可调比。',
+  't7': '第 2 步——确定可接受的压降',
+  't8': '控制阀上的压降是一项预算：过小则阀门对回路没有控制权，过大则要付出泵扬程代价并有空化风险。调节工况的实用起点是回路总动态压降的 20–50 %。阀权度是阀门自身所占该回路压降的比例；低于约 0.3 时回路容易振荡，因为阀门已不再主导阻力。',
+  't9': '第 3 步——由所需 Cv 换算阀体口径',
+  't10': '把所需 Cv 除以约 0.7，选取样本额定 Cv 略高于该值的阀体口径。这一除法是有意为之：最大流量时阀芯约处于 70 % 行程，装置超设计负荷时仍有开大余地，下方也留出足够行程满足调节比。只按能通过流量的最小阀体选型，是最常见的选型错误——此时阀芯在 95 % 行程运行，回路没有裕量，执行器一直顶着阀座。',
+  't11': '第 4 步——校核行程带与流量特性',
+  't12': '正常流量应落在 60–80 % 开度区间。低于该区间说明阀门选大了，控制粗糙；高于该区间则没有可调余量。温度、压力及多数流量回路采用等百分比特性，可在负荷下降时使回路增益基本恒定；线性特性适用于液位控制以及压降基本固定的工况。智能定位器是使该行程带可用的关键——它把阀芯稳定保持在 4–20 mA 信号对应的位置，而按 IEC 60534-4 对额定行程、回差与死区的测试结果，则说明它能否做到。',
+  't13': '算例（数值仅作示例）',
+  't14': '20 m³/h 水，SG 1.0，阀上允许压降 1.5 bar：',
+  't15': '应取额定 Cv = 18.8 / 0.7 = 27',
+  't16': '选取样本 Cv 略高于 27 的阀体口径，再确认所需最小流量仍处于约 20 % 行程以上。',
+  't17': '把工况发给我们，我们会按该口径实际可供的内件重算，而不是套用通用表格。',
+  't18': '气体与蒸汽使用不同公式',
+  't19': '上面的液体公式用于气体或蒸汽阀会选得偏小，因为流动可能达到阻塞：一旦阀座两侧压比超过临界值，继续降低下游压力不再起作用，排量被固定。气体选型使用绝对压力、比重与压缩系数以及膨胀系数修正；蒸汽还要加上过热度和临界流校核。不要把液体工况的 Cv 直接套用到蒸汽工况。本站的 <a href="cv-calculator.html">Cv 计算器</a> 仅覆盖液体工况；气体与蒸汽选型应提供实际流体数据，由制造厂确认。',
+  't20': '闪蒸与空化',
+  't21': '当缩流断面处压力低于汽化压力、气泡在下游溃灭时，空化开始；闪蒸是同样的条件，但出口压力仍低于汽化压力，流体保持两相。二者由 ΔP 与内件决定，而不是由阀体口径决定。裕量不足时，应指定硬化内件与能承受该流速的阀体，并可考虑角式阀体，使射流不直接冲击阀座。',
+  't22': '制造参数',
+  't23': '参数',
+  't24': '数值',
+  't25': '口径范围',
+  't26': '公称压力',
+  't27': 'PN1.0–1.6 MPa',
+  't28': '介质温度',
+  't29': '与 FDA 级密封件（硅胶 / EPDM）相匹配',
+  't30': '阀体',
+  't31': 'CF8M / 316L 精密铸造，内表面抛光至 Ra ≤ 0.8 μm，无死角',
+  't32': '密封件',
+  't33': '符合 FDA 要求的硅胶或 EPDM',
+  't34': '端部连接',
+  't35': '卡箍 / 焊接 / 螺纹（3A、SMS、DIN）',
+  't36': '执行器',
+  't37': '气动，双作用或弹簧复位，气源 0.4–0.7 MPa',
+  't38': '附件',
+  't39': '4–20 mA 比例控制用智能定位器；开关工况用电磁阀',
+  't40': '试验项目',
+  't41': 'GB/T 4213、IEC 60534-4——额定行程、泄漏量、回差与死区',
+  't42': '泄漏',
+  't43': '按 IEC 60534-4 / GB/T 17213.4 为 Class IV–VI：软密封 Class VI 气泡级密封，金属密封 Class IV',
+  't44': '交期',
+  't45': 'DN15–DN50 常规口径现货周转快；配定位器产品通常 15–30 天',
+  't46': '询价需提供的信息',
+  't47': '流体种类与状态、最小/正常/最大流量、进出口压力（或允许压降）、温度、管道口径与连接标准、阀体与密封要求、控制信号以及失气时的故障位置。齐备后我们回复按 Cv 匹配的口径、执行器与定位器选型，以及随机提供的试验报告。',
+  't48': '如何计算控制阀所需 Cv？',
+  't49': '液体：Cv = Q × √(SG / ΔP)，Q 用 US gpm、ΔP 用 psi；公制形式给出 Kv，Q 用 m³/h、ΔP 用 bar。应使用阀上允许压降而非泵扬程，并按流量范围的最大值选型。',
+  't50': '应选所需 Cv 还是更大的 Cv？',
+  't51': '把所需 Cv 除以约 0.7，选取额定 Cv 略高于该值的阀体，使阀芯在最大流量时处于约 70 % 行程。明显偏大的阀门在高行程运行且无裕量，控制品质差。',
+  't52': '液体 Cv 公式能用于蒸汽或气体吗？',
+  't53': '不可以。气体与蒸汽会发生阻塞，需要采用含绝对压力、膨胀系数与临界流校核的不同公式。液体公式会把阀门选小，最终数值应由制造厂结合实际流体数据给出。',
+  't54': '什么是阀权度，为什么重要？',
+  't55': '阀权度是阀门所占回路总动态压降的比例。低于约 0.3 时，阀门不再主导回路，无论阀门本身多好，控制都会不稳定。',
+  't56': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网选择</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">疏水阀选型</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 闸阀</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">螺纹 NPT/BSPT 球阀</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">旋启式与升降式止回阀</a>',
+  't57': '需要校核工况吗？',
+  't58': '请提供流量范围、压力、温度与管道口径——我们回复按 Cv 匹配的口径与执行器选型。',
+  't59': '您的姓名 *',
+  't60': '邮箱 *',
+  't61': '工况详情 *',
+  't62': '提交询价',
+  't63': '深圳市朗拓阀门有限公司——面向全球客户的工业阀门供应链伙伴。',
+  't64': '邮箱：<a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp：<a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="control-valve.html">控制阀</a> <span>&#8250;</span> <span>控制阀 Cv 选型计算</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'Control Valve Cv Sizing',
+  't2': 'From the duty to a body size in four steps — with the margin, travel band and authority checks that decide whether the loop behaves.',
+  't3': 'Sizing a control valve is not the same as sizing an isolation valve. An isolation valve is chosen to pass the design flow; a control valve has to <em>modulate</em> it, so the size is set by where the plug sits at normal flow, not by whether the bore is big enough. This page walks the four steps we use, then lists the checks that catch most selection errors before the valve reaches site.',
+  't4': 'Step 1 — Required Cv from the duty',
+  't5': 'For liquid service start with the flow coefficient the duty demands:',
+  't6': 'Keep Q and ΔP in one unit system: metric gives Kv directly with Q in m³/h and ΔP in bar, multiply by 1.156 for Cv; US units give Cv directly with Q in gpm and ΔP in psi. The ΔP is the drop you <em>allow across the valve</em>, not the pump head. If the flow range varies — start-up, turndown, batch emptying — size on the maximum and check the minimum against the valve\'s rangeability.',
+  't7': 'Step 2 — Choose the drop you are willing to spend',
+  't8': 'The pressure drop across a control valve is a budget: too little and the valve has no authority over the loop, too much and you pay for pump head and risk cavitation. A practical starting point for control duty is 20–50 % of the circuit\'s total dynamic drop. Valve authority is the share of that circuit drop the valve itself takes; below roughly 0.3 the loop tends to hunt, because the valve is no longer the dominant resistance.',
+  't9': 'Step 3 — Convert required Cv into a body size',
+  't10': 'Divide the required Cv by about 0.7 and pick the body size whose catalogue rated Cv is just above that figure. The division is deliberate: at maximum flow the plug then sits near 70 % travel, with room to open further if the plant runs above design, and enough travel left at the bottom for turndown. Taking the smallest body that physically passes the flow is the most common sizing error — the plug then runs at 95 % travel, the loop has no margin and the actuator is fighting the seat.',
+  't11': 'Step 4 — Check the travel band and the characteristic',
+  't12': 'Normal flow should land in the 60–80 % open band. Below that the valve is oversized and control is coarse; above it there is no room to respond. For temperature, pressure and most flow loops an equal-percentage characteristic keeps the loop gain reasonably constant as load falls; a linear characteristic suits level control and duties where the pressure drop is nearly fixed. A smart positioner is what makes the band usable — it holds the plug where the 4–20 mA signal puts it, and the IEC 60534-4 test on rated travel, hysteresis and dead band is what tells you it will.',
+  't13': 'Worked example (numbers for illustration)',
+  't14': '20 m³/h of water, SG 1.0, with 1.5 bar allowed across the valve:',
+  't15': 'Rated Cv to look for = 18.8 / 0.7 = 27',
+  't16': 'Pick the body size whose catalogue Cv is just above 27, then confirm that the minimum flow you need still sits above about 20 % travel.',
+  't17': 'Send us the duty and we will run the same calculation against the trim actually available at that size, rather than against a generic table.',
+  't18': 'Gas and steam are different equations',
+  't19': 'The liquid formula above will undersize a gas or steam valve, because the flow can become choked: once the pressure ratio across the seat passes the critical value, further downstream pressure has no effect and the capacity is fixed. Gas sizing uses absolute pressures, a specific-gravity and compressibility factor and an expansion-factor correction; steam adds superheat and critical-flow checks. Do not carry a liquid Cv across to a steam duty. The <a href="cv-calculator.html">Cv calculator</a> on this site covers the liquid case; gas and steam sizing should be confirmed with the manufacturer using the actual fluid data.',
+  't20': 'Flashing and cavitation',
+  't21': 'Cavitation begins when the vena contracta pressure falls below the vapour pressure and the bubbles collapse downstream; flashing is the same condition but the outlet pressure stays below vapour pressure, so the fluid remains two-phase. Both are decided by ΔP and by the trim, not by the body size. Where the margin is thin, specify a hardened trim and a body that can take the velocity, and consider an angle body so the jet does not impinge on the seat.',
+  't22': 'Specification we build to',
+  't23': 'Parameter',
+  't24': 'Value',
+  't25': 'Size range',
+  't26': 'Pressure rating',
+  't27': 'PN1.0–1.6 MPa',
+  't28': 'Medium temperature',
+  't29': 'To suit the FDA-grade seal set (silicone / EPDM)',
+  't30': 'Body',
+  't31': 'CF8M / 316L investment cast, internal surfaces polished to Ra ≤ 0.8 μm, no dead legs',
+  't32': 'Seals',
+  't33': 'FDA-compliant silicone or EPDM',
+  't34': 'End fitting',
+  't35': 'Clamp / welded / threaded (3A, SMS, DIN)',
+  't36': 'Actuator',
+  't37': 'Pneumatic, double-acting or spring-return, air supply 0.4–0.7 MPa',
+  't38': 'Accessories',
+  't39': 'Smart positioner for 4–20 mA proportional control; solenoid valve for on/off duty',
+  't40': 'Test items',
+  't41': 'GB/T 4213, IEC 60534-4 — rated travel, leakage, hysteresis and dead band',
+  't42': 'Leakage',
+  't43': 'Class IV–VI to IEC 60534-4 / GB/T 17213.4: Class VI bubble-tight with a soft seat, Class IV with a metal seat',
+  't44': 'Lead time',
+  't45': 'DN15–DN50 stock sizes turn over quickly; positioner-equipped builds typically 15–30 days',
+  't46': 'What to send with the enquiry',
+  't47': 'Fluid and state, minimum, normal and maximum flow, inlet and outlet pressure (or the allowable drop), temperature, line size and connection standard, body and seal requirements, the control signal and the fail position on air loss. With those we return a Cv-matched size, the actuator and positioner selection, and the test report that goes with the valve.',
+  't48': 'How do I calculate the Cv required for a control valve?',
+  't49': 'For liquids, Cv = Q × √(SG / ΔP), with Q in US gpm and ΔP in psi; the metric form gives Kv with Q in m³/h and ΔP in bar. Use the pressure drop allowed across the valve, not the pump head, and size on the maximum flow of the range.',
+  't50': 'Which Cv should I choose — the required Cv or a bigger one?',
+  't51': 'Divide the required Cv by about 0.7 and pick the body whose rated Cv is just above that, so the plug runs near 70 % travel at maximum flow. A much larger valve runs at high travel with no margin and controls poorly.',
+  't52': 'Can I use the liquid Cv formula for steam or gas?',
+  't53': 'No. Gas and steam can choke, so they need different equations with absolute pressures, an expansion factor and critical-flow checks. The liquid formula will undersize the valve and the final figure should come from the manufacturer with the actual fluid data.',
+  't54': 'What is valve authority and why does it matter?',
+  't55': 'Authority is the share of the circuit\'s total dynamic pressure drop taken by the valve. Below roughly 0.3 the valve no longer dominates the loop and control becomes unstable, however good the valve is.',
+  't56': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a>',
+  't57': 'Have the duty checked?',
+  't58': 'Send flow range, pressures, temperature and line size — we come back with a Cv-matched size and the actuator selection.',
+  't59': 'Your Name *',
+  't60': 'Email *',
+  't61': 'Duty details *',
+  't62': 'Send Inquiry',
+  't63': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't64': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="control-valve.html">Control Valve</a> <span>&#8250;</span> <span>Control valve Cv sizing</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/valve-body-material-selection.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-body-material-selection.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-body-material-selection.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-body-material-selection.html?lang=zh">
 <meta property="og:title" content="Valve Body Material: WCB, CF8, CF8M, LCB, WC6">
 <meta property="og:description" content="Which valve body material suits which medium and temperature: WCB, A105, LCB, CF8, CF8M and WC6, with the temperature and chemistry limits of each.">
 <meta property="og:type" content="article">
@@ -28,52 +29,58 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="technical-reference.html">Technical Reference</a>
-      <a href="blog.html">Blog</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
+      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
+      <a href="blog.html" data-i18n="nav4">Blog</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Body material</span></div>
-    <h1 class="section-title">Valve Body Material Selection</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">Six materials cover most valve enquiries. Here is what each one is for, where it stops, and why a PN number is not a pressure rating at temperature.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Body material</span></div>
+    <h1 class="section-title" data-i18n="t1">Valve Body Material Selection</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">Six materials cover most valve enquiries. Here is what each one is for, where it stops, and why a PN number is not a pressure rating at temperature.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>Body material is decided on three things, in this order: what the medium does to the steel, how hot or cold the line runs, and what the piping standard expects. Grade naming comes after that — and the six materials we cast and forge in cover most of what reaches us.</p>
+<p data-i18n="t3">Body material is decided on three things, in this order: what the medium does to the steel, how hot or cold the line runs, and what the piping standard expects. Grade naming comes after that — and the six materials we cast and forge in cover most of what reaches us.</p>
 
-<h2>The six, and where each one stops</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Material</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Temperature range</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Where it belongs</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">WCB — carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−29 to 425 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Water, steam, oil, non-corrosive process lines. The default body material for gate, globe, check and ball valves.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">A105 — forged carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−29 to 425 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Small-bore and high-integrity forgings: threaded, socket-weld and compact valves where a casting is not appropriate.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">LCB — low-temperature carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−46 to 350 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Cold service where WCB would become brittle; LCB keeps impact toughness down to −46 °C.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">CF8 — 304 stainless</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Oxidation resistance to about 800 °C; no chloride resistance</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Food, potable water, oxidising chemicals, general stainless duty.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">CF8M — 316 stainless</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">As CF8, plus 2–3 % molybdenum for chloride pitting resistance</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Marine air, mild chloride, pharmaceutical and food duty, and where 304 has already pitted.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">WC6 — 1.25Cr-0.5Mo alloy</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">High-temperature, high-pressure steam service</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Power plant and high-temperature steam headers where carbon steel would lose strength.</td></tr></tbody></table>
-<h2>PN is a cold rating</h2>
-<p>A PN16 valve is rated 16 bar at ambient temperature, not at 350 °C. Above roughly 120 °C the allowable pressure falls with temperature along the material's pressure-temperature curve, and the drop is steeper for carbon steel than for stainless. Sizing a valve from the PN number alone is how lines end up derated in service: read the P-T table for the body material and the design temperature together.</p>
+<h2 data-i18n="t4">The six, and where each one stops</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t5">Material</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t6">Temperature range</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t7">Where it belongs</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t8">WCB — carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−29 to 425 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t9">Water, steam, oil, non-corrosive process lines. The default body material for gate, globe, check and ball valves.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t10">A105 — forged carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−29 to 425 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t11">Small-bore and high-integrity forgings: threaded, socket-weld and compact valves where a casting is not appropriate.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t12">LCB — low-temperature carbon steel</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−46 to 350 °C</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t13">Cold service where WCB would become brittle; LCB keeps impact toughness down to −46 °C.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t14">CF8 — 304 stainless</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t15">Oxidation resistance to about 800 °C; no chloride resistance</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t16">Food, potable water, oxidising chemicals, general stainless duty.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t17">CF8M — 316 stainless</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t18">As CF8, plus 2–3 % molybdenum for chloride pitting resistance</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t19">Marine air, mild chloride, pharmaceutical and food duty, and where 304 has already pitted.</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t20">WC6 — 1.25Cr-0.5Mo alloy</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t21">High-temperature, high-pressure steam service</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t22">Power plant and high-temperature steam headers where carbon steel would lose strength.</td></tr></tbody></table>
+<h2 data-i18n="t23">PN is a cold rating</h2>
+<p data-i18n="t24">A PN16 valve is rated 16 bar at ambient temperature, not at 350 °C. Above roughly 120 °C the allowable pressure falls with temperature along the material's pressure-temperature curve, and the drop is steeper for carbon steel than for stainless. Sizing a valve from the PN number alone is how lines end up derated in service: read the P-T table for the body material and the design temperature together.</p>
 
-<h2>What the medium actually does</h2>
-<p>The 304 versus 316 question is the one we are asked most. Molybdenum is what buys chloride resistance, so 316 is the right answer whenever chlorides are present — cooling tower water, coastal air, brine, some process streams — and the wrong answer when they are not, because it costs more for no benefit in plain water or steam condensate. The comparison in detail is in <a href="blog-19.html">stainless steel 304 vs 316 for valves</a>.</p>
-<p>Beyond that pair, the honest boundary is this: strong acids, hypochlorite, seawater at high temperature and dry chlorine are outside what these six materials handle, and no amount of grade selection fixes them — those duties need lined bodies or higher alloys, and we would rather say so at enquiry stage than supply a valve that pits in six months. Send the medium, its concentration and its temperature and we will tell you whether the six cover it.</p>
+<h2 data-i18n="t25">What the medium actually does</h2>
+<p data-i18n="t26">The 304 versus 316 question is the one we are asked most. Molybdenum is what buys chloride resistance, so 316 is the right answer whenever chlorides are present — cooling tower water, coastal air, brine, some process streams — and the wrong answer when they are not, because it costs more for no benefit in plain water or steam condensate. The comparison in detail is in <a href="blog-19.html">stainless steel 304 vs 316 for valves</a>.</p>
+<p data-i18n="t27">Beyond that pair, the honest boundary is this: strong acids, hypochlorite, seawater at high temperature and dry chlorine are outside what these six materials handle, and no amount of grade selection fixes them — those duties need lined bodies or higher alloys, and we would rather say so at enquiry stage than supply a valve that pits in six months. Send the medium, its concentration and its temperature and we will tell you whether the six cover it.</p>
 
-<h2>Body and trim are two decisions</h2>
-<p>The body sees the medium; the trim sees the medium at velocity, which is worse. Standard trim is 13Cr for water, oil and steam; 304 or 316 where the medium is corrosive; STL hardfacing where the flow is erosive or carries solids; PTFE or RPTFE soft seats where bubble-tight shutoff matters more than temperature. A 316 body with 13Cr trim is a perfectly normal combination — do not read the body grade as the whole valve's resistance.</p>
+<h2 data-i18n="t28">Body and trim are two decisions</h2>
+<p data-i18n="t29">The body sees the medium; the trim sees the medium at velocity, which is worse. Standard trim is 13Cr for water, oil and steam; 304 or 316 where the medium is corrosive; STL hardfacing where the flow is erosive or carries solids; PTFE or RPTFE soft seats where bubble-tight shutoff matters more than temperature. A 316 body with 13Cr trim is a perfectly normal combination — do not read the body grade as the whole valve's resistance.</p>
 
-<h2>What we hold</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Body materials</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">WCB, CF8, CF8M, LCB, A105, WC6 across the 11 product series</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Trim materials</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">13Cr, 304, 316, STL hardfacing, PTFE / RPTFE soft seats</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Standard temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">−29 to 425 °C on carbon and stainless bodies</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Low temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">LCB to −46 °C where impact toughness is required</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">High temperature steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">WC6 where carbon steel loses strength</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Pressure class</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–PN40 and Class 150–900 depending on series</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Documentation</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Material certificates supplied with the shipment on request</td></tr></tbody></table>
-<h2>What to send with the enquiry</h2>
-<p>Medium and concentration, design temperature and pressure, whether the line is indoors or exposed to frost, and the piping standard. With those, the body and trim are specified together rather than guessed one at a time.</p>
-<h3>Is 316 always better than 304 for valves?</h3><p>No. Molybdenum in 316 buys chloride pitting resistance, which matters in cooling water, brine, coastal air and some process streams. In plain water, steam or non-chloride service, 304 performs the same duty for less cost.</p><h3>Can WCB be used below −29 °C?</h3><p>No. Carbon steel loses impact toughness below its minimum design temperature and can crack. Use LCB, which holds toughness down to −46 °C, for cold service.</p><h3>Does PN16 mean the valve handles 16 bar at any temperature?</h3><p>No. PN is a cold rating. Above about 120 °C the allowable pressure falls along the material's pressure-temperature curve, and more steeply for carbon steel than stainless steel, so check the P-T table at the design temperature.</p><h3>Which body material suits seawater?</h3><p>CF8M (316) is the usual starting point but it is marginal in warm, high-chloride seawater. Tell us the salinity and temperature and we will say whether 316 is realistic or a higher alloy is needed.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is 316 always better than 304 for valves?","acceptedAnswer":{"@type":"Answer","text":"No. Molybdenum in 316 buys chloride pitting resistance, which matters in cooling water, brine, coastal air and some process streams. In plain water, steam or non-chloride service, 304 performs the same duty for less cost."}},{"@type":"Question","name":"Can WCB be used below \u221229 \u00b0C?","acceptedAnswer":{"@type":"Answer","text":"No. Carbon steel loses impact toughness below its minimum design temperature and can crack. Use LCB, which holds toughness down to \u221246 \u00b0C, for cold service."}},{"@type":"Question","name":"Does PN16 mean the valve handles 16 bar at any temperature?","acceptedAnswer":{"@type":"Answer","text":"No. PN is a cold rating. Above about 120 \u00b0C the allowable pressure falls along the material's pressure-temperature curve, and more steeply for carbon steel than stainless steel, so check the P-T table at the design temperature."}},{"@type":"Question","name":"Which body material suits seawater?","acceptedAnswer":{"@type":"Answer","text":"CF8M (316) is the usual starting point but it is marginal in warm, high-chloride seawater. Tell us the salinity and temperature and we will say whether 316 is realistic or a higher alloy is needed."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a></p></div>
+<h2 data-i18n="t30">What we hold</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t31">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t32">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t33">Body materials</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t34">WCB, CF8, CF8M, LCB, A105, WC6 across the 11 product series</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t35">Trim materials</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t36">13Cr, 304, 316, STL hardfacing, PTFE / RPTFE soft seats</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t37">Standard temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t38">−29 to 425 °C on carbon and stainless bodies</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t39">Low temperature</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t40">LCB to −46 °C where impact toughness is required</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t41">High temperature steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t42">WC6 where carbon steel loses strength</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t43">Pressure class</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t44">PN1.6–PN40 and Class 150–900 depending on series</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t45">Documentation</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t46">Material certificates supplied with the shipment on request</td></tr></tbody></table>
+<h2 data-i18n="t47">What to send with the enquiry</h2>
+<p data-i18n="t48">Medium and concentration, design temperature and pressure, whether the line is indoors or exposed to frost, and the piping standard. With those, the body and trim are specified together rather than guessed one at a time.</p>
+<h3 data-i18n="t49">Is 316 always better than 304 for valves?</h3><p data-i18n="t50">No. Molybdenum in 316 buys chloride pitting resistance, which matters in cooling water, brine, coastal air and some process streams. In plain water, steam or non-chloride service, 304 performs the same duty for less cost.</p><h3 data-i18n="t51">Can WCB be used below −29 °C?</h3><p data-i18n="t52">No. Carbon steel loses impact toughness below its minimum design temperature and can crack. Use LCB, which holds toughness down to −46 °C, for cold service.</p><h3 data-i18n="t53">Does PN16 mean the valve handles 16 bar at any temperature?</h3><p data-i18n="t54">No. PN is a cold rating. Above about 120 °C the allowable pressure falls along the material's pressure-temperature curve, and more steeply for carbon steel than stainless steel, so check the P-T table at the design temperature.</p><h3 data-i18n="t55">Which body material suits seawater?</h3><p data-i18n="t56">CF8M (316) is the usual starting point but it is marginal in warm, high-chloride seawater. Tell us the salinity and temperature and we will say whether 316 is realistic or a higher alloy is needed.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is 316 always better than 304 for valves?","acceptedAnswer":{"@type":"Answer","text":"No. Molybdenum in 316 buys chloride pitting resistance, which matters in cooling water, brine, coastal air and some process streams. In plain water, steam or non-chloride service, 304 performs the same duty for less cost."}},{"@type":"Question","name":"Can WCB be used below \u221229 \u00b0C?","acceptedAnswer":{"@type":"Answer","text":"No. Carbon steel loses impact toughness below its minimum design temperature and can crack. Use LCB, which holds toughness down to \u221246 \u00b0C, for cold service."}},{"@type":"Question","name":"Does PN16 mean the valve handles 16 bar at any temperature?","acceptedAnswer":{"@type":"Answer","text":"No. PN is a cold rating. Above about 120 \u00b0C the allowable pressure falls along the material's pressure-temperature curve, and more steeply for carbon steel than stainless steel, so check the P-T table at the design temperature."}},{"@type":"Question","name":"Which body material suits seawater?","acceptedAnswer":{"@type":"Answer","text":"CF8M (316) is the usual starting point but it is marginal in warm, high-chloride seawater. Tell us the salinity and temperature and we will say whether 316 is realistic or a higher alloy is needed."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t57">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Not sure which body material?</h2>
+      <h2 class="section-title" data-i18n="t58">Not sure which body material?</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Tell us the medium, concentration, temperature and pressure — we specify body and trim together.</p>
+      <p class="section-subtitle" data-i18n="t59">Tell us the medium, concentration, temperature and pressure — we specify body and trim together.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -86,19 +93,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t60">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t61">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Medium and temperature *</label>
+        <label for="qfMsg" data-i18n="t62">Medium and temperature *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t63">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -106,9 +113,183 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t64">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t65">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '阀体材质选择',
+  't2': '六种材料可覆盖大多数阀门询价。以下说明各自用途、适用边界，以及为什么 PN 数值并不等于温度下的压力额定值。',
+  't3': '阀体材质按三个因素决定，顺序如下：介质对钢材的作用、管线运行温度的冷热，以及管道标准的预期。牌号命名在其之后——我们铸造与锻造的六种材料覆盖了绝大多数来询需求。',
+  't4': '六种材料及各自边界',
+  't5': '材料',
+  't6': '温度范围',
+  't7': '适用场合',
+  't8': 'WCB——碳钢',
+  't9': '水、蒸汽、油品及非腐蚀性工艺管线。闸阀、截止阀、止回阀与球阀的默认阀体材料。',
+  't10': 'A105——锻造碳钢',
+  't11': '小口径与高完整性锻件：螺纹、承插焊及不宜采用铸件的紧凑型阀门。',
+  't12': 'LCB——低温碳钢',
+  't13': 'WCB 会变脆的低温工况；LCB 的冲击韧性可保持至 −46 °C。',
+  't14': 'CF8——304 不锈钢',
+  't15': '抗氧化性约至 800 °C；不抗氯化物',
+  't16': '食品、饮用水、氧化性化学品及一般不锈钢工况。',
+  't17': 'CF8M——316 不锈钢',
+  't18': '与 CF8 相同，并含 2–3 % 钼以提高抗氯化物点蚀能力',
+  't19': '海洋空气、轻度氯化物、制药与食品工况，以及 304 已发生点蚀的场合。',
+  't20': 'WC6——1.25Cr-0.5Mo 合金钢',
+  't21': '高温高压蒸汽工况',
+  't22': '碳钢会失去强度的电厂及高温蒸汽总管。',
+  't23': 'PN 是常温额定值',
+  't24': 'PN16 阀门在常温下额定 16 bar，而不是在 350 °C 下。约 120 °C 以上，许用压力沿材料的压力-温度曲线随温度下降，且碳钢的降幅比不锈钢更陡。仅按 PN 数值选型，正是管线投用后被迫降额的原因：应同时查阅阀体材料的 P-T 表与设计温度。',
+  't25': '介质实际起什么作用',
+  't26': '304 与 316 之选是我们被问得最多的问题。钼带来抗氯化物能力，因此只要存在氯化物——冷却塔水、沿海空气、盐水、部分工艺物流——316 就是正确答案；不存在氯化物时则是错误答案，因为在普通水或蒸汽冷凝水中它成本更高而无收益。详细对比见<a href="blog-19.html">阀门用 304 与 316 不锈钢对比</a>。',
+  't27': '除这一对之外，实话说边界在这里：强酸、次氯酸盐、高温海水与干氯超出这六种材料的适用范围，任何牌号选择都无法解决——这些工况需要衬里阀体或更高合金，我们宁可在询价阶段说明，也不愿供应六个月就点蚀的阀门。请提供介质、浓度与温度，我们告知这六种材料能否覆盖。',
+  't28': '阀体与内件是两个决定',
+  't29': '阀体接触介质；内件在流速下接触介质，条件更严苛。标准内件为 13Cr，用于水、油与蒸汽；介质有腐蚀性时用 304 或 316；流动有冲蚀或含固体时用 STL 硬面；气泡级密封比温度更重要时用 PTFE 或 RPTFE 软密封。316 阀体配 13Cr 内件是完全正常的组合——不要把阀体牌号当作整台阀门的耐蚀等级。',
+  't30': '我们的供货范围',
+  't31': '参数',
+  't32': '数值',
+  't33': '阀体材料',
+  't34': 'WCB、CF8、CF8M、LCB、A105、WC6，覆盖 11 个产品系列',
+  't35': '内件材料',
+  't36': '13Cr、304、316、STL 硬面、PTFE / RPTFE 软密封',
+  't37': '标准温度',
+  't38': '碳钢与不锈钢阀体 −29 至 425 °C',
+  't39': '低温',
+  't40': '需冲击韧性时 LCB 至 −46 °C',
+  't41': '高温蒸汽',
+  't42': '碳钢失去强度时用 WC6',
+  't43': '公称压力',
+  't44': 'PN1.6–PN40 及 Class 150–900，视系列而定',
+  't45': '文件',
+  't46': '可随货提供材质证明书（按要求）',
+  't47': '询价时需提供',
+  't48': '介质与浓度、设计温度与压力、管线在室内还是暴露于霜冻，以及管道标准。据此一并确定阀体与内件，而不是逐项猜测。',
+  't49': '阀门用 316 一定比 304 好吗？',
+  't50': '不是。316 中的钼带来抗氯化物点蚀能力，在冷却水、盐水、沿海空气及部分工艺物流中很重要。在普通水、蒸汽或无氯化物工况中，304 以更低成本完成同样任务。',
+  't51': 'WCB 能否用于 −29 °C 以下？',
+  't52': '不能。碳钢低于其最低设计温度会失去冲击韧性并可能开裂。低温工况应使用韧性可保持至 −46 °C 的 LCB。',
+  't53': 'PN16 是否意味着阀门在任何温度下都能承受 16 bar？',
+  't54': '不是。PN 是常温额定值。约 120 °C 以上，许用压力沿材料的压力-温度曲线下降，且碳钢比不锈钢更陡，因此应按设计温度查阅 P-T 表。',
+  't55': '海水适用哪种阀体材料？',
+  't56': 'CF8M（316）是常用起点，但在温热、高氯化物海水中余量有限。请告知盐度与温度，我们判断 316 是否现实，或是否需要更高合金。',
+  't57': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网选型</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">疏水阀选型</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 闸阀</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">NPT/BSPT 螺纹球阀</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">旋启式与升降式止回阀对比</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">控制阀 Cv 选型</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">角座阀在蒸汽工况的应用</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">反应釜用冲洗底阀</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">最高 350 °C 的导热油阀</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">阀门附件选型</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">卫生级卡箍控制阀</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">法兰密封面 RF / FF / RTJ</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">棕榈油厂用阀门</a>',
+  't58': '不确定选哪种阀体材料？',
+  't59': '请告知介质、浓度、温度与压力——我们一并确定阀体与内件。',
+  't60': '您的姓名 *',
+  't61': '邮箱 *',
+  't62': '介质与温度 *',
+  't63': '发送询价',
+  't64': '深圳市朗拓阀门有限公司 — 面向全球客户的工业阀门供应链伙伴。',
+  't65': '邮箱：<a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp：<a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="globe-valve.html">截止阀</a> <span>&#8250;</span> <span>阀体材质选择</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav3': '博客',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'Valve Body Material Selection',
+  't2': 'Six materials cover most valve enquiries. Here is what each one is for, where it stops, and why a PN number is not a pressure rating at temperature.',
+  't3': 'Body material is decided on three things, in this order: what the medium does to the steel, how hot or cold the line runs, and what the piping standard expects. Grade naming comes after that — and the six materials we cast and forge in cover most of what reaches us.',
+  't4': 'The six, and where each one stops',
+  't5': 'Material',
+  't6': 'Temperature range',
+  't7': 'Where it belongs',
+  't8': 'WCB — carbon steel',
+  't9': 'Water, steam, oil, non-corrosive process lines. The default body material for gate, globe, check and ball valves.',
+  't10': 'A105 — forged carbon steel',
+  't11': 'Small-bore and high-integrity forgings: threaded, socket-weld and compact valves where a casting is not appropriate.',
+  't12': 'LCB — low-temperature carbon steel',
+  't13': 'Cold service where WCB would become brittle; LCB keeps impact toughness down to −46 °C.',
+  't14': 'CF8 — 304 stainless',
+  't15': 'Oxidation resistance to about 800 °C; no chloride resistance',
+  't16': 'Food, potable water, oxidising chemicals, general stainless duty.',
+  't17': 'CF8M — 316 stainless',
+  't18': 'As CF8, plus 2–3 % molybdenum for chloride pitting resistance',
+  't19': 'Marine air, mild chloride, pharmaceutical and food duty, and where 304 has already pitted.',
+  't20': 'WC6 — 1.25Cr-0.5Mo alloy',
+  't21': 'High-temperature, high-pressure steam service',
+  't22': 'Power plant and high-temperature steam headers where carbon steel would lose strength.',
+  't23': 'PN is a cold rating',
+  't24': 'A PN16 valve is rated 16 bar at ambient temperature, not at 350 °C. Above roughly 120 °C the allowable pressure falls with temperature along the material\'s pressure-temperature curve, and the drop is steeper for carbon steel than for stainless. Sizing a valve from the PN number alone is how lines end up derated in service: read the P-T table for the body material and the design temperature together.',
+  't25': 'What the medium actually does',
+  't26': 'The 304 versus 316 question is the one we are asked most. Molybdenum is what buys chloride resistance, so 316 is the right answer whenever chlorides are present — cooling tower water, coastal air, brine, some process streams — and the wrong answer when they are not, because it costs more for no benefit in plain water or steam condensate. The comparison in detail is in <a href="blog-19.html">stainless steel 304 vs 316 for valves</a>.',
+  't27': 'Beyond that pair, the honest boundary is this: strong acids, hypochlorite, seawater at high temperature and dry chlorine are outside what these six materials handle, and no amount of grade selection fixes them — those duties need lined bodies or higher alloys, and we would rather say so at enquiry stage than supply a valve that pits in six months. Send the medium, its concentration and its temperature and we will tell you whether the six cover it.',
+  't28': 'Body and trim are two decisions',
+  't29': 'The body sees the medium; the trim sees the medium at velocity, which is worse. Standard trim is 13Cr for water, oil and steam; 304 or 316 where the medium is corrosive; STL hardfacing where the flow is erosive or carries solids; PTFE or RPTFE soft seats where bubble-tight shutoff matters more than temperature. A 316 body with 13Cr trim is a perfectly normal combination — do not read the body grade as the whole valve\'s resistance.',
+  't30': 'What we hold',
+  't31': 'Parameter',
+  't32': 'Value',
+  't33': 'Body materials',
+  't34': 'WCB, CF8, CF8M, LCB, A105, WC6 across the 11 product series',
+  't35': 'Trim materials',
+  't36': '13Cr, 304, 316, STL hardfacing, PTFE / RPTFE soft seats',
+  't37': 'Standard temperature',
+  't38': '−29 to 425 °C on carbon and stainless bodies',
+  't39': 'Low temperature',
+  't40': 'LCB to −46 °C where impact toughness is required',
+  't41': 'High temperature steam',
+  't42': 'WC6 where carbon steel loses strength',
+  't43': 'Pressure class',
+  't44': 'PN1.6–PN40 and Class 150–900 depending on series',
+  't45': 'Documentation',
+  't46': 'Material certificates supplied with the shipment on request',
+  't47': 'What to send with the enquiry',
+  't48': 'Medium and concentration, design temperature and pressure, whether the line is indoors or exposed to frost, and the piping standard. With those, the body and trim are specified together rather than guessed one at a time.',
+  't49': 'Is 316 always better than 304 for valves?',
+  't50': 'No. Molybdenum in 316 buys chloride pitting resistance, which matters in cooling water, brine, coastal air and some process streams. In plain water, steam or non-chloride service, 304 performs the same duty for less cost.',
+  't51': 'Can WCB be used below −29 °C?',
+  't52': 'No. Carbon steel loses impact toughness below its minimum design temperature and can crack. Use LCB, which holds toughness down to −46 °C, for cold service.',
+  't53': 'Does PN16 mean the valve handles 16 bar at any temperature?',
+  't54': 'No. PN is a cold rating. Above about 120 °C the allowable pressure falls along the material\'s pressure-temperature curve, and more steeply for carbon steel than stainless steel, so check the P-T table at the design temperature.',
+  't55': 'Which body material suits seawater?',
+  't56': 'CF8M (316) is the usual starting point but it is marginal in warm, high-chloride seawater. Tell us the salinity and temperature and we will say whether 316 is realistic or a higher alloy is needed.',
+  't57': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a>',
+  't58': 'Not sure which body material?',
+  't59': 'Tell us the medium, concentration, temperature and pressure — we specify body and trim together.',
+  't60': 'Your Name *',
+  't61': 'Email *',
+  't62': 'Medium and temperature *',
+  't63': 'Send Inquiry',
+  't64': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't65': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Body material</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav3': 'Blog',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>

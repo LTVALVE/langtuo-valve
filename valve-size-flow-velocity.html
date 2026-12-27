@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/valve-size-flow-velocity.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-size-flow-velocity.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-size-flow-velocity.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-size-flow-velocity.html?lang=zh">
 <meta property="og:title" content="Valve Size by Flow Velocity: Picking DN, Not Cv">
 <meta property="og:description" content="How to pick a valve DN from line velocity rather than Cv: velocity bands for liquid, steam and gas, when to size below the pipe, and when you must not.">
 <meta property="og:type" content="article">
@@ -28,53 +29,59 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="technical-reference.html">Technical Reference</a>
-      <a href="blog.html">Blog</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
+      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
+      <a href="blog.html" data-i18n="nav4">Blog</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="butterfly-valve.html">Butterfly Valve</a> <span>&#8250;</span> <span>Valve size by velocity</span></div>
-    <h1 class="section-title">Valve Size by Flow Velocity</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">A general valve is sized from the velocity it passes; a control valve is sized from Cv. Confusing the two is how lines end up noisy, undersized or needlessly expensive.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="butterfly-valve.html">Butterfly Valve</a> <span>&#8250;</span> <span>Valve size by velocity</span></div>
+    <h1 class="section-title" data-i18n="t1">Valve Size by Flow Velocity</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">A general valve is sized from the velocity it passes; a control valve is sized from Cv. Confusing the two is how lines end up noisy, undersized or needlessly expensive.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>There are two ways to arrive at a valve size, and mixing them up is an expensive habit. A general valve — gate, globe, ball, butterfly, check — is sized from the line velocity it has to pass. A control valve is sized from Cv at the required flow and pressure drop. This page deals with the first case; the second is in <a href="control-valve-cv-sizing.html">control valve Cv sizing</a>.</p>
+<p data-i18n="t3">There are two ways to arrive at a valve size, and mixing them up is an expensive habit. A general valve — gate, globe, ball, butterfly, check — is sized from the line velocity it has to pass. A control valve is sized from Cv at the required flow and pressure drop. This page deals with the first case; the second is in <a href="control-valve-cv-sizing.html">control valve Cv sizing</a>.</p>
 
-<h2>Velocity bands, by service</h2>
-<p>The bands below are the ordinary engineering ranges. A project specification always takes precedence, and erosive or fouling services often set their own lower limits.</p>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Service</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Typical velocity</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Why</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Pump suction, liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">0.5–1.5 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Kept low to protect NPSH margin and avoid cavitation at the impeller</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Pump discharge, liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1.5–3 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Higher is accepted because the pump has head to spare</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">General process liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1–3 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">The working range for water and similar fluids</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Corrosive liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">≤ 1.5 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Velocity, not just chemistry, drives corrosion and erosion</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Slurry or solids in suspension</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1–2 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Low enough to limit wear, high enough to stop solids settling</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Saturated steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">20–40 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Use the low end on large low-pressure mains</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Superheated steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">30–50 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Volume is larger and the dry gas tolerates more</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Gas and air</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">10–20 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Rises with pressure ratio across the line</td></tr></tbody></table>
-<h2>Why the valve is often one size below the pipe</h2>
-<p>A fully open gate, ball or butterfly valve has a flow capacity far above that of an equal length of pipe, so reducing the valve one nominal size below the line adds very little pressure drop while saving real money — a smaller body, a smaller actuator, a smaller flange pair. That is why a DN100 line frequently carries a DN80 valve, and why reduced-bore ball valves exist at all: the bore is narrowed inside a standard body, and the valve still bolts to the same flanges.</p>
-<p>Butterfly valves complicate the arithmetic, because the disc sits in the flow even when open. A concentric butterfly at 90° still presents the disc thickness and shaft to the stream, which is why a butterfly is normally selected at the same DN as the pipe rather than below it.</p>
+<h2 data-i18n="t4">Velocity bands, by service</h2>
+<p data-i18n="t5">The bands below are the ordinary engineering ranges. A project specification always takes precedence, and erosive or fouling services often set their own lower limits.</p>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t6">Service</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t7">Typical velocity</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t8">Why</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t9">Pump suction, liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">0.5–1.5 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t10">Kept low to protect NPSH margin and avoid cavitation at the impeller</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t11">Pump discharge, liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1.5–3 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t12">Higher is accepted because the pump has head to spare</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t13">General process liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1–3 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t14">The working range for water and similar fluids</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t15">Corrosive liquid</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">≤ 1.5 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t16">Velocity, not just chemistry, drives corrosion and erosion</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t17">Slurry or solids in suspension</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1–2 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t18">Low enough to limit wear, high enough to stop solids settling</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t19">Saturated steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">20–40 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t20">Use the low end on large low-pressure mains</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t21">Superheated steam</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">30–50 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t22">Volume is larger and the dry gas tolerates more</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t23">Gas and air</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">10–20 m/s</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t24">Rises with pressure ratio across the line</td></tr></tbody></table>
+<h2 data-i18n="t25">Why the valve is often one size below the pipe</h2>
+<p data-i18n="t26">A fully open gate, ball or butterfly valve has a flow capacity far above that of an equal length of pipe, so reducing the valve one nominal size below the line adds very little pressure drop while saving real money — a smaller body, a smaller actuator, a smaller flange pair. That is why a DN100 line frequently carries a DN80 valve, and why reduced-bore ball valves exist at all: the bore is narrowed inside a standard body, and the valve still bolts to the same flanges.</p>
+<p data-i18n="t27">Butterfly valves complicate the arithmetic, because the disc sits in the flow even when open. A concentric butterfly at 90° still presents the disc thickness and shaft to the stream, which is why a butterfly is normally selected at the same DN as the pipe rather than below it.</p>
 
-<h2>Four cases where you must not size down</h2>
-<p>Slurries and solids, where the reduced section becomes a wear point and a settling point. High-viscosity media, where the pressure drop rises faster than the velocity falls. Lines that will be pigged or brushed, where a reduced bore stops the tool. And control valves, which are sized from Cv and where "one size down" is not a size decision at all but a capacity calculation.</p>
+<h2 data-i18n="t28">Four cases where you must not size down</h2>
+<p data-i18n="t29">Slurries and solids, where the reduced section becomes a wear point and a settling point. High-viscosity media, where the pressure drop rises faster than the velocity falls. Lines that will be pigged or brushed, where a reduced bore stops the tool. And control valves, which are sized from Cv and where "one size down" is not a size decision at all but a capacity calculation.</p>
 
-<h2>Check the pressure drop before you commit</h2>
-<p>Velocity gives the size; pressure drop confirms it. Two checks matter: the valve's share of the system's allowable pressure drop at design flow, and whether the resulting drop creates a problem in its own right — flashing or cavitation in liquids, and noise or erosion in steam and gas. A valve that is hydraulically fine can still whistle, and a valve that is quiet at full flow can cavitate at 30 %.</p>
+<h2 data-i18n="t30">Check the pressure drop before you commit</h2>
+<p data-i18n="t31">Velocity gives the size; pressure drop confirms it. Two checks matter: the valve's share of the system's allowable pressure drop at design flow, and whether the resulting drop creates a problem in its own right — flashing or cavitation in liquids, and noise or erosion in steam and gas. A valve that is hydraulically fine can still whistle, and a valve that is quiet at full flow can cavitate at 30 %.</p>
 
-<h2>Range available</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Ball valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–16.0, full bore and reduced bore, flanged or threaded</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Butterfly valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN40–DN2000</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.0–1.6, wafer and lug; normally selected at line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Gate valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN50–DN1200</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.0–25.0; the classic isolation choice at line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Globe and bellows globe</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–16.0; higher resistance, sized on pressure drop</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Y-strainer</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN600</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.0–4.0; normally at line size, one size up if heavily loaded</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Steam trap</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–4.0; sized on condensate load, not line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Angle seat valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–16.0, pneumatic</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Flush bottom valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">PN1.6–16.0, matched to the reactor outlet flange</td></tr></tbody></table>
-<h2>A working sequence</h2>
-<p>Fix the design flow, take a velocity band for the service, convert to a diameter, then confirm two things: that the pressure drop is acceptable, and that the selected valve actually exists in that size with the end connection the line needs. Only then pick the model.</p>
-<h3>Must a valve be the same size as the pipe?</h3><p>No. A gate, ball or globe valve is frequently one nominal size below the line, because a fully open valve has far more capacity than the same length of pipe and the extra pressure drop is negligible. Butterfly valves are the exception and are normally at line size.</p><h3>Why are steam line valves usually large?</h3><p>Because steam volume is large for the same mass flow. The permitted velocity is high, around 20–40 m/s, but the specific volume still forces a bigger bore than the equivalent water line.</p><h3>How do I know the pressure drop is acceptable?</h3><p>Two tests: the valve's share of the system's allowable pressure drop at design flow, and the absence of flashing, cavitation or excessive noise in the resulting drop. A valve can meet the first and still fail the second.</p><h3>Do butterfly and gate valves of the same size have the same pressure drop?</h3><p>No. A butterfly disc remains in the flow path even when open, so it has a higher loss coefficient than a fully open gate or ball valve of the same size.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Must a valve be the same size as the pipe?","acceptedAnswer":{"@type":"Answer","text":"No. A gate, ball or globe valve is frequently one nominal size below the line, because a fully open valve has far more capacity than the same length of pipe and the extra pressure drop is negligible. Butterfly valves are the exception and are normally at line size."}},{"@type":"Question","name":"Why are steam line valves usually large?","acceptedAnswer":{"@type":"Answer","text":"Because steam volume is large for the same mass flow. The permitted velocity is high, around 20\u201340 m/s, but the specific volume still forces a bigger bore than the equivalent water line."}},{"@type":"Question","name":"How do I know the pressure drop is acceptable?","acceptedAnswer":{"@type":"Answer","text":"Two tests: the valve's share of the system's allowable pressure drop at design flow, and the absence of flashing, cavitation or excessive noise in the resulting drop. A valve can meet the first and still fail the second."}},{"@type":"Question","name":"Do butterfly and gate valves of the same size have the same pressure drop?","acceptedAnswer":{"@type":"Answer","text":"No. A butterfly disc remains in the flow path even when open, so it has a higher loss coefficient than a fully open gate or ball valve of the same size."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">Valve model code explained</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a> · <a href="stainless-vs-carbon-steel-valve-cost.html" style="color:#1e6fd9;">Stainless vs carbon steel cost</a> · <a href="valve-datasheet-specification.html" style="color:#1e6fd9;">Valve datasheet specification</a></p></div>
+<h2 data-i18n="t32">Range available</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t33">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t34">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t35">Ball valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t36">PN1.6–16.0, full bore and reduced bore, flanged or threaded</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t37">Butterfly valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN40–DN2000</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t38">PN1.0–1.6, wafer and lug; normally selected at line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t39">Gate valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN50–DN1200</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t40">PN1.0–25.0; the classic isolation choice at line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t41">Globe and bellows globe</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t42">PN1.6–16.0; higher resistance, sized on pressure drop</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t43">Y-strainer</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN600</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t44">PN1.0–4.0; normally at line size, one size up if heavily loaded</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t45">Steam trap</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t46">PN1.6–4.0; sized on condensate load, not line size</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t47">Angle seat valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN100</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t48">PN1.6–16.0, pneumatic</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t49">Flush bottom valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">DN15–DN300</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t50">PN1.6–16.0, matched to the reactor outlet flange</td></tr></tbody></table>
+<h2 data-i18n="t51">A working sequence</h2>
+<p data-i18n="t52">Fix the design flow, take a velocity band for the service, convert to a diameter, then confirm two things: that the pressure drop is acceptable, and that the selected valve actually exists in that size with the end connection the line needs. Only then pick the model.</p>
+<h3 data-i18n="t53">Must a valve be the same size as the pipe?</h3><p data-i18n="t54">No. A gate, ball or globe valve is frequently one nominal size below the line, because a fully open valve has far more capacity than the same length of pipe and the extra pressure drop is negligible. Butterfly valves are the exception and are normally at line size.</p><h3 data-i18n="t55">Why are steam line valves usually large?</h3><p data-i18n="t56">Because steam volume is large for the same mass flow. The permitted velocity is high, around 20–40 m/s, but the specific volume still forces a bigger bore than the equivalent water line.</p><h3 data-i18n="t57">How do I know the pressure drop is acceptable?</h3><p data-i18n="t58">Two tests: the valve's share of the system's allowable pressure drop at design flow, and the absence of flashing, cavitation or excessive noise in the resulting drop. A valve can meet the first and still fail the second.</p><h3 data-i18n="t59">Do butterfly and gate valves of the same size have the same pressure drop?</h3><p data-i18n="t60">No. A butterfly disc remains in the flow path even when open, so it has a higher loss coefficient than a fully open gate or ball valve of the same size.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Must a valve be the same size as the pipe?","acceptedAnswer":{"@type":"Answer","text":"No. A gate, ball or globe valve is frequently one nominal size below the line, because a fully open valve has far more capacity than the same length of pipe and the extra pressure drop is negligible. Butterfly valves are the exception and are normally at line size."}},{"@type":"Question","name":"Why are steam line valves usually large?","acceptedAnswer":{"@type":"Answer","text":"Because steam volume is large for the same mass flow. The permitted velocity is high, around 20\u201340 m/s, but the specific volume still forces a bigger bore than the equivalent water line."}},{"@type":"Question","name":"How do I know the pressure drop is acceptable?","acceptedAnswer":{"@type":"Answer","text":"Two tests: the valve's share of the system's allowable pressure drop at design flow, and the absence of flashing, cavitation or excessive noise in the resulting drop. A valve can meet the first and still fail the second."}},{"@type":"Question","name":"Do butterfly and gate valves of the same size have the same pressure drop?","acceptedAnswer":{"@type":"Answer","text":"No. A butterfly disc remains in the flow path even when open, so it has a higher loss coefficient than a fully open gate or ball valve of the same size."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t61">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">Valve model code explained</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a> · <a href="stainless-vs-carbon-steel-valve-cost.html" style="color:#1e6fd9;">Stainless vs carbon steel cost</a> · <a href="valve-datasheet-specification.html" style="color:#1e6fd9;">Valve datasheet specification</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Not sure which size to specify?</h2>
+      <h2 class="section-title" data-i18n="t62">Not sure which size to specify?</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Send the flow, the medium and the allowable pressure drop — we confirm the size against velocity and pressure drop.</p>
+      <p class="section-subtitle" data-i18n="t63">Send the flow, the medium and the allowable pressure drop — we confirm the size against velocity and pressure drop.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -87,19 +94,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t64">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t65">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Flow and medium *</label>
+        <label for="qfMsg" data-i18n="t66">Flow and medium *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t67">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -107,9 +114,191 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t68">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t69">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '按流速确定阀门口径',
+  't2': '通用阀门按它通过的流速选口径；控制阀按 Cv 选。混淆两者，管线就会噪声大、口径偏小或成本不必要地高。',
+  't3': '确定阀门口径有两条路径，混淆它们是代价高昂的习惯。通用阀门——闸阀、截止阀、球阀、蝶阀、止回阀——按它需要通过的管线流速选型。控制阀按所需流量与压差下的 Cv 选型。本页讲第一种情况；第二种见<a href="control-valve-cv-sizing.html">控制阀 Cv 值计算</a>。',
+  't4': '按工况划分的流速区间',
+  't5': '下表是常规工程范围。项目规格书始终优先，磨蚀或易结垢工况往往另有更低的限值。',
+  't6': '工况',
+  't7': '典型流速',
+  't8': '原因',
+  't9': '泵入口，液体',
+  't10': '保持较低，以保护 NPSH 余量并避免叶轮处汽蚀',
+  't11': '泵出口，液体',
+  't12': '允许较高，因为泵还有富余扬程',
+  't13': '一般工艺液体',
+  't14': '水及类似流体的工作范围',
+  't15': '腐蚀性液体',
+  't16': '腐蚀与冲蚀不仅由化学性质决定，也由流速决定',
+  't17': '浆料或含悬浮固体',
+  't18': '低到足以限制磨损，又高到足以防止固体沉积',
+  't19': '饱和蒸汽',
+  't20': '大口径低压主管取区间下限',
+  't21': '过热蒸汽',
+  't22': '比容更大，干气体可容忍更高流速',
+  't23': '气体与空气',
+  't24': '随管线两端压比升高而提高',
+  't25': '为什么阀门常比管线小一号',
+  't26': '全开的闸阀、球阀或蝶阀，流量能力远高于同等长度的管道，因此把阀门比管线降一档公称口径，只增加很小的压降，却省下实实在在的费用——更小的阀体、更小的执行器、更小的一对法兰。这就是 DN100 管线常配 DN80 阀门的原因，也是缩径球阀存在的原因：通径在标准阀体内缩小，阀门仍与相同法兰连接。',
+  't27': '蝶阀会让这笔账变复杂，因为即使全开，阀板仍在流道中。同心式蝶阀开到 90° 时，阀板厚度和阀轴仍暴露在流道中，因此蝶阀通常按与管道相同的 DN 选取，而不是小一档。',
+  't28': '四种不能降档的情况',
+  't29': '浆料与含固体介质，缩径段会成为磨损点和沉积点。高黏度介质，压降上升快于流速下降。需要通球或刷洗的管线，缩径会挡住工具。以及控制阀，它按 Cv 选型，“降一档”根本不是尺寸决定，而是能力计算。',
+  't30': '定案前核对压降',
+  't31': '流速给出尺寸，压降用来确认。两项核对要紧：在设计流量下阀门占系统允许压降的份额，以及由此产生的压降本身是否造成问题——液体中的闪蒸或汽蚀，蒸汽与气体中的噪声或冲蚀。水力上没问题的阀门仍可能啸叫，满流量下安静的阀门也可能在 30 % 流量时汽蚀。',
+  't32': '可供范围',
+  't33': '参数',
+  't34': '规格',
+  't35': '球阀',
+  't36': 'PN1.6–16.0，全通径与缩径，法兰或螺纹',
+  't37': '蝶阀',
+  't38': 'PN1.0–1.6，对夹与凸耳式；通常按管线口径选取',
+  't39': '闸阀',
+  't40': 'PN1.0–25.0；按管线口径选用的经典切断方案',
+  't41': '截止阀与波纹管截止阀',
+  't42': 'PN1.6–16.0；阻力较大，按压降选取',
+  't43': 'Y 型过滤器',
+  't44': 'PN1.0–4.0；通常按管线口径，负荷重时大一档',
+  't45': '疏水阀',
+  't46': 'PN1.6–4.0；按冷凝水负荷选取，不按管线口径',
+  't47': '角座阀',
+  't48': 'PN1.6–16.0，气动',
+  't49': '放料阀',
+  't50': 'PN1.6–16.0，与反应釜出口法兰配套',
+  't51': '一个可用的流程',
+  't52': '确定设计流量，按工况取流速区间，换算成管径，然后确认两件事：压降可接受，以及所选阀门确实有该口径、且端部连接符合管线要求。最后再定型号。',
+  't53': '阀门必须与管道同口径吗？',
+  't54': '不必。闸阀、球阀或截止阀常比管线小一档公称口径，因为全开阀门的流量能力远大于同等长度的管道，多出的压降可以忽略。蝶阀是例外，通常按管线口径。',
+  't55': '为什么蒸汽管线上的阀门通常较大？',
+  't56': '因为同样的质量流量下，蒸汽体积更大。允许流速较高，约 20–40 m/s，但比容仍使所需通径大于同等水管道。',
+  't57': '怎么判断压降是否可接受？',
+  't58': '两项检验：在设计流量下阀门占系统允许压降的份额，以及由此产生的压降是否出现闪蒸、汽蚀或过大噪声。阀门可能满足第一项，却仍不满足第二项。',
+  't59': '同口径的蝶阀与闸阀压降相同吗？',
+  't60': '不同。蝶阀阀板即使全开仍在流道中，因此阻力系数高于同口径全开的闸阀或球阀。',
+  't61': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网目数选择</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">疏水阀选型</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 闸阀</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">螺纹 NPT/BSPT 球阀</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">旋启式与升降式止回阀对比</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">控制阀 Cv 值计算</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">蒸汽用角座阀</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">反应釜用放料阀</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">350 °C 导热油阀</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">阀门附件选型</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">卫生级卡箍控制阀</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">法兰密封面 RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">阀体材料选择</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">棕榈油厂用阀</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">阀门型号代码解读</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">夹套阀与伴热</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">阀门安装方向</a> · <a href="stainless-vs-carbon-steel-valve-cost.html" style="color:#1e6fd9;">不锈钢阀与碳钢阀价差</a> · <a href="valve-datasheet-specification.html" style="color:#1e6fd9;">阀门规格书</a>',
+  't62': '不确定该定什么口径？',
+  't63': '把流量、介质和允许压降发给我们——我们按流速与压降两方面确认口径。',
+  't64': '您的姓名 *',
+  't65': '邮箱 *',
+  't66': '流量与介质 *',
+  't67': '发送询价',
+  't68': '深圳市朗拓阀门有限公司——面向全球客户的工业阀门供应链伙伴。',
+  't69': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="butterfly-valve.html">蝶阀</a> <span>&#8250;</span> <span>按流速确定阀门口径</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav3': '博客',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'Valve Size by Flow Velocity',
+  't2': 'A general valve is sized from the velocity it passes; a control valve is sized from Cv. Confusing the two is how lines end up noisy, undersized or needlessly expensive.',
+  't3': 'There are two ways to arrive at a valve size, and mixing them up is an expensive habit. A general valve — gate, globe, ball, butterfly, check — is sized from the line velocity it has to pass. A control valve is sized from Cv at the required flow and pressure drop. This page deals with the first case; the second is in <a href="control-valve-cv-sizing.html">control valve Cv sizing</a>.',
+  't4': 'Velocity bands, by service',
+  't5': 'The bands below are the ordinary engineering ranges. A project specification always takes precedence, and erosive or fouling services often set their own lower limits.',
+  't6': 'Service',
+  't7': 'Typical velocity',
+  't8': 'Why',
+  't9': 'Pump suction, liquid',
+  't10': 'Kept low to protect NPSH margin and avoid cavitation at the impeller',
+  't11': 'Pump discharge, liquid',
+  't12': 'Higher is accepted because the pump has head to spare',
+  't13': 'General process liquid',
+  't14': 'The working range for water and similar fluids',
+  't15': 'Corrosive liquid',
+  't16': 'Velocity, not just chemistry, drives corrosion and erosion',
+  't17': 'Slurry or solids in suspension',
+  't18': 'Low enough to limit wear, high enough to stop solids settling',
+  't19': 'Saturated steam',
+  't20': 'Use the low end on large low-pressure mains',
+  't21': 'Superheated steam',
+  't22': 'Volume is larger and the dry gas tolerates more',
+  't23': 'Gas and air',
+  't24': 'Rises with pressure ratio across the line',
+  't25': 'Why the valve is often one size below the pipe',
+  't26': 'A fully open gate, ball or butterfly valve has a flow capacity far above that of an equal length of pipe, so reducing the valve one nominal size below the line adds very little pressure drop while saving real money — a smaller body, a smaller actuator, a smaller flange pair. That is why a DN100 line frequently carries a DN80 valve, and why reduced-bore ball valves exist at all: the bore is narrowed inside a standard body, and the valve still bolts to the same flanges.',
+  't27': 'Butterfly valves complicate the arithmetic, because the disc sits in the flow even when open. A concentric butterfly at 90° still presents the disc thickness and shaft to the stream, which is why a butterfly is normally selected at the same DN as the pipe rather than below it.',
+  't28': 'Four cases where you must not size down',
+  't29': 'Slurries and solids, where the reduced section becomes a wear point and a settling point. High-viscosity media, where the pressure drop rises faster than the velocity falls. Lines that will be pigged or brushed, where a reduced bore stops the tool. And control valves, which are sized from Cv and where "one size down" is not a size decision at all but a capacity calculation.',
+  't30': 'Check the pressure drop before you commit',
+  't31': 'Velocity gives the size; pressure drop confirms it. Two checks matter: the valve\'s share of the system\'s allowable pressure drop at design flow, and whether the resulting drop creates a problem in its own right — flashing or cavitation in liquids, and noise or erosion in steam and gas. A valve that is hydraulically fine can still whistle, and a valve that is quiet at full flow can cavitate at 30 %.',
+  't32': 'Range available',
+  't33': 'Parameter',
+  't34': 'Value',
+  't35': 'Ball valve',
+  't36': 'PN1.6–16.0, full bore and reduced bore, flanged or threaded',
+  't37': 'Butterfly valve',
+  't38': 'PN1.0–1.6, wafer and lug; normally selected at line size',
+  't39': 'Gate valve',
+  't40': 'PN1.0–25.0; the classic isolation choice at line size',
+  't41': 'Globe and bellows globe',
+  't42': 'PN1.6–16.0; higher resistance, sized on pressure drop',
+  't43': 'Y-strainer',
+  't44': 'PN1.0–4.0; normally at line size, one size up if heavily loaded',
+  't45': 'Steam trap',
+  't46': 'PN1.6–4.0; sized on condensate load, not line size',
+  't47': 'Angle seat valve',
+  't48': 'PN1.6–16.0, pneumatic',
+  't49': 'Flush bottom valve',
+  't50': 'PN1.6–16.0, matched to the reactor outlet flange',
+  't51': 'A working sequence',
+  't52': 'Fix the design flow, take a velocity band for the service, convert to a diameter, then confirm two things: that the pressure drop is acceptable, and that the selected valve actually exists in that size with the end connection the line needs. Only then pick the model.',
+  't53': 'Must a valve be the same size as the pipe?',
+  't54': 'No. A gate, ball or globe valve is frequently one nominal size below the line, because a fully open valve has far more capacity than the same length of pipe and the extra pressure drop is negligible. Butterfly valves are the exception and are normally at line size.',
+  't55': 'Why are steam line valves usually large?',
+  't56': 'Because steam volume is large for the same mass flow. The permitted velocity is high, around 20–40 m/s, but the specific volume still forces a bigger bore than the equivalent water line.',
+  't57': 'How do I know the pressure drop is acceptable?',
+  't58': 'Two tests: the valve\'s share of the system\'s allowable pressure drop at design flow, and the absence of flashing, cavitation or excessive noise in the resulting drop. A valve can meet the first and still fail the second.',
+  't59': 'Do butterfly and gate valves of the same size have the same pressure drop?',
+  't60': 'No. A butterfly disc remains in the flow path even when open, so it has a higher loss coefficient than a fully open gate or ball valve of the same size.',
+  't61': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="valve-model-code-meaning.html" style="color:#1e6fd9;">Valve model code explained</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a> · <a href="stainless-vs-carbon-steel-valve-cost.html" style="color:#1e6fd9;">Stainless vs carbon steel cost</a> · <a href="valve-datasheet-specification.html" style="color:#1e6fd9;">Valve datasheet specification</a>',
+  't62': 'Not sure which size to specify?',
+  't63': 'Send the flow, the medium and the allowable pressure drop — we confirm the size against velocity and pressure drop.',
+  't64': 'Your Name *',
+  't65': 'Email *',
+  't66': 'Flow and medium *',
+  't67': 'Send Inquiry',
+  't68': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't69': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="butterfly-valve.html">Butterfly Valve</a> <span>&#8250;</span> <span>Valve size by velocity</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav3': 'Blog',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/valve-model-code-meaning.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-model-code-meaning.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-model-code-meaning.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-model-code-meaning.html?lang=zh">
 <meta property="og:title" content="Valve Model Code: Reading H41H, WJ41H, GL41H">
 <meta property="og:description" content="Type, drive, connection, structure, seat, pressure and body material: how a Chinese valve model code is built, read segment by segment on real examples.">
 <meta property="og:type" content="article">
@@ -28,50 +29,56 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="technical-reference.html">Technical Reference</a>
-      <a href="blog.html">Blog</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
+      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
+      <a href="blog.html" data-i18n="nav4">Blog</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Model code</span></div>
-    <h1 class="section-title">How to Read a Valve Model Code</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">WJ41H-16C is a specification in shorthand, not a part number. Here is the fixed order of the segments, and three codes from our own range read out letter by letter.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Model code</span></div>
+    <h1 class="section-title" data-i18n="t1">How to Read a Valve Model Code</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">WJ41H-16C is a specification in shorthand, not a part number. Here is the fixed order of the segments, and three codes from our own range read out letter by letter.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>A valve model such as WJ41H-16C is not a catalogue part number — it is a specification written in shorthand, and it follows a fixed order. Read the segments in sequence and you have the valve type, the operation, the end connection, the internal structure, the seat material, the pressure rating and the body material before anyone opens a drawing.</p>
+<p data-i18n="t3">A valve model such as WJ41H-16C is not a catalogue part number — it is a specification written in shorthand, and it follows a fixed order. Read the segments in sequence and you have the valve type, the operation, the end connection, the internal structure, the seat material, the pressure rating and the body material before anyone opens a drawing.</p>
 
-<h2>The segments, in order</h2>
-<p>Chinese valve models are built to GB/T 32808 (originally JB/T 308). The order never changes: type letter, drive digit, connection digit, structure digit, seat letter, pressure, then a body material suffix.</p>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Segment</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Form</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Values</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">1 · Type</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Z gate · J globe · H check · D butterfly · Q ball · G strainer · A safety · Y pressure reducing · X plug · S steam trap · U piston</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">2 · Drive</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Digit, omitted when manual</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">3 worm gear · 4 spur gear · 5 bevel gear · 6 pneumatic · 7 hydraulic · 9 electric</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">3 · Connection</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Digit</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">1 female thread · 2 male thread · 4 flange · 6 butt weld · 7 wafer (between flanges) · 8 clamp</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">4 · Structure</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Digit, meaning depends on type</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">For check valves: 1 lift, 4 swing. For butterfly: 1 concentric, 3 triple offset. For ball: 1 straight, 4 three-way</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">5 · Seat</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">W body metal seat · T brass · X rubber · F PTFE · H stainless or 13Cr · Y hard alloy (STL)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">6 · Pressure</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Number after the hyphen</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">-10 PN10 · -16 PN16 · -25 PN25 · -40 PN40. PN16 means 1.6 MPa at ambient temperature</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">7 · Body material</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Suffix letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">C carbon steel (WCB) · P 304 · R 316 · I Cr-Mo alloy · V low-temperature steel</td></tr></tbody></table>
-<h2>Reading three codes from our own range</h2>
-<p>Take <strong>WJ41H-16C</strong>: W marks a bellows-sealed design, J is a globe valve, 4 is flanged, 1 is straight-through, H is a stainless seat, -16 is PN16, C is a carbon steel body. In plain English: a bellows-sealed flanged globe valve, DN unspecified, PN16, WCB body with a stainless seat.</p>
-<p><strong>H41H-16C</strong> is the same sequence without the bellows prefix: H check valve, 4 flanged, 1 lift type, H stainless seat, PN16, carbon steel body. Note that the fourth digit is what separates it from H44H — the swing check version — and that difference decides whether the valve can be installed in a vertical line at all.</p>
-<p><strong>GL41H-16C</strong> is a Y-strainer: the G/L prefix marks the strainer body type, 4 flanged, 1 straight-through, H stainless screen and seat, PN16, carbon steel body.</p>
+<h2 data-i18n="t4">The segments, in order</h2>
+<p data-i18n="t5">Chinese valve models are built to GB/T 32808 (originally JB/T 308). The order never changes: type letter, drive digit, connection digit, structure digit, seat letter, pressure, then a body material suffix.</p>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t6">Segment</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t7">Form</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t8">Values</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t9">1 · Type</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t10">Letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t11">Z gate · J globe · H check · D butterfly · Q ball · G strainer · A safety · Y pressure reducing · X plug · S steam trap · U piston</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t12">2 · Drive</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t13">Digit, omitted when manual</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t14">3 worm gear · 4 spur gear · 5 bevel gear · 6 pneumatic · 7 hydraulic · 9 electric</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t15">3 · Connection</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t16">Digit</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t17">1 female thread · 2 male thread · 4 flange · 6 butt weld · 7 wafer (between flanges) · 8 clamp</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t18">4 · Structure</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t19">Digit, meaning depends on type</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t20">For check valves: 1 lift, 4 swing. For butterfly: 1 concentric, 3 triple offset. For ball: 1 straight, 4 three-way</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t21">5 · Seat</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t22">Letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t23">W body metal seat · T brass · X rubber · F PTFE · H stainless or 13Cr · Y hard alloy (STL)</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t24">6 · Pressure</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t25">Number after the hyphen</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t26">-10 PN10 · -16 PN16 · -25 PN25 · -40 PN40. PN16 means 1.6 MPa at ambient temperature</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t27">7 · Body material</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t28">Suffix letter</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t29">C carbon steel (WCB) · P 304 · R 316 · I Cr-Mo alloy · V low-temperature steel</td></tr></tbody></table>
+<h2 data-i18n="t30">Reading three codes from our own range</h2>
+<p data-i18n="t31">Take <strong>WJ41H-16C</strong>: W marks a bellows-sealed design, J is a globe valve, 4 is flanged, 1 is straight-through, H is a stainless seat, -16 is PN16, C is a carbon steel body. In plain English: a bellows-sealed flanged globe valve, DN unspecified, PN16, WCB body with a stainless seat.</p>
+<p data-i18n="t32"><strong>H41H-16C</strong> is the same sequence without the bellows prefix: H check valve, 4 flanged, 1 lift type, H stainless seat, PN16, carbon steel body. Note that the fourth digit is what separates it from H44H — the swing check version — and that difference decides whether the valve can be installed in a vertical line at all.</p>
+<p data-i18n="t33"><strong>GL41H-16C</strong> is a Y-strainer: the G/L prefix marks the strainer body type, 4 flanged, 1 straight-through, H stainless screen and seat, PN16, carbon steel body.</p>
 
-<h2>What the code does not tell you</h2>
-<p>Four things are missing from every model code, and they are the four things that most often decide whether a valve fits a line: the nominal size (DN is never in the code), the face-to-face length standard, the test standard the valve is inspected to, and the temperature range. Two valves with identical codes from two factories can also differ in the structure digit's practical meaning, because the digit defines a family rather than a single drawing.</p>
-<p>The code also belongs to the PN world. An American or API-style valve is described in words rather than encoded — "gate valve, API 600, Class 300, WCB, RF" — so a Class 300 valve has no model code to quote. That mismatch is why we ask for both the code and the class when a line is being converted from one system to the other.</p>
+<h2 data-i18n="t34">What the code does not tell you</h2>
+<p data-i18n="t35">Four things are missing from every model code, and they are the four things that most often decide whether a valve fits a line: the nominal size (DN is never in the code), the face-to-face length standard, the test standard the valve is inspected to, and the temperature range. Two valves with identical codes from two factories can also differ in the structure digit's practical meaning, because the digit defines a family rather than a single drawing.</p>
+<p data-i18n="t36">The code also belongs to the PN world. An American or API-style valve is described in words rather than encoded — "gate valve, API 600, Class 300, WCB, RF" — so a Class 300 valve has no model code to quote. That mismatch is why we ask for both the code and the class when a line is being converted from one system to the other.</p>
 
-<h2>What to add when you send a model for quotation</h2>
-<p>A model alone gets you a price for a family. To get a price for a valve that will fit, add size, pressure class or PN, body material, end connection, seat material, medium and design temperature, and the actuator if any. With those, the code is a shortcut rather than a guess.</p>
-<h3>What is the difference between H41H and H44H?</h3><p>The fourth digit is the structure: 1 is a lift check valve, where the disc moves vertically and the valve must sit in a horizontal line; 4 is a swing check valve, where the disc hinges and the valve can also be fitted in a vertical line with upward flow.</p><h3>Does -16 mean 16 bar at any temperature?</h3><p>It means PN16, which is 1.6 MPa at ambient temperature. Above about 120 °C the allowable pressure falls along the material's pressure-temperature curve, so the design temperature has to be checked against that curve rather than against the code.</p><h3>What do the letters C, P and R at the end mean?</h3><p>The body material suffix: C is carbon steel (WCB), P is 304 stainless steel and R is 316 stainless steel. I marks a Cr-Mo alloy body and V a low-temperature steel body.</p><h3>Can I order from the model code alone?</h3><p>Not safely. The code carries no nominal size, face-to-face standard or test standard, so send the code together with DN, pressure class, end connection, body and seat material, medium and design temperature.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between H41H and H44H?","acceptedAnswer":{"@type":"Answer","text":"The fourth digit is the structure: 1 is a lift check valve, where the disc moves vertically and the valve must sit in a horizontal line; 4 is a swing check valve, where the disc hinges and the valve can also be fitted in a vertical line with upward flow."}},{"@type":"Question","name":"Does -16 mean 16 bar at any temperature?","acceptedAnswer":{"@type":"Answer","text":"It means PN16, which is 1.6 MPa at ambient temperature. Above about 120 \u00b0C the allowable pressure falls along the material's pressure-temperature curve, so the design temperature has to be checked against that curve rather than against the code."}},{"@type":"Question","name":"What do the letters C, P and R at the end mean?","acceptedAnswer":{"@type":"Answer","text":"The body material suffix: C is carbon steel (WCB), P is 304 stainless steel and R is 316 stainless steel. I marks a Cr-Mo alloy body and V a low-temperature steel body."}},{"@type":"Question","name":"Can I order from the model code alone?","acceptedAnswer":{"@type":"Answer","text":"Not safely. The code carries no nominal size, face-to-face standard or test standard, so send the code together with DN, pressure class, end connection, body and seat material, medium and design temperature."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a></p></div>
+<h2 data-i18n="t37">What to add when you send a model for quotation</h2>
+<p data-i18n="t38">A model alone gets you a price for a family. To get a price for a valve that will fit, add size, pressure class or PN, body material, end connection, seat material, medium and design temperature, and the actuator if any. With those, the code is a shortcut rather than a guess.</p>
+<h3 data-i18n="t39">What is the difference between H41H and H44H?</h3><p data-i18n="t40">The fourth digit is the structure: 1 is a lift check valve, where the disc moves vertically and the valve must sit in a horizontal line; 4 is a swing check valve, where the disc hinges and the valve can also be fitted in a vertical line with upward flow.</p><h3 data-i18n="t41">Does -16 mean 16 bar at any temperature?</h3><p data-i18n="t42">It means PN16, which is 1.6 MPa at ambient temperature. Above about 120 °C the allowable pressure falls along the material's pressure-temperature curve, so the design temperature has to be checked against that curve rather than against the code.</p><h3 data-i18n="t43">What do the letters C, P and R at the end mean?</h3><p data-i18n="t44">The body material suffix: C is carbon steel (WCB), P is 304 stainless steel and R is 316 stainless steel. I marks a Cr-Mo alloy body and V a low-temperature steel body.</p><h3 data-i18n="t45">Can I order from the model code alone?</h3><p data-i18n="t46">Not safely. The code carries no nominal size, face-to-face standard or test standard, so send the code together with DN, pressure class, end connection, body and seat material, medium and design temperature.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between H41H and H44H?","acceptedAnswer":{"@type":"Answer","text":"The fourth digit is the structure: 1 is a lift check valve, where the disc moves vertically and the valve must sit in a horizontal line; 4 is a swing check valve, where the disc hinges and the valve can also be fitted in a vertical line with upward flow."}},{"@type":"Question","name":"Does -16 mean 16 bar at any temperature?","acceptedAnswer":{"@type":"Answer","text":"It means PN16, which is 1.6 MPa at ambient temperature. Above about 120 \u00b0C the allowable pressure falls along the material's pressure-temperature curve, so the design temperature has to be checked against that curve rather than against the code."}},{"@type":"Question","name":"What do the letters C, P and R at the end mean?","acceptedAnswer":{"@type":"Answer","text":"The body material suffix: C is carbon steel (WCB), P is 304 stainless steel and R is 316 stainless steel. I marks a Cr-Mo alloy body and V a low-temperature steel body."}},{"@type":"Question","name":"Can I order from the model code alone?","acceptedAnswer":{"@type":"Answer","text":"Not safely. The code carries no nominal size, face-to-face standard or test standard, so send the code together with DN, pressure class, end connection, body and seat material, medium and design temperature."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t47">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Have a model code to price?</h2>
+      <h2 class="section-title" data-i18n="t48">Have a model code to price?</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Send the code with DN, pressure class, body and seat material — we quote the exact valve, not the family.</p>
+      <p class="section-subtitle" data-i18n="t49">Send the code with DN, pressure class, body and seat material — we quote the exact valve, not the family.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -84,19 +91,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t50">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t51">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Model code and size *</label>
+        <label for="qfMsg" data-i18n="t52">Model code and size *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t53">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -104,9 +111,163 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t54">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t55">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '如何解读阀门型号代码',
+  't2': 'WJ41H-16C 是用简写表达的规格，不是零件编号。本页说明各段固定的排列顺序，并用我们自己的三个型号逐字母读出。',
+  't3': '像 WJ41H-16C 这样的阀门型号不是产品目录里的零件编号——它是用简写写成的规格，遵循固定顺序。按顺序读各段，就能在打开图纸之前知道阀门类型、操作方式、端部连接、内部结构、阀座材料、公称压力和阀体材料。',
+  't4': '各段及其顺序',
+  't5': '中国阀门型号按 GB/T 32808（原 JB/T 308）编制。顺序固定不变：类型字母、驱动位数字、连接位数字、结构位数字、阀座字母、压力，最后是阀体材料后缀。',
+  't6': '段',
+  't7': '形式',
+  't8': '取值',
+  't9': '1 · 类型',
+  't10': '字母',
+  't11': 'Z 闸阀 · J 截止阀 · H 止回阀 · D 蝶阀 · Q 球阀 · G 过滤器 · A 安全阀 · Y 减压阀 · X 旋塞阀 · S 疏水阀 · U 柱塞阀',
+  't12': '2 · 驱动',
+  't13': '数字，手动时省略',
+  't14': '3 蜗轮 · 4 正齿轮 · 5 锥齿轮 · 6 气动 · 7 液压 · 9 电动',
+  't15': '3 · 连接',
+  't16': '数字',
+  't17': '1 内螺纹 · 2 外螺纹 · 4 法兰 · 6 对焊 · 7 对夹（法兰之间） · 8 卡箍',
+  't18': '4 · 结构',
+  't19': '数字，含义取决于类型',
+  't20': '止回阀：1 升降式、4 旋启式。蝶阀：1 同心、3 三偏心。球阀：1 直通、4 三通',
+  't21': '5 · 阀座',
+  't22': '字母',
+  't23': 'W 阀体金属密封 · T 铜 · X 橡胶 · F PTFE · H 不锈钢或 13Cr · Y 硬质合金（STL）',
+  't24': '6 · 压力',
+  't25': '连字符后的数字',
+  't26': '-10 PN10 · -16 PN16 · -25 PN25 · -40 PN40。PN16 表示常温下 1.6 MPa',
+  't27': '7 · 阀体材料',
+  't28': '后缀字母',
+  't29': 'C 碳钢（WCB） · P 304 · R 316 · I 铬钼合金钢 · V 低温钢',
+  't30': '解读我们自己系列中的三个型号',
+  't31': '<strong>WJ41H-16C</strong>：W 表示波纹管密封结构，J 为截止阀，4 为法兰连接，1 为直通式，H 为不锈钢阀座，-16 为 PN16，C 为碳钢阀体。换成直白的话：波纹管密封法兰截止阀，口径未指定，PN16，WCB 阀体配不锈钢阀座。',
+  't32': '<strong>H41H-16C</strong> 是同一顺序、不带波纹管前缀：H 止回阀，4 法兰连接，1 升降式，H 不锈钢阀座，PN16，碳钢阀体。注意，正是第四位把它与 H44H——旋启式止回阀版本——区分开来，而这个差别决定了阀门能否安装在立管上。',
+  't33': '<strong>GL41H-16C</strong> 是 Y 型过滤器：G/L 前缀表示过滤器阀体形式，4 法兰连接，1 直通式，H 不锈钢滤网与阀座，PN16，碳钢阀体。',
+  't34': '型号代码没有告诉你的内容',
+  't35': '每个型号代码都缺四项，而这四项恰恰最常决定阀门能否装到管线上：公称口径（DN 从不写进代码）、面到面长度标准、检验所依据的试验标准，以及温度范围。两家工厂给出的完全相同的代码，在结构位数字的实际含义上也可能不同，因为这个数字定义的是一族结构，而不是一张图纸。',
+  't36': '型号代码也属于 PN 体系。美标或 API 体系的阀门是用文字描述而不是编码的——“闸阀，API 600，Class 300，WCB，RF”——所以 Class 300 的阀门没有可供引用的型号代码。一套体系转成另一套体系时，这种不对应正是我们同时索取型号代码和压力等级的原因。',
+  't37': '发送型号询价时应补充什么',
+  't38': '只给型号，得到的是整个系列的价格。要得到一台装得上的阀门的价格，还需补充口径、压力等级或 PN、阀体材料、端部连接、阀座材料、介质与设计温度，以及执行机构（如有）。有了这些，型号代码就是捷径，而不是猜测。',
+  't39': 'H41H 与 H44H 有什么区别？',
+  't40': '第四位是结构：1 为升降式止回阀，阀瓣垂直升降，必须装在水平管线上；4 为旋启式止回阀，阀瓣铰接摆动，也可装在介质向上的立管上。',
+  't41': '-16 是任何温度下都代表 16 bar 吗？',
+  't42': '它表示 PN16，即常温下 1.6 MPa。温度高于约 120 °C 后，允许压力沿材料的压力—温度曲线下降，因此设计温度必须对照该曲线核算，而不是只对照型号代码。',
+  't43': '末尾的 C、P、R 是什么意思？',
+  't44': '阀体材料后缀：C 为碳钢（WCB），P 为 304 不锈钢，R 为 316 不锈钢。I 表示铬钼合金钢阀体，V 表示低温钢阀体。',
+  't45': '只凭型号代码可以下单吗？',
+  't46': '不安全。型号代码不含公称口径、面到面标准和试验标准，因此应把代码连同 DN、压力等级、端部连接、阀体与阀座材料、介质和设计温度一起提供。',
+  't47': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网目数选择</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">疏水阀选型</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 闸阀</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">螺纹 NPT/BSPT 球阀</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">旋启式与升降式止回阀对比</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">控制阀 Cv 值计算</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">蒸汽用角座阀</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">反应釜用放料阀</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">350 °C 导热油阀</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">阀门附件选型</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">卫生级卡箍控制阀</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">法兰密封面 RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">阀体材料选择</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">棕榈油厂用阀</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">夹套阀与伴热</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">阀门安装方向</a>',
+  't48': '有型号代码需要报价？',
+  't49': '把代码连同 DN、压力等级、阀体与阀座材料发给我们——我们报的是确定的阀门，而不是一个系列。',
+  't50': '您的姓名 *',
+  't51': '邮箱 *',
+  't52': '型号代码与口径 *',
+  't53': '发送询价',
+  't54': '深圳市朗拓阀门有限公司——面向全球客户的工业阀门供应链伙伴。',
+  't55': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="globe-valve.html">截止阀</a> <span>&#8250;</span> <span>如何解读阀门型号代码</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav3': '博客',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'How to Read a Valve Model Code',
+  't2': 'WJ41H-16C is a specification in shorthand, not a part number. Here is the fixed order of the segments, and three codes from our own range read out letter by letter.',
+  't3': 'A valve model such as WJ41H-16C is not a catalogue part number — it is a specification written in shorthand, and it follows a fixed order. Read the segments in sequence and you have the valve type, the operation, the end connection, the internal structure, the seat material, the pressure rating and the body material before anyone opens a drawing.',
+  't4': 'The segments, in order',
+  't5': 'Chinese valve models are built to GB/T 32808 (originally JB/T 308). The order never changes: type letter, drive digit, connection digit, structure digit, seat letter, pressure, then a body material suffix.',
+  't6': 'Segment',
+  't7': 'Form',
+  't8': 'Values',
+  't9': '1 · Type',
+  't10': 'Letter',
+  't11': 'Z gate · J globe · H check · D butterfly · Q ball · G strainer · A safety · Y pressure reducing · X plug · S steam trap · U piston',
+  't12': '2 · Drive',
+  't13': 'Digit, omitted when manual',
+  't14': '3 worm gear · 4 spur gear · 5 bevel gear · 6 pneumatic · 7 hydraulic · 9 electric',
+  't15': '3 · Connection',
+  't16': 'Digit',
+  't17': '1 female thread · 2 male thread · 4 flange · 6 butt weld · 7 wafer (between flanges) · 8 clamp',
+  't18': '4 · Structure',
+  't19': 'Digit, meaning depends on type',
+  't20': 'For check valves: 1 lift, 4 swing. For butterfly: 1 concentric, 3 triple offset. For ball: 1 straight, 4 three-way',
+  't21': '5 · Seat',
+  't22': 'Letter',
+  't23': 'W body metal seat · T brass · X rubber · F PTFE · H stainless or 13Cr · Y hard alloy (STL)',
+  't24': '6 · Pressure',
+  't25': 'Number after the hyphen',
+  't26': '-10 PN10 · -16 PN16 · -25 PN25 · -40 PN40. PN16 means 1.6 MPa at ambient temperature',
+  't27': '7 · Body material',
+  't28': 'Suffix letter',
+  't29': 'C carbon steel (WCB) · P 304 · R 316 · I Cr-Mo alloy · V low-temperature steel',
+  't30': 'Reading three codes from our own range',
+  't31': 'Take <strong>WJ41H-16C</strong>: W marks a bellows-sealed design, J is a globe valve, 4 is flanged, 1 is straight-through, H is a stainless seat, -16 is PN16, C is a carbon steel body. In plain English: a bellows-sealed flanged globe valve, DN unspecified, PN16, WCB body with a stainless seat.',
+  't32': '<strong>H41H-16C</strong> is the same sequence without the bellows prefix: H check valve, 4 flanged, 1 lift type, H stainless seat, PN16, carbon steel body. Note that the fourth digit is what separates it from H44H — the swing check version — and that difference decides whether the valve can be installed in a vertical line at all.',
+  't33': '<strong>GL41H-16C</strong> is a Y-strainer: the G/L prefix marks the strainer body type, 4 flanged, 1 straight-through, H stainless screen and seat, PN16, carbon steel body.',
+  't34': 'What the code does not tell you',
+  't35': 'Four things are missing from every model code, and they are the four things that most often decide whether a valve fits a line: the nominal size (DN is never in the code), the face-to-face length standard, the test standard the valve is inspected to, and the temperature range. Two valves with identical codes from two factories can also differ in the structure digit\'s practical meaning, because the digit defines a family rather than a single drawing.',
+  't36': 'The code also belongs to the PN world. An American or API-style valve is described in words rather than encoded — "gate valve, API 600, Class 300, WCB, RF" — so a Class 300 valve has no model code to quote. That mismatch is why we ask for both the code and the class when a line is being converted from one system to the other.',
+  't37': 'What to add when you send a model for quotation',
+  't38': 'A model alone gets you a price for a family. To get a price for a valve that will fit, add size, pressure class or PN, body material, end connection, seat material, medium and design temperature, and the actuator if any. With those, the code is a shortcut rather than a guess.',
+  't39': 'What is the difference between H41H and H44H?',
+  't40': 'The fourth digit is the structure: 1 is a lift check valve, where the disc moves vertically and the valve must sit in a horizontal line; 4 is a swing check valve, where the disc hinges and the valve can also be fitted in a vertical line with upward flow.',
+  't41': 'Does -16 mean 16 bar at any temperature?',
+  't42': 'It means PN16, which is 1.6 MPa at ambient temperature. Above about 120 °C the allowable pressure falls along the material\'s pressure-temperature curve, so the design temperature has to be checked against that curve rather than against the code.',
+  't43': 'What do the letters C, P and R at the end mean?',
+  't44': 'The body material suffix: C is carbon steel (WCB), P is 304 stainless steel and R is 316 stainless steel. I marks a Cr-Mo alloy body and V a low-temperature steel body.',
+  't45': 'Can I order from the model code alone?',
+  't46': 'Not safely. The code carries no nominal size, face-to-face standard or test standard, so send the code together with DN, pressure class, end connection, body and seat material, medium and design temperature.',
+  't47': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="valve-accessories-selection.html" style="color:#1e6fd9;">Valve accessories selection</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a> · <a href="flange-facing-rf-ff-rtj.html" style="color:#1e6fd9;">Flange facing RF / FF / RTJ</a> · <a href="valve-body-material-selection.html" style="color:#1e6fd9;">Valve body material selection</a> · <a href="palm-oil-mill-valves.html" style="color:#1e6fd9;">Palm oil mill valves</a> · <a href="jacketed-valve-heat-tracing.html" style="color:#1e6fd9;">Jacketed valves and heat tracing</a> · <a href="valve-installation-orientation.html" style="color:#1e6fd9;">Valve installation orientation</a>',
+  't48': 'Have a model code to price?',
+  't49': 'Send the code with DN, pressure class, body and seat material — we quote the exact valve, not the family.',
+  't50': 'Your Name *',
+  't51': 'Email *',
+  't52': 'Model code and size *',
+  't53': 'Send Inquiry',
+  't54': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't55': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="globe-valve.html">Globe Valve</a> <span>&#8250;</span> <span>Model code</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav3': 'Blog',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>

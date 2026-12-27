@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.langtuovalve.com/valve-accessories-selection.html">
 <link rel="alternate" hreflang="en" href="https://www.langtuovalve.com/valve-accessories-selection.html">
 <link rel="alternate" hreflang="x-default" href="https://www.langtuovalve.com/valve-accessories-selection.html">
+<link rel="alternate" hreflang="zh" href="https://www.langtuovalve.com/valve-accessories-selection.html?lang=zh">
 <meta property="og:title" content="Valve Accessories Selection Guide | Langtuo Valve">
 <meta property="og:description" content="Match solenoid valves, limit switches, air sets and positioners to pneumatic actuators: 3/2 vs 5/2 way, ISO 5211 mounting, 4–20 mA HART, Ex ratings.">
 <meta property="og:type" content="article">
@@ -28,55 +29,61 @@
 <header class="header">
   <div class="container header-inner">
     <a href="index.html" class="logo">Langtuo Valve</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="technical-reference.html">Technical Reference</a>
-      <a href="blog.html">Blog</a>
+    <nav class="nav" data-i18n="nav0">
+      <a href="index.html" data-i18n="nav1">Home</a>
+      <a href="products.html">Products</a data-i18n="nav2">
+      <a href="technical-reference.html">Technical Reference</a data-i18n="nav3">
+      <a href="blog.html" data-i18n="nav4">Blog</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    
+    <div class="header-actions">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="btn-zh" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      </div>
+    </div></nav>
   </div>
 </header>
 <main>
 <section class="section" style="padding:44px 0 8px;background:#f4f8ff;">
   <div class="container">
-    <div style="font-size:13px;color:#64748b;margin-bottom:14px;"><a href="index.html">Home</a> <span>&#8250;</span> <a href="accessories.html">Valve Accessories</a> <span>&#8250;</span> <span>Valve accessories</span></div>
-    <h1 class="section-title">Valve Accessories Selection</h1>
-    <p style="font-size:1.05rem;color:#475569;max-width:820px;">Solenoid, limit switch, air set, positioner: what each one does, how to match it to the actuator, and the two mismatches that stop a valve working on site.</p>
+    <div style="font-size:13px;color:#64748b;margin-bottom:14px;" data-i18n="bc"><a href="index.html">Home</a> <span>&#8250;</span> <a href="accessories.html">Valve Accessories</a> <span>&#8250;</span> <span>Valve accessories</span></div>
+    <h1 class="section-title" data-i18n="t1">Valve Accessories Selection</h1>
+    <p style="font-size:1.05rem;color:#475569;max-width:820px;" data-i18n="t2">Solenoid, limit switch, air set, positioner: what each one does, how to match it to the actuator, and the two mismatches that stop a valve working on site.</p>
   </div>
 </section>
 <section class="section">
   <div class="container" style="max-width:860px;">
 
-<p>An actuated valve is only as good as the four small items bolted to it. This page sets out what each accessory does, how to match it to the actuator, and the two choices that cause most of the problems on site: the solenoid's way configuration and the positioner's mounting standard.</p>
+<p data-i18n="t3">An actuated valve is only as good as the four small items bolted to it. This page sets out what each accessory does, how to match it to the actuator, and the two choices that cause most of the problems on site: the solenoid's way configuration and the positioner's mounting standard.</p>
 
-<h2>The four building blocks</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Accessory</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">What it does</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Where it belongs</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Solenoid valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Switches the air to the actuator on an electrical signal</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">On/off duty — ball, butterfly, gate and angle seat valves</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Limit switch box</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Reports open/closed position back to the control system</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Any valve whose state the DCS has to confirm</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Air set (F.R. / F.R.L.)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Filters and regulates the instrument air before it reaches the solenoid and positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Every pneumatic installation</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Positioner (mechanical or smart)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Puts the plug where the 4–20 mA signal asks it to be, and holds it</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Control valves in a modulating loop</td></tr></tbody></table>
-<h2>Solenoid: 3/2 or 5/2 way</h2>
-<p>The way configuration follows the actuator, not the valve: a <strong>3/2 way</strong> valve feeds and exhausts a single-acting (spring-return) actuator, a <strong>5/2 way</strong> valve drives a double-acting actuator in both directions. Get this wrong and the actuator either will not return or will not move at all. The coil voltage follows the DCS or PLC output — AC 220 V or DC 24 V in most plants — and hazardous areas need an Ex-rated coil rather than a standard IP65 one.</p>
+<h2 data-i18n="t4">The four building blocks</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t5">Accessory</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t6">What it does</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t7">Where it belongs</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t8">Solenoid valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t9">Switches the air to the actuator on an electrical signal</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t10">On/off duty — ball, butterfly, gate and angle seat valves</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t11">Limit switch box</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t12">Reports open/closed position back to the control system</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t13">Any valve whose state the DCS has to confirm</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t14">Air set (F.R. / F.R.L.)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t15">Filters and regulates the instrument air before it reaches the solenoid and positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t16">Every pneumatic installation</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t17">Positioner (mechanical or smart)</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t18">Puts the plug where the 4–20 mA signal asks it to be, and holds it</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t19">Control valves in a modulating loop</td></tr></tbody></table>
+<h2 data-i18n="t20">Solenoid: 3/2 or 5/2 way</h2>
+<p data-i18n="t21">The way configuration follows the actuator, not the valve: a <strong>3/2 way</strong> valve feeds and exhausts a single-acting (spring-return) actuator, a <strong>5/2 way</strong> valve drives a double-acting actuator in both directions. Get this wrong and the actuator either will not return or will not move at all. The coil voltage follows the DCS or PLC output — AC 220 V or DC 24 V in most plants — and hazardous areas need an Ex-rated coil rather than a standard IP65 one.</p>
 
-<h2>Limit switch and mounting standard</h2>
-<p>The switch box bolts to the actuator through its mounting interface, which is why the interface matters more than the switch itself: ISO 5211 for quarter-turn actuators, VDI/VDE 3845 for the common pneumatic quarter-turn pattern. Contact type follows the PLC input — SPDT is enough for a simple open/closed indication, DPDT where two independent signals are needed, proximity type where a solid-state input is preferred. Switch boxes are rated to around a million cycles, so the switch is rarely the part that fails first.</p>
+<h2 data-i18n="t22">Limit switch and mounting standard</h2>
+<p data-i18n="t23">The switch box bolts to the actuator through its mounting interface, which is why the interface matters more than the switch itself: ISO 5211 for quarter-turn actuators, VDI/VDE 3845 for the common pneumatic quarter-turn pattern. Contact type follows the PLC input — SPDT is enough for a simple open/closed indication, DPDT where two independent signals are needed, proximity type where a solid-state input is preferred. Switch boxes are rated to around a million cycles, so the switch is rarely the part that fails first.</p>
 
-<h2>Positioner: mechanical or smart</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Type</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">What you get</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Choose it when</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Mechanical positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">4–20 mA in, proportional air out; simple and robust</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Conventional loops where a signal and an air supply are all the plant provides</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Smart positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">4–20 mA with HART, or FF / PROFIBUS PA; on-board diagnostics</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Where the plant wants fieldbus, remote commissioning or condition monitoring</td></tr></tbody></table>
-<p>The smart version earns its cost through diagnostics rather than control quality: on-line monitoring of stem friction, air leakage and stroke drift tells you a packing is tightening up or a seat is wearing before the loop starts hunting. If the plant has no bus and no maintenance analytics, a mechanical positioner does the same control job for less.</p>
+<h2 data-i18n="t24">Positioner: mechanical or smart</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t25">Type</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t26">What you get</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t27">Choose it when</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t28">Mechanical positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t29">4–20 mA in, proportional air out; simple and robust</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t30">Conventional loops where a signal and an air supply are all the plant provides</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t31">Smart positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t32">4–20 mA with HART, or FF / PROFIBUS PA; on-board diagnostics</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t33">Where the plant wants fieldbus, remote commissioning or condition monitoring</td></tr></tbody></table>
+<p data-i18n="t34">The smart version earns its cost through diagnostics rather than control quality: on-line monitoring of stem friction, air leakage and stroke drift tells you a packing is tightening up or a seat is wearing before the loop starts hunting. If the plant has no bus and no maintenance analytics, a mechanical positioner does the same control job for less.</p>
 
-<h2>Air supply comes first</h2>
-<p>Fit the air set upstream of both the solenoid and the positioner, so air is filtered and regulated before it reaches them. Dirt and pressure swings are what destroy solenoid pilots and positioner relays, and instrument air should be dry and oil-free at 0.4–0.7 MPa. Explosion-proof and fieldbus versions of these accessories typically take 7–15 days against stock for the standard ones.</p>
+<h2 data-i18n="t35">Air supply comes first</h2>
+<p data-i18n="t36">Fit the air set upstream of both the solenoid and the positioner, so air is filtered and regulated before it reaches them. Dirt and pressure swings are what destroy solenoid pilots and positioner relays, and instrument air should be dry and oil-free at 0.4–0.7 MPa. Explosion-proof and fieldbus versions of these accessories typically take 7–15 days against stock for the standard ones.</p>
 
-<h2>Specification we supply to</h2>
-<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Solenoid valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">2/2, 3/2 and 5/2 way; rated voltage to the control output; IP65 or Ex d IIC T6</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Limit switch</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">SPDT / DPDT / proximity; ISO 5211 (to VDI/VDE 3845); ≥ 1×10⁶ cycles; die-cast aluminium or PPO housing</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Air set</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">F.R. or F.R.L. module; aluminium alloy body with polycarbonate bowl; regulated to the actuator's range</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Mechanical positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">4–20 mA; stroke 10–100 mm linear or 0–90° rotary; IP65; Ex ia IIC T6 / Ex d IIC T6 optional</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Smart positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">4–20 mA with HART (FF / PROFIBUS PA optional); stem friction, air-leakage and stroke-drift diagnostics</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Package</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Valve, actuator and accessories supplied as one automation package on ISO 5211 / NAMUR interfaces, factory tested together</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;">Standard accessories held in stock; explosion-proof or fieldbus versions typically 7–15 days</td></tr></tbody></table>
-<h2>What to send with the enquiry</h2>
-<p>Valve model and actuator type (double-acting or spring-return), the control output available at site, the mounting interface on the actuator, whether the area is hazardous and, for a positioner, whether the loop needs 4–20 mA only or fieldbus. With those we specify the set and supply it bolted up and tested.</p>
-<h3>Do I need both a solenoid valve and a positioner?</h3><p>No. An on/off valve such as a ball or butterfly valve takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner instead, with a limit switch only if the plant wants independent position confirmation.</p><h3>Can the accessories ship together with the valves?</h3><p>Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we specify the set.</p><h3>What is the lead time for Ex-rated or fieldbus accessories?</h3><p>Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7–15 days.</p><h3>Which mounting standard should I specify?</h3><p>ISO 5211 for quarter-turn actuators and VDI/VDE 3845 for the common pneumatic quarter-turn pattern; check the actuator datasheet rather than assuming, since a mismatched bracket cannot be corrected on site.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need both a solenoid valve and a positioner?","acceptedAnswer":{"@type":"Answer","text":"No. An on/off valve such as a ball or butterfly valve takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner instead, with a limit switch only if the plant wants independent position confirmation."}},{"@type":"Question","name":"Can the accessories ship together with the valves?","acceptedAnswer":{"@type":"Answer","text":"Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we specify the set."}},{"@type":"Question","name":"What is the lead time for Ex-rated or fieldbus accessories?","acceptedAnswer":{"@type":"Answer","text":"Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7\u201315 days."}},{"@type":"Question","name":"Which mounting standard should I specify?","acceptedAnswer":{"@type":"Answer","text":"ISO 5211 for quarter-turn actuators and VDI/VDE 3845 for the common pneumatic quarter-turn pattern; check the actuator datasheet rather than assuming, since a mismatched bracket cannot be corrected on site."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a></p></div>
+<h2 data-i18n="t37">Specification we supply to</h2>
+<table class="spec-table" style="width:100%;border-collapse:collapse;margin:18px 0;"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t38">Parameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe6f5;" data-i18n="t39">Value</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t40">Solenoid valve</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t41">2/2, 3/2 and 5/2 way; rated voltage to the control output; IP65 or Ex d IIC T6</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t42">Limit switch</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t43">SPDT / DPDT / proximity; ISO 5211 (to VDI/VDE 3845); ≥ 1×10⁶ cycles; die-cast aluminium or PPO housing</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t44">Air set</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t45">F.R. or F.R.L. module; aluminium alloy body with polycarbonate bowl; regulated to the actuator's range</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t46">Mechanical positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t47">4–20 mA; stroke 10–100 mm linear or 0–90° rotary; IP65; Ex ia IIC T6 / Ex d IIC T6 optional</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t48">Smart positioner</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t49">4–20 mA with HART (FF / PROFIBUS PA optional); stem friction, air-leakage and stroke-drift diagnostics</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t50">Package</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t51">Valve, actuator and accessories supplied as one automation package on ISO 5211 / NAMUR interfaces, factory tested together</td></tr><tr><td style="padding:10px;border-bottom:1px solid #eef3fa;font-weight:600;width:30%;" data-i18n="t52">Lead time</td><td style="padding:10px;border-bottom:1px solid #eef3fa;" data-i18n="t53">Standard accessories held in stock; explosion-proof or fieldbus versions typically 7–15 days</td></tr></tbody></table>
+<h2 data-i18n="t54">What to send with the enquiry</h2>
+<p data-i18n="t55">Valve model and actuator type (double-acting or spring-return), the control output available at site, the mounting interface on the actuator, whether the area is hazardous and, for a positioner, whether the loop needs 4–20 mA only or fieldbus. With those we specify the set and supply it bolted up and tested.</p>
+<h3 data-i18n="t56">Do I need both a solenoid valve and a positioner?</h3><p data-i18n="t57">No. An on/off valve such as a ball or butterfly valve takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner instead, with a limit switch only if the plant wants independent position confirmation.</p><h3 data-i18n="t58">Can the accessories ship together with the valves?</h3><p data-i18n="t59">Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we specify the set.</p><h3 data-i18n="t60">What is the lead time for Ex-rated or fieldbus accessories?</h3><p data-i18n="t61">Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7–15 days.</p><h3 data-i18n="t62">Which mounting standard should I specify?</h3><p data-i18n="t63">ISO 5211 for quarter-turn actuators and VDI/VDE 3845 for the common pneumatic quarter-turn pattern; check the actuator datasheet rather than assuming, since a mismatched bracket cannot be corrected on site.</p><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need both a solenoid valve and a positioner?","acceptedAnswer":{"@type":"Answer","text":"No. An on/off valve such as a ball or butterfly valve takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner instead, with a limit switch only if the plant wants independent position confirmation."}},{"@type":"Question","name":"Can the accessories ship together with the valves?","acceptedAnswer":{"@type":"Answer","text":"Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we specify the set."}},{"@type":"Question","name":"What is the lead time for Ex-rated or fieldbus accessories?","acceptedAnswer":{"@type":"Answer","text":"Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7\u201315 days."}},{"@type":"Question","name":"Which mounting standard should I specify?","acceptedAnswer":{"@type":"Answer","text":"ISO 5211 for quarter-turn actuators and VDI/VDE 3845 for the common pneumatic quarter-turn pattern; check the actuator datasheet rather than assuming, since a mismatched bracket cannot be corrected on site."}}]}</script><p style="margin-top:28px;padding-top:18px;border-top:1px solid #e6eef9;font-size:.95rem;color:#475569;" data-i18n="t64">Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a></p></div>
 </section>
 <section class="section" id="quick-quote" style="padding:56px 0;background:#f4f8ff;">
   <div class="container" style="max-width:780px;">
     <div class="section-header" style="text-align:center;">
-      <h2 class="section-title">Need valve and accessories as one package?</h2>
+      <h2 class="section-title" data-i18n="t65">Need valve and accessories as one package?</h2>
       <div class="divider"></div>
-      <p class="section-subtitle">Tell us the valve model and actuator interface — we specify the set and supply it bolted up and tested.</p>
+      <p class="section-subtitle" data-i18n="t66">Tell us the valve model and actuator interface — we specify the set and supply it bolted up and tested.</p>
     </div>
     <form id="quickQuote" method="POST" enctype="multipart/form-data" style="text-align:left;">
       <script>document.getElementById("quickQuote").action="https://formsubmit.co/"+atob("TFRWQUxWRTFAMTI2LmNvbQ==");</script>
@@ -89,19 +96,19 @@
       <input type="hidden" name="_cc" id="qfCc" value="">
       <script>document.getElementById("qfCc").value=atob("bGFuZ3R1b3ZhbHZlQGdtYWlsLmNvbQ==");</script>
       <div class="form-group">
-        <label for="qfName">Your Name *</label>
+        <label for="qfName" data-i18n="t67">Your Name *</label>
         <input type="text" class="form-input" id="qfName" name="name" required>
       </div>
       <div class="form-group">
-        <label for="qfEmail">Email *</label>
+        <label for="qfEmail" data-i18n="t68">Email *</label>
         <input type="email" class="form-input" id="qfEmail" name="email" required>
       </div>
       <div class="form-group">
-        <label for="qfMsg">Valve and actuator *</label>
+        <label for="qfMsg" data-i18n="t69">Valve and actuator *</label>
         <textarea class="form-input" id="qfMsg" name="message" rows="3" required></textarea>
       </div>
       <div style="text-align:center;margin-top:10px;">
-        <button type="submit" class="form-submit">Send Inquiry</button>
+        <button type="submit" class="form-submit" data-i18n="t70">Send Inquiry</button>
       </div>
     </form>
   </div>
@@ -109,9 +116,197 @@
 </main>
 <footer class="footer">
   <div class="container">
-    <p>Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
-    <p>Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
+    <p data-i18n="t71">Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.</p>
+    <p data-i18n="t72">Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a></p>
   </div>
 </footer>
+
+<script>
+/* ===== Language resolution: URL param > saved choice > browser > English ===== */
+var currentLang = (function () {
+  var m = (location.search || '').match(/[?&]lang=(zh|en)/);
+  if (m) { return m[1]; }
+  try { var s = localStorage.getItem('ltv_lang'); if (s === 'zh' || s === 'en') { return s; } } catch (e) {}
+  var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+  return n.indexOf('zh') === 0 ? 'zh' : 'en';
+})();
+var i18n = {
+  zh: {
+  't1': '阀门附件选型',
+  't2': '电磁阀、限位开关、气源处理件、定位器：各自的作用、如何与执行器匹配，以及两种导致现场阀门无法工作的错配。',
+  't3': '执行器驱动的阀门，其表现取决于安装在其上的四个小部件。本页说明每个附件的作用、如何与执行器匹配，以及现场最常引发问题的两个选择：电磁阀的通数配置与定位器的安装标准。',
+  't4': '四个基本部件',
+  't5': '附件',
+  't6': '作用',
+  't7': '适用场合',
+  't8': '电磁阀',
+  't9': '按电信号切换通往执行器的气源',
+  't10': '开关工况——球阀、蝶阀、闸阀与角座阀',
+  't11': '限位开关盒',
+  't12': '向控制系统反馈开/关位置',
+  't13': 'DCS 需确认状态的任何阀门',
+  't14': '气源处理件（F.R. / F.R.L.）',
+  't15': '在气源进入电磁阀和定位器之前进行过滤与调压',
+  't16': '所有气动装置',
+  't17': '定位器（机械式或智能式）',
+  't18': '使阀芯随 4–20 mA 信号定位并保持',
+  't19': '调节回路中的控制阀',
+  't20': '电磁阀：3/2 位或 5/2 位',
+  't21': '通数配置取决于执行器，而非阀门：<strong>3/2 位</strong>阀向单作用（弹簧复位）执行器供气并排气，<strong>5/2 位</strong>阀驱动双作用执行器双向动作。选错会导致执行器要么无法复位，要么完全不动作。线圈电压按 DCS 或 PLC 输出选择——多数工厂为 AC 220 V 或 DC 24 V——危险区域需选用防爆线圈，而非标准 IP65 线圈。',
+  't22': '限位开关与安装标准',
+  't23': '开关盒通过执行器的安装接口与之连接，因此接口比开关本身更重要：四分之一转执行器用 ISO 5211，常见气动四分之一转结构用 VDI/VDE 3845。触点类型按 PLC 输入选择——简单开/关指示用 SPDT，需要两路独立信号用 DPDT，偏好固态输入时用接近式。开关盒额定寿命约一百万次循环，因此开关很少是最先失效的部件。',
+  't24': '定位器：机械式或智能式',
+  't25': '类型',
+  't26': '功能',
+  't27': '选用条件',
+  't28': '机械式定位器',
+  't29': '4–20 mA 输入，比例气压输出；简单可靠',
+  't30': '仅提供信号与气源的传统回路',
+  't31': '智能定位器',
+  't32': '4–20 mA 带 HART，或 FF / PROFIBUS PA；内置诊断',
+  't33': '需要现场总线、远程调试或状态监测的工厂',
+  't34': '智能型的价值来自诊断而非控制品质：在线监测阀杆摩擦力、气泄漏与行程漂移，可在回路开始振荡前发现填料变紧或阀座磨损。若工厂没有总线也没有维护分析需求，机械式定位器以更低成本完成同样的控制任务。',
+  't35': '气源优先',
+  't36': '气源处理件应安装在电磁阀与定位器的上游，使气源在进入二者之前完成过滤与调压。杂质与压力波动正是损坏电磁阀先导件与定位器继电器的原因，仪表气源应为干燥、无油，压力 0.4–0.7 MPa。这些附件的防爆型与现场总线型通常需 7–15 天，标准型为现货。',
+  't37': '我们的供货规格',
+  't38': '参数',
+  't39': '数值',
+  't40': '电磁阀',
+  't41': '2/2、3/2 与 5/2 位；额定电压按控制输出；IP65 或 Ex d IIC T6',
+  't42': '限位开关',
+  't43': 'SPDT / DPDT / 接近式；ISO 5211（至 VDI/VDE 3845）；≥ 1×10⁶ 次循环；压铸铝或 PPO 外壳',
+  't44': '气源处理件',
+  't45': 'F.R. 或 F.R.L. 模块；铝合金阀体配聚碳酸酯杯；按执行器压力范围调压',
+  't46': '机械式定位器',
+  't47': '4–20 mA；行程 10–100 mm 直线或 0–90° 旋转；IP65；可选 Ex ia IIC T6 / Ex d IIC T6',
+  't48': '智能定位器',
+  't49': '4–20 mA 带 HART（可选 FF / PROFIBUS PA）；阀杆摩擦、气泄漏与行程漂移诊断',
+  't50': '成套供货',
+  't51': '阀门、执行器与附件以 ISO 5211 / NAMUR 接口作为一个自动化成套供货，出厂联调',
+  't52': '交期',
+  't53': '标准附件备有现货；防爆或现场总线型通常 7–15 天',
+  't54': '询价时需提供',
+  't55': '阀门型号与执行器类型（双作用或弹簧复位）、现场可用的控制输出、执行器上的安装接口、区域是否危险，以及定位器所需回路是仅 4–20 mA 还是现场总线。据此我们确定附件组合，装配并试验后供货。',
+  't56': '电磁阀与定位器都需要吗？',
+  't57': '不需要。球阀或蝶阀等开关阀采用电磁阀加限位开关实现远程操作与反馈；控制阀则需定位器，仅当工厂要求独立的位置确认时才加限位开关。',
+  't58': '附件能否与阀门一起发货？',
+  't59': '可以。整套附件经出厂试验并一同包装，现场不会出现错配。提供阀门型号与执行器接口，我们即确定附件组合。',
+  't60': '防爆或现场总线附件的交期是多久？',
+  't61': '标准附件备有现货、周转较快；防爆或现场总线型通常需 7–15 天。',
+  't62': '应指定哪种安装标准？',
+  't63': '四分之一转执行器用 ISO 5211，常见气动四分之一转结构用 VDI/VDE 3845；请查阅执行器数据表而非假定，因为支架不匹配无法在现场纠正。',
+  't64': '相关指南：<a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 不锈钢球阀</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB 闸阀 Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y 型过滤器滤网选型</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 对夹式蝶阀</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">波纹管密封截止阀</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">疏水阀选型</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 闸阀</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">NPT/BSPT 螺纹球阀</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">旋启式与升降式止回阀对比</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">控制阀 Cv 选型</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">角座阀在蒸汽工况的应用</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">反应釜用冲洗底阀</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">最高 350 °C 的导热油阀</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">卫生级卡箍控制阀</a>',
+  't65': '需要阀门与附件成套供货？',
+  't66': '请告知阀门型号与执行器接口——我们确定附件组合，装配并试验后供货。',
+  't67': '您的姓名 *',
+  't68': '邮箱 *',
+  't69': '阀门与执行器 *',
+  't70': '发送询价',
+  't71': '深圳市朗拓阀门有限公司 — 面向全球客户的工业阀门供应链伙伴。',
+  't72': '邮箱：<a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp：<a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">索取报价</a>',
+  'bc': '<a href="index.html">首页</a> <span>&#8250;</span> <a href="accessories.html">附件</a> <span>&#8250;</span> <span>阀门附件选型</span>',
+  'nav0': '首页',
+  'nav1': '产品中心',
+  'nav2': '技术参考',
+  'nav3': '博客',
+  'nav4': '联系我们'
+  },
+  en: {
+  't1': 'Valve Accessories Selection',
+  't2': 'Solenoid, limit switch, air set, positioner: what each one does, how to match it to the actuator, and the two mismatches that stop a valve working on site.',
+  't3': 'An actuated valve is only as good as the four small items bolted to it. This page sets out what each accessory does, how to match it to the actuator, and the two choices that cause most of the problems on site: the solenoid\'s way configuration and the positioner\'s mounting standard.',
+  't4': 'The four building blocks',
+  't5': 'Accessory',
+  't6': 'What it does',
+  't7': 'Where it belongs',
+  't8': 'Solenoid valve',
+  't9': 'Switches the air to the actuator on an electrical signal',
+  't10': 'On/off duty — ball, butterfly, gate and angle seat valves',
+  't11': 'Limit switch box',
+  't12': 'Reports open/closed position back to the control system',
+  't13': 'Any valve whose state the DCS has to confirm',
+  't14': 'Air set (F.R. / F.R.L.)',
+  't15': 'Filters and regulates the instrument air before it reaches the solenoid and positioner',
+  't16': 'Every pneumatic installation',
+  't17': 'Positioner (mechanical or smart)',
+  't18': 'Puts the plug where the 4–20 mA signal asks it to be, and holds it',
+  't19': 'Control valves in a modulating loop',
+  't20': 'Solenoid: 3/2 or 5/2 way',
+  't21': 'The way configuration follows the actuator, not the valve: a <strong>3/2 way</strong> valve feeds and exhausts a single-acting (spring-return) actuator, a <strong>5/2 way</strong> valve drives a double-acting actuator in both directions. Get this wrong and the actuator either will not return or will not move at all. The coil voltage follows the DCS or PLC output — AC 220 V or DC 24 V in most plants — and hazardous areas need an Ex-rated coil rather than a standard IP65 one.',
+  't22': 'Limit switch and mounting standard',
+  't23': 'The switch box bolts to the actuator through its mounting interface, which is why the interface matters more than the switch itself: ISO 5211 for quarter-turn actuators, VDI/VDE 3845 for the common pneumatic quarter-turn pattern. Contact type follows the PLC input — SPDT is enough for a simple open/closed indication, DPDT where two independent signals are needed, proximity type where a solid-state input is preferred. Switch boxes are rated to around a million cycles, so the switch is rarely the part that fails first.',
+  't24': 'Positioner: mechanical or smart',
+  't25': 'Type',
+  't26': 'What you get',
+  't27': 'Choose it when',
+  't28': 'Mechanical positioner',
+  't29': '4–20 mA in, proportional air out; simple and robust',
+  't30': 'Conventional loops where a signal and an air supply are all the plant provides',
+  't31': 'Smart positioner',
+  't32': '4–20 mA with HART, or FF / PROFIBUS PA; on-board diagnostics',
+  't33': 'Where the plant wants fieldbus, remote commissioning or condition monitoring',
+  't34': 'The smart version earns its cost through diagnostics rather than control quality: on-line monitoring of stem friction, air leakage and stroke drift tells you a packing is tightening up or a seat is wearing before the loop starts hunting. If the plant has no bus and no maintenance analytics, a mechanical positioner does the same control job for less.',
+  't35': 'Air supply comes first',
+  't36': 'Fit the air set upstream of both the solenoid and the positioner, so air is filtered and regulated before it reaches them. Dirt and pressure swings are what destroy solenoid pilots and positioner relays, and instrument air should be dry and oil-free at 0.4–0.7 MPa. Explosion-proof and fieldbus versions of these accessories typically take 7–15 days against stock for the standard ones.',
+  't37': 'Specification we supply to',
+  't38': 'Parameter',
+  't39': 'Value',
+  't40': 'Solenoid valve',
+  't41': '2/2, 3/2 and 5/2 way; rated voltage to the control output; IP65 or Ex d IIC T6',
+  't42': 'Limit switch',
+  't43': 'SPDT / DPDT / proximity; ISO 5211 (to VDI/VDE 3845); ≥ 1×10⁶ cycles; die-cast aluminium or PPO housing',
+  't44': 'Air set',
+  't45': 'F.R. or F.R.L. module; aluminium alloy body with polycarbonate bowl; regulated to the actuator\'s range',
+  't46': 'Mechanical positioner',
+  't47': '4–20 mA; stroke 10–100 mm linear or 0–90° rotary; IP65; Ex ia IIC T6 / Ex d IIC T6 optional',
+  't48': 'Smart positioner',
+  't49': '4–20 mA with HART (FF / PROFIBUS PA optional); stem friction, air-leakage and stroke-drift diagnostics',
+  't50': 'Package',
+  't51': 'Valve, actuator and accessories supplied as one automation package on ISO 5211 / NAMUR interfaces, factory tested together',
+  't52': 'Lead time',
+  't53': 'Standard accessories held in stock; explosion-proof or fieldbus versions typically 7–15 days',
+  't54': 'What to send with the enquiry',
+  't55': 'Valve model and actuator type (double-acting or spring-return), the control output available at site, the mounting interface on the actuator, whether the area is hazardous and, for a positioner, whether the loop needs 4–20 mA only or fieldbus. With those we specify the set and supply it bolted up and tested.',
+  't56': 'Do I need both a solenoid valve and a positioner?',
+  't57': 'No. An on/off valve such as a ball or butterfly valve takes a solenoid valve plus limit switches for remote operation and feedback; a control valve needs a positioner instead, with a limit switch only if the plant wants independent position confirmation.',
+  't58': 'Can the accessories ship together with the valves?',
+  't59': 'Yes. A complete package is factory-tested and packed together, so nothing mismatches on site. Give us the valve model and actuator interface and we specify the set.',
+  't60': 'What is the lead time for Ex-rated or fieldbus accessories?',
+  't61': 'Standard accessories are held in stock and turn over quickly; explosion-proof or fieldbus versions typically take 7–15 days.',
+  't62': 'Which mounting standard should I specify?',
+  't63': 'ISO 5211 for quarter-turn actuators and VDI/VDE 3845 for the common pneumatic quarter-turn pattern; check the actuator datasheet rather than assuming, since a mismatched bracket cannot be corrected on site.',
+  't64': 'Related guides: <a href="dn50-pn16-stainless-steel-ball-valve.html" style="color:#1e6fd9;">DN50 PN16 stainless steel ball valve</a> · <a href="wcb-gate-valve-class-150.html" style="color:#1e6fd9;">WCB gate valve Class 150</a> · <a href="y-strainer-mesh-selection.html" style="color:#1e6fd9;">Y-strainer mesh selection</a> · <a href="dn100-pn16-wafer-butterfly-valve.html" style="color:#1e6fd9;">DN100 PN16 wafer butterfly valve</a> · <a href="bellows-sealed-globe-valve.html" style="color:#1e6fd9;">Bellows-sealed globe valve</a> · <a href="steam-trap-selection-guide.html" style="color:#1e6fd9;">Steam trap selection</a> · <a href="class-300-gate-valve.html" style="color:#1e6fd9;">Class 300 gate valve</a> · <a href="threaded-ball-valve-npt.html" style="color:#1e6fd9;">Threaded NPT/BSPT ball valve</a> · <a href="swing-vs-lift-check-valve.html" style="color:#1e6fd9;">Swing vs lift check valve</a> · <a href="control-valve-cv-sizing.html" style="color:#1e6fd9;">Control valve Cv sizing</a> · <a href="angle-seat-valve-steam.html" style="color:#1e6fd9;">Angle seat valve for steam</a> · <a href="flush-bottom-valve-reactor.html" style="color:#1e6fd9;">Flush bottom valve for reactors</a> · <a href="thermal-oil-valve-high-temperature.html" style="color:#1e6fd9;">Thermal oil valve to 350 °C</a> · <a href="hygienic-clamp-control-valve.html" style="color:#1e6fd9;">Hygienic clamp control valve</a>',
+  't65': 'Need valve and accessories as one package?',
+  't66': 'Tell us the valve model and actuator interface — we specify the set and supply it bolted up and tested.',
+  't67': 'Your Name *',
+  't68': 'Email *',
+  't69': 'Valve and actuator *',
+  't70': 'Send Inquiry',
+  't71': 'Shenzhen Langtuo Valve Co., Ltd — industrial valve supply chain partner for customers worldwide.',
+  't72': 'Email: <a href="mailto:LTVALVE1@126.com">LTVALVE1@126.com</a> · WhatsApp: <a href="https://wa.me/8613434774164" target="_blank" rel="noopener">+86 134 3477 4164</a> · <a href="contact.html">Request a quote</a>',
+  'bc': '<a href="index.html">Home</a> <span>&#8250;</span> <a href="accessories.html">Valve Accessories</a> <span>&#8250;</span> <span>Valve accessories</span>',
+  'nav0': 'Home',
+  'nav1': 'Products',
+  'nav2': 'Technical Reference',
+  'nav3': 'Blog',
+  'nav4': 'Contact'
+  }
+};
+function switchLang(lang) {
+  currentLang = lang;
+  try { localStorage.setItem('ltv_lang', lang); } catch (e) {}
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  var btns = document.querySelectorAll('.lang-btn');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].classList.toggle('active', btns[i].id === 'btn-' + lang);
+  }
+  var els = document.querySelectorAll('[data-i18n]');
+  for (var j = 0; j < els.length; j++) {
+    var el = els[j], key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key] !== undefined) { el.innerHTML = i18n[lang][key]; }
+  }
+}
+switchLang(currentLang);
+</script>
 </body>
 </html>
